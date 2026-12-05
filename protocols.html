@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<!-- Copyright 2025-2026 Jason Allred. All rights reserved. -->
+<!-- Copyright 2025-2026 Jason Allred | SPDX-License-Identifier: Apache-2.0 -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lab Protocols | Jason Allred</title>
-    <link rel="stylesheet" href="style.css?v=9855deef">
+    <link rel="stylesheet" href="style.css?v=eee4fd93">
     <style>
         /* High-Density Table Styling */
         .ledger-table {
@@ -1187,6 +1187,9 @@
      "icm_*": "deny",
      "websearch_*": "deny",
      "codegraph_*": "deny",
+     "context7_*": "deny",
+     "grep_app_*": "deny",
+     "lsp_*": "deny",
      "question": "deny"
    }</code></li>
 <li><strong>Target Worker Input Ceiling:</strong> A worker subagent's initial prompt MUST stay below <strong>1,500 tokens</strong>.</li>
@@ -1212,7 +1215,7 @@
 <li>Local silicon is NEVER abandoned after a single failure. Only after all 3 diagnosed feedback rounds on local silicon are exhausted does the story escalate to Cloud Swarm (<code>[SWARM:CLOUD]</code>), followed by Primary Takeover (<code>[AGY:TAKEOVER]</code>).</li>
 </ul>
 </li>
-<li><strong><code>[SWARM:CLOUD]</code> (Direct Cloud Route):</strong> When a story is tagged <code>[SWARM:CLOUD]</code>, local attempts are skipped entirely. The dispatch routes directly to Cloud Swarm (Groq / OpenCode Cloud / Big-Pickle / Cohere). If Cloud Swarm fails after feedback remediation, it skips local retries and routes straight to Primary Takeover (<code>[AGY:TAKEOVER]</code>).</li>
+<li><strong><code>[SWARM:CLOUD]</code> (Direct Cloud Route - Single Shot):</strong> When a story is tagged <code>[SWARM:CLOUD]</code>, local attempts are skipped entirely. The dispatch routes directly to Cloud Swarm (Groq / OpenCode Cloud / Big-Pickle / Cohere). Cloud stories receive <strong>exactly one dispatch attempt (1 try, 0 retries)</strong>. If that single cloud attempt fails or times out, it escalates to Primary Takeover (<code>[AGY:TAKEOVER]</code>) for that story only.</li>
 <li><strong><code>[AGY:PRIMARY]</code> (Direct Architectural Core):</strong> Architectural scaffolding, protocol governance, and schema bootstrap executed directly by the primary agent.</li>
 <li><strong>Never Blindly Retry (Feedback Loop Mandate):</strong> <code>delegate.py</code> is strictly a single-shot execution harness; blind script loops are prohibited. All subsequent dispatches are <strong>Contracted Feedback Loops</strong>, NOT blind re-prompts. Repeating an identical dispatch without injecting diagnosed failure traces or worker reflections is an explicit architectural violation (<em>"Definition of Insanity" Law</em>).</li>
 <li><strong>Non-Convergence Circuit Breaker:</strong> If a local worker generates degenerate output, enters an unrecoverable non-convergent loop, or demonstrates fundamental capacity failure for a specific task and a viable harness/prompt remedy is not apparent, the orchestrator is authorized to trip the circuit breaker immediately. The orchestrator logs the diagnostic failure reason in the sprint ledger and escalates directly to <code>[SWARM:CLOUD]</code> or <code>[AGY:TAKEOVER]</code> without burning futile iterations.</li>
@@ -1258,18 +1261,21 @@
 <li><strong>Scope Boundary:</strong> Systemd daemon lifecycle (<code>systemctl restart</code>), port management, physical silicon connectivity and live shakedown (<code>BKM-024</code>), sprint roll-up, authority certification, and emergency takeovers (<code>[AGY:TAKEOVER]</code>).</li>
 </ul>
 </li>
+<li><strong>Anti-Bleeding Story Isolation Invariant (No Blanket Takeovers):</strong>
+   Escalation is strictly story-scoped. A failure or timeout on Story $N$ (whether local or cloud) that triggers <code>[AGY:TAKEOVER]</code> applies exclusively to Story $N$. It is strictly prohibited for an agent to infer widespread swarm failure or grant itself blanket takeover authority for subsequent stories. Story $N+1$ MUST reset to its assigned tier (<code>[SWARM:LOCAL]</code> or <code>[SWARM:CLOUD]</code>) and receive its full independent allocation of attempts.</li>
 </ol>
 <h4>4. Sovereign Local Silicon Topology Invariant (KENDER -&gt; Air)</h4>
 <ol>
 <li><strong>The Sovereign Conductor &amp; Leaf Worker Pattern:</strong>
    <code>[SWARM:LOCAL]</code> execution MUST strictly adhere to the canonical bicameral silicon topology:</li>
 <li><strong>Conductor (Root Dispatch / Architectural Roles):</strong> Node KENDER (Windows RTX 4090 Ollama: <code>hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL</code> / <code>Atlas</code> / <code>Architect</code>). Receives the sprint story, conducts architecture planning, and dispatches bounded leaf tasks.</li>
-<li><strong>Leaf Worker (Surgical Patching / Execution):</strong> Node Brain (macOS M5 Air MLX via Headroom <code>:8002</code>: <code>TokenAI-zer--Ternary-Bonsai-2-27B-MLX-oQ2-mtp</code> / <code>Sisyphus-Junior</code> or <code>Daedalus</code>). Receives spoon-fed 4-anchor tasks, applies atomic <code>clara-dna_safe_patch</code> edits, and is strictly forbidden from delegating further (<code>task: deny</code>).</li>
+<li><strong>Leaf Worker (Surgical Patching / Execution):</strong> Node Brain (macOS M5 Air oMLX via Headroom <code>:8002</code> with <code>"options": {"compress": false}</code>: dynamic <code>my-m5-mlx/default</code> → <code>Tess-4.5-26B-A3B-oQ3e</code>, <code>affine8</code> KV, <code>dflash2</code> drafter / <code>Sisyphus-Junior</code> or <code>Daedalus</code>). Receives spoon-fed 4-anchor tasks, applies atomic <code>clara_dna_safe_patch</code> edits, and is strictly forbidden from delegating further (<code>task: deny</code>).</li>
 <li><strong>Topology Deviation Invariant:</strong> Any inversion or deviation from this pattern constitutes an immediate operational failure. <code>delegate.py</code> and diagnostic monitors MUST enforce this check and fail immediately upon deviation.</li>
-<li><strong>Local 2-Bit Attention &amp; Prompt Noise Guardrail:</strong></li>
-<li>Node Brain (M5 Air) runs <code>TokenAI-zer--Ternary-Bonsai-2-27B-MLX</code> packed in 2-bit quantization (<code>PQ2_0</code> / <code>oQ2</code>). Highly quantized ternary weights have razor-thin attention entropy margins and are susceptible to catastrophic attention collapse when exposed to conflicting instructions or non-essential prompt ballast.</li>
+<li><strong>Local Quantized Worker Attention, Lossless Blueprint &amp; Prompt Noise Guardrail:</strong></li>
+<li>Node Brain (M5 Air) runs <code>Tess-4.5-26B-A3B-oQ3e</code> (<code>affine8</code> KV, <code>dflash2</code>, <code>reasoningEffort: "minimal"</code> for L3 workers; superseded 2-bit <code>Ternary-Bonsai-2-27B</code> in Sprint 116.0 Phase 2). Quantized local MoE/ternary weights remain sensitive to prompt noise and lossy proxy compression.</li>
+<li><strong>Mandatory Lossless Blueprint Guardrail (<code>Dev_Lab</code> <code>f1842f8</code>):</strong> OpenCode <code>my-m5-mlx</code> model entries MUST set <code>"options": {"compress": false}</code> so <code>:8002</code> <code>headroom.compress()</code> (<code>router:text:0.59</code>) never strips <code>&lt;div</code>, <code>const</code>, <code>=&gt;</code>, or emits <code>&lt;&lt;ccr:...&gt;&gt;</code> stubs inside staged <code>clara_dna_jit_research</code> blueprints.</li>
 <li><strong>Prohibition of Contradictory Upstream Hooks:</strong> Hook extensions that inject competing reminders or intrusive task nagging (e.g. <code>agent-usage-reminder</code>) MUST remain explicitly disabled (<code>"disabled_hooks": ["agent-usage-reminder"]</code> in <code>oh-my-openagent.json</code>) during local worker execution.</li>
-<li><strong>Strict Single-Role Focus:</strong> Leaf workers must receive single, unambiguous objectives. Feeding uncurated diff debris, ambient hook memory bloat, or multi-role tasks to local 2-bit workers triggers repetitive loops (<code>evaluation_s = evaluation_s</code>) and constitutes an operational violation.</li>
+<li><strong>Strict Single-Role Focus:</strong> Leaf workers must receive single, unambiguous objectives with verbatim multi-line anchored <code>old_pattern</code>/<code>new_pattern</code> blocks (<code>BKM-071</code>). Feeding uncurated diff debris, ambient hook memory bloat, or multi-role tasks to local workers triggers repetitive loops and constitutes an operational violation.</li>
 </ol>
 <h4>5. Handover Reflection Ingestion, Live Mandate Audit &amp; Action ([FEAT-654] / [BKM-024])</h4>
 <ol>
@@ -1926,7 +1932,8 @@ git remote set-url --add --push origin &lt;secondary-mirror-url&gt;
 3. <strong>Signal Emitter (Source):</strong> The component, daemon, sentinel, model, or probe generating the feedback signal.
 4. <strong>Signal Consumer (Actuator / Gate):</strong> The downstream receptor that actively ingests the feedback and executes a state transition, retry adjustment, metric gate, or dataset mutation.
 5. <strong>Operational Horizon / Cadence:</strong> The temporal boundary when the loop triggers (e.g., synchronous turn boundary, sub-minute stream, nightly maintenance window, post-sprint closeout).
-6. <strong>Lifecycle State:</strong> Status of the feedback loop (<code>EMERGING</code>, <code>ACTIVE</code>, or <code>REFINED</code>).</p>
+6. <strong>Lifecycle State:</strong> Status of the feedback loop (<code>EMERGING</code>, <code>ACTIVE</code>, or <code>REFINED</code>).
+7. <strong>Graduation &amp; Non-Starvation Invariant (<code>Story 116.20</code>):</strong> Rotational feedback loops (e.g., <code>LOOP-004</code> <code>refine_gem.py</code>) MUST enforce bounded pass caps (<code>MAX_ROTATION_PASSES = 6</code>) and diminishing-returns graduation (<code>diminishing_returns_l0</code> after <code>&gt;= 3</code> consecutive zero-delta passes at L0/L1, or <code>rotation_pass_cap</code> at <code>6</code> passes) so non-improving items vacate active slots immediately without deleting archive provenance, and MUST emit honest <code>STALLED</code> ledger telemetry after <code>&gt;= 2</code> consecutive zero-progress epochs rather than masking deadlocks as <code>STABLE</code>.</p>
                             </div>
                         </td>
                     </tr>
@@ -2383,6 +2390,18 @@ This guarantees that lessons learned and harness calibrations from Phase $N$ imm
 <li><code>[L1 Orchestrator]</code>: Directs end-to-end task flow, authors 4-anchor specifications, provides diagnostic feedback to local/cloud workers, evaluates live verification probes, and manages daemon lifecycles.</li>
 <li><strong>THE ANTI-BYPASS INVARIANT &amp; ESCALATION LADDER (Strictly Enforced):</strong>
   When a story is tagged <code>[SWARM:LOCAL]</code>, dispatch MUST execute through the delegation harness (<code>HomeLabAI/src/tests/delegate.py</code>). AGY enables the worker as L1 through 3 diagnosed attempts before promoting to <code>[SWARM:CLOUD]</code>. Direct code takeover (<code>[AGY:TAKEOVER]</code>) is strictly the final last resort, permissible only after both local and cloud swarm tiers have executed, failed their required diagnostic remediation rounds, and logged an explicit diagnostic post-mortem.</li>
+<li><strong>Binding Delegation Invariant</strong>: Story delegation tags (<code>[SWARM:LOCAL]</code>, <code>[SWARM:CLOUD]</code>) are immutable execution contracts, not advisory classifications. Under no circumstances may <code>[AGY:PRIMARY]</code> execute edits or author files for a <code>[SWARM:*]</code> story without first executing physical dispatch to the designated tier via the delegation harness and completing the mandatory 3-round diagnostic escalation ladder.</li>
+<li><strong>The Self-Promotion Interruption Flow (The Anti-Rogue Circuit Breaker):</strong>
+  If AGY in Heads-Down/AFK mode ever feels the impulse or temptation to bypass delegation, rationalize direct code editing, or execute a story designated for <code>[SWARM:LOCAL]</code> or <code>[SWARM:CLOUD]</code> without having executed and failed the mandatory 3-attempt escalation ladder:</li>
+<li><em>Execution Freeze</em>: AGY is strictly forbidden from opening, modifying, or creating code files for that story.</li>
+<li><em>Mandatory Heads-Up Interruption (<code>BKM-007</code>)</em>: AGY MUST immediately halt autonomous execution, surface to Heads-Up mode, and present an explicit "Temptation-to-Rogue" disclosure to the operator containing:<ul>
+<li><strong>Target Story &amp; Tag</strong>: The exact story ID and its assigned delegation tier.</li>
+<li><strong>Intervention Rationale</strong>: The concrete impulse, assumption, or friction tempting AGY to intervene directly (e.g. driver glitch, subagent capability doubt, perceived triviality).</li>
+<li><strong>Attempt Accounting</strong>: Empirical proof that 0/3 (or &lt; 3) diagnosed delegation attempts were executed.</li>
+<li><strong>Explicit Fork</strong>: A request for an explicit, single-use Operator Takeover Waiver, OR immediate instruction to execute the paved delegation dispatch path.</li>
+</ul>
+</li>
+<li><em>Quiescence</em>: AGY must halt tool execution and await the operator's explicit direction. Proceeding autonomously under a self-assumed waiver is a severe protocol breach.</li>
 </ul>
 <h4>Pillar 4: Adversarial Audit &amp; Physical Silicon Certification (<code>BKM-007</code> + <code>BKM-024</code> + <code>INS-047</code>)</h4>
 <ul>
@@ -2393,6 +2412,10 @@ This guarantees that lessons learned and harness calibrations from Phase $N$ imm
 <h3>1.1 Checklist &amp; Artifact Currency Standard (The Idempotency &amp; Level-of-Entry Rule)</h3>
 <p><code>BKM-086</code> can be treated as an operational checklist:
 - <strong>Digital Checkbox Paper Trail</strong>: The AFK checklist lives directly inside the active sprint plan (<code>SPRINT_PLAN_*.md</code>) as an interactive markdown checklist (<code>- [ ] / - [x]</code>). Avoid standalone scratch files; digitally checking each box forces deliberate verification and creates a durable paper trail that prevents glossing over pre-flight gates.
+- <strong>Silicon Reachability &amp; Dispatch Port Pre-Check</strong>: Before dispatching any stories, execute a live health probe against all designated physical silicon endpoints:
+  1. Probe Kender (<code>192.168.1.26:11434</code> / <code>:4097</code>) and M5 Air (<code>192.168.1.46:8000</code>).
+  2. Record live endpoint status directly into the Pre-Flight Checklist table.
+  3. If reachable, activate the corresponding <code>[SWARM:LOCAL]</code> or <code>[SWARM:CLOUD]</code> harness immediately.
 - <strong>Idempotent Execution</strong>: Paved paths do not need to be followed twice <strong>ONLY WHEN</strong> the BKM flow has <strong>ALREADY</strong> been followed and the corresponding artifacts (grounding, 4-anchor plans, delegation targets, and test harnesses) are <strong>CURRENT</strong>.
 - <strong>Level-of-Entry Flow-Down</strong>: Any additions, scope changes, or newly introduced stories <strong>MUST</strong> trigger a new path flow at the exact level they were added (e.g., introducing a new story mandates Grounding $\to$ 4-Anchor Specification $\to$ Delegation/Verification, rather than jumping directly to execution or skipping preceding BKM gates).</p>
 <h3>1.2 The Waiver Scope Law (Anti-Waiver Bleed Invariant)</h3>
@@ -2917,6 +2940,91 @@ Explicit labeling enables the model to properly attribute the work to past histo
                             </div>
                         </td>
                     </tr>
+                    <tr>
+                        <td style="font-weight: bold; color: var(--accent-color); font-family: var(--font-stack); vertical-align: top; padding: 12px 15px; border-bottom: 1px solid var(--border-color);">BKM-102</td>
+                        <td style="vertical-align: top; padding: 12px 15px; border-bottom: 1px solid var(--border-color);">
+                            <div style="font-weight: bold; color: var(--heading-color); font-size: 0.95rem; margin-bottom: 8px;">Decoupled Inter-Node Streaming vs. Edge Egress Governance</div>
+                            <div class="protocol-body" style="font-size: 0.85rem; color: var(--text-color); line-height: 1.5;">
+                                <p><strong>Feature Anchor:</strong> <code>[BKM-102]</code> / <code>[FEAT-233.8]</code> / <code>[BKM-095]</code> / <code>[FEAT-361]</code> / <code>[BKM-005]</code><br />
+<strong>Colloquial Alias:</strong> "Internal Pipe vs. Edge Pop Invariant", "The Edge-Only Mute Mandate", "Waterfall Decoupling Law"<br />
+<strong>Tags:</strong> <code>#bkm_102</code>, <code>#streaming_decoupling</code>, <code>#edge_pop</code>, <code>#single_delivery_authority</code>, <code>#internal_waterfall</code><br />
+<strong>Domain:</strong> Distributed Inference Architecture, WebSocket Egress, Concurrency, Streaming Invariants<br />
+<strong>Status:</strong> ACTIVE / MANDATORY  </p>
+<h3>1. The Core Invariant</h3>
+<p>The Single Delivery Authority Pop rule (<code>BKM-095</code>) is an <strong>Edge Gateway Invariant</strong>, strictly confined to public WebSocket dispatch to user chat interfaces. It is <strong>NOT</strong> a node-to-node backend restriction:
+1. <strong>Backend Inter-Node Pipelining (<code>FEAT-233</code>)</strong>: Processing nodes (Brain, Deep Thought, Pinky, Sovereign Critic) MUST communicate via asynchronous streaming generators, streaming pipes, or non-blocking bounded queues (<code>asyncio.Queue</code>). Monolithic string accumulation (<code>full_text += token</code>) before passing context downstream destroys hardware concurrency and forces accelerator silicon to sit idle.
+2. <strong>Edge Egress Mute Boundary (<code>BKM-095</code>)</strong>: Suppression of live mid-flight tokens applies <strong>strictly and exclusively at the WebSocket egress layer</strong> (<code>v5/foyer/router.py</code>) when the destination channel is a user-facing conversational channel (<code>channel in ("chat", "pinky", "voice")</code>).
+3. <strong>Internal Diagnostic Streams Free</strong>: Intermediate diagnostic, telemetry, and thought channels (<code>"insight"</code>, <code>"crosstalk"</code>, <code>"thought_stream"</code>, <code>"internal_stream"</code>) must stream freely across internal buses and diagnostic displays without being silenced by conversational pop filters.
+4. <strong>Unit Test Scoping Rule</strong>: Any unit test asserting <code>len(token_packets) == 0</code> globally across all channels without channel filtering (<code>channel in ("chat", "pinky", "voice")</code>) is an architectural violation and must fail review.</p>
+<h3>2. Protected Code Guardrail Annotations</h3>
+<p>All inter-node streaming pipes in <code>cognitive_hub.py</code>, <code>loader.py</code>, and <code>router.py</code> must carry the explicit comment guardrail:
+<code># [PROTECTED_PIPE: FEAT-233 / BKM-102] DO NOT BUFFER INTO MONOLITHIC STRING. Internal streaming only; UI pop enforced at WebSocket boundary.</code></p>
+<h3>3. Verification &amp; Anti-Relapse Gauntlet</h3>
+<p>Prior to completing any sprint touching streaming or UI dispatch:
+- Run <code>pytest src/tests/test_two_mice_handover.py -v</code> verifying 23/23 tests pass with channel-scoped assertions.
+- Run <code>probe_round_table_accountability.py</code> on live running silicon (<code>BKM-024</code>) verifying <code>sovereign_quorum: true</code>, <code>critic_score &gt;= 0.90</code>, and latency under the 60.0s floor.</p>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="font-weight: bold; color: var(--accent-color); font-family: var(--font-stack); vertical-align: top; padding: 12px 15px; border-bottom: 1px solid var(--border-color);">BKM-103</td>
+                        <td style="vertical-align: top; padding: 12px 15px; border-bottom: 1px solid var(--border-color);">
+                            <div style="font-weight: bold; color: var(--heading-color); font-size: 0.95rem; margin-bottom: 8px;">Deep Thought Protected Reasoning Authority & Relay Race Standby Invariant</div>
+                            <div class="protocol-body" style="font-size: 0.85rem; color: var(--text-color); line-height: 1.5;">
+                                <p><strong>Feature Anchor:</strong> <code>[BKM-103]</code> / <code>[FEAT-474]</code> / <code>[FEAT-500]</code> / <code>[FEAT-586]</code> / <code>[FEAT-645]</code> / <code>[BKM-083]</code><br />
+<strong>Colloquial Alias:</strong> "The Deep Thought Immunity Mandate", "Standby Local Never Preempts Silicon Authority", "The Asymmetric Relay Race Law"<br />
+<strong>Tags:</strong> <code>#bkm_103</code>, <code>#deep_thought</code>, <code>#speculative_relay</code>, <code>#m5_air</code>, <code>#standby_local</code>, <code>#authority_protection</code><br />
+<strong>Domain:</strong> Distributed Inference Architecture, Speculative Execution, Speculative Triage, Silicon Hierarchy<br />
+<strong>Status:</strong> ACTIVE / MANDATORY  </p>
+<h3>1. The Core Architectural Invariant</h3>
+<ol>
+<li><strong>Deep Thought as Sovereign Reasoning Authority</strong>: Deep Thought (Apple M5 Air on port 8002 / remote silicon) is the authoritative reasoning engine for architectural synthesis and complex deliberations. Local silicon (or Kender) serves as a <strong>standby auxiliary backup</strong>, primed to step in only if Deep Thought suffers catastrophic failure, network unreachability, or an unrecoverable timeout.</li>
+<li><strong>Ping / HTTP Reachability Lock</strong>: Before dispatching speculative racing, the orchestrator executes a lightweight reachability probe (HTTP ping or socket check) against Deep Thought. If reachable, Deep Thought is flagged as <code>AUTHORITATIVE_ALIVE</code>.</li>
+<li><strong>Asymmetric Relay Protection (Standby Never Preempts Authority)</strong>:</li>
+<li>When Deep Thought is <code>AUTHORITATIVE_ALIVE</code>, it runs with absolute execution immunity.</li>
+<li>The local standby racer runs concurrently to warm KV caches and prepare fallback tokens, but <strong>MUST NEVER CANCEL OR PREEMPT DEEP THOUGHT</strong> simply because local finishes faster.</li>
+<li>If Local completes first while Deep Thought is alive and generating, Local <strong>yields and buffers its result in standby reserve</strong>. Local will only win if Deep Thought exceeds the hard timeout ceiling (e.g., 20.0s) or returns an HTTP/transport error.</li>
+<li>When Deep Thought completes successfully, it <strong>always wins</strong>, and the local standby runner is discarded.</li>
+</ol>
+<h3>2. Post-Mortem of the Sprint 67 / 100 Regression</h3>
+<p>In Sprint 67 / 100 (<code>FEAT-586</code>, commit <code>89ff3959</code>), <code>SpeculativeTriageRelay</code> implemented a symmetric race model:</p>
+<pre><code class="language-python"># [REGRESSION: SPRINT 67/100] Cut-throat symmetric race cancelled Deep Thought mid-flight
+runners = [lead_task, racer_task]
+done, runners = await asyncio.wait(runners, return_when=asyncio.FIRST_COMPLETED)
+for task in done:
+    if self._is_valid_triage(task.result()):
+        for r in runners:
+            r.cancel()  # &lt;--- FATAL: Local on localhost killed alive M5 Air over LAN/Wi-Fi
+</code></pre>
+<ul>
+<li><strong>The Failure Mode</strong>: The dynamic lead window was computed from <code>2 * t_warmed = 0.18s</code> (180ms), calibrated for localhost memory-bus speeds. Over Wi-Fi/LAN to Apple M5 Air, network TTFT is ~400–800ms. The 180ms lead window expired before M5 Air could emit its first token.</li>
+<li>Local vLLM (running on 127.0.0.1 dual-GPU with zero network transit) launched, finished a trivial response in ~1.2s, and immediately executed <code>r.cancel()</code>, terminating M5 Air mid-generation.</li>
+<li>Because <code>estimator.observe()</code> was only invoked on the winning task, M5 Air was locked out of ever recording a successful duration, permanently locking its lead window to 180ms and causing 99% of production queries to starve M5 Air.</li>
+</ul>
+<h3>3. Implementation Mandate for Speculative Relays</h3>
+<ol>
+<li><strong>Network Transit Floor</strong>: Dynamic lead window for remote silicon (M5 Air) must enforce a minimum network transit floor:
+   $$W_{\text{lead}} = \max\left(2.5\,\text{s},\, (2 \times t_{\text{warmed}}) + L_t + (4 \times J_t)\right)$$
+   heavily favoring M5 Air.</li>
+<li><strong>Asymmetric Race Winner Resolution</strong>:
+   <code>python
+   # [PROTECTED_RELAY: BKM-103] Deep Thought protected authority
+   if is_deep_thought_alive:
+       # Local standby does not preempt M5 Air. Wait for lead_task with timeout.
+       try:
+           lead_result = await asyncio.wait_for(lead_task, timeout=hard_timeout_s)
+           if self._is_valid_triage(lead_result):
+               if not racer_task.done():
+                   racer_task.cancel()
+               return lead_result, "deep_thought"
+       except (asyncio.TimeoutError, Exception) as e:
+           logging.warning(f"[BKM-103] Deep Thought failed/timed out ({e}); activating standby local fallback.")
+           return await racer_task, "vllm"</code></li>
+<li><strong>Telemetry Accountability</strong>: Telemetry ledgers (<code>telemetry_ledger.jsonl</code> and <code>live_usage_stream.jsonl</code>) must distinguish between primary authoritative execution and emergency standby fallback activations.</li>
+</ol>
+                            </div>
+                        </td>
+                    </tr>
                     </tbody>
             </table>
         </section>
@@ -2926,6 +3034,6 @@ Explicit labeling enables the model to properly attribute the work to past histo
     </footer>
 </main>
 
-    <script src="mission-control.js?v=8fef985d"></script>
+    <script src="mission-control.js?v=e5b66a86"></script>
 </body>
 </html>

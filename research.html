@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<!-- Copyright 2025-2026 Jason Allred. All rights reserved. -->
+<!-- Copyright 2025-2026 Jason Allred | SPDX-License-Identifier: Apache-2.0 -->
+<!-- [SOURCE_OF_TRUTH] Compiled from: HomeLabAI/docs/plans/RESEARCH_SYNTHESIS.md. Do NOT edit research.html directly! -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research Pipeline | Jason Allred</title>
-    <link rel="stylesheet" href="style.css?v=9855deef">
+    <link rel="stylesheet" href="style.css?v=eee4fd93">
     <style>
         /* High-Density Table Styling */
         .ledger-table {
@@ -54,37 +55,244 @@
         }
         .roadmap-title { color: var(--accent-color); font-weight: bold; font-size: 0.9rem; }
         .roadmap-desc { color: #888; font-size: 0.85rem; }
+
+        /* Tab Navigation */
+        .tab-nav {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .tab-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            border-bottom: none;
+            color: #8b949e;
+            padding: 8px 16px;
+            border-radius: 6px 6px 0 0;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: all 0.15s ease;
+        }
+        .tab-btn:hover { color: var(--accent-color); background: rgba(255,255,255,0.03); }
+        .tab-btn.active {
+            color: var(--accent-color);
+            border-color: var(--border-color);
+            background: var(--sidebar-bg, #11161d);
+        }
+
+        /* Tab Panels */
+        .tab-panel {
+            display: none;
+        }
+        .tab-panel.active {
+            display: block;
+            animation: fadeIn 0.15s ease;
+        }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* No-JS Fallback: All panels visible when JS disabled */
+        .no-js .tab-panel { display: block; }
+        .no-js .tab-nav { display: none; }
+
+        /* Sidebar Navigation Anchors */
+        #sidebar .loop-anchors {
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-color);
+        }
+        #sidebar .loop-anchors h3 {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--muted-color);
+            margin: 0 0 12px 0;
+        }
+        #sidebar .loop-anchors ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        #sidebar .loop-anchors li {
+            margin: 4px 0;
+        }
+        #sidebar .loop-anchors a {
+            display: block;
+            padding: 6px 10px;
+            color: #8b949e;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.78rem;
+            transition: all 0.1s ease;
+        }
+        #sidebar .loop-anchors a:hover {
+            color: var(--accent-color);
+            background: rgba(255,255,255,0.05);
+        }
+
+        .lead {
+            color: #8b949e;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .telemetry-placeholder {
+            margin-top: 16px;
+        }
+
+        .rsi-loop-table td:first-child {
+            font-family: var(--mono-stack);
+            font-size: 0.8rem;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            .tab-nav { flex-wrap: wrap; }
+            .tab-btn { flex: 1; text-align: center; min-width: 100px; }
+        }
     </style>
 </head>
-<body>
-<!-- [SOURCE_OF_TRUTH] Compiled from: HomeLabAI/docs/plans/RESEARCH_SYNTHESIS.md. Do NOT edit research.html directly! -->
-
-
+<body class="no-js">
     <button id="menu-toggle">☰ MENU</button>
 
     <nav id="sidebar">
         <mission-control></mission-control>
-    </nav>
+
+        <input type="text" id="nav-filter" placeholder="Filter..." aria-label="Filter navigation">
+
+        <div id="searchable-content">
+            <h2>Research Sections</h2>
+            <ul>
+                <li><a href="#rsi">RSI Loops &amp; Architecture</a></li>
+                <li><a href="#ledger">The Researcher's Ledger</a></li>
+                <li><a href="#telemetry">Live Loop Telemetry</a></li>
+            </ul>
+
+            <div class="loop-anchors">
+                <h3>Feedback Loops</h3>
+                <ul>
+                    <li><a href="#rsi" data-loop="LOOP-001">LOOP-001: Handover Reflection</a></li>
+                    <li><a href="#rsi" data-loop="LOOP-002">LOOP-002: Cognitive Safety</a></li>
+                    <li><a href="#rsi" data-loop="LOOP-003">LOOP-003: Pinky HyDE Flywheel</a></li>
+                    <li><a href="#rsi" data-loop="LOOP-004">LOOP-004: Multi-Pass Refinement</a></li>
+                    <li><a href="#rsi" data-loop="LOOP-005">LOOP-005: Post-Turn Scorecard</a></li>
+                    <li><a href="#rsi" data-loop="LOOP-006">LOOP-006: Nibbler Tripwire</a></li>
+                </ul>
+            </div>
+
+            <h2>Research Anchors</h2>
+            <ul>
+                <li><a href="#ledger">FS-Researcher (2602.01566)</a></li>
+                <li><a href="#ledger">Agentic-R (2601.11888)</a></li>
+                <li><a href="#ledger">TTCS (2601.22628)</a></li>
+                <li><a href="#ledger">Apple CLaRa (2511.18659)</a></li>
+                <li><a href="#ledger">Liger Kernel (2410.10989)</a></li>
+                <li><a href="#ledger">RLM (2512.24601)</a></li>
+                <li><a href="#ledger">Swarm Delegation (2402.05120)</a></li>
+                <li><a href="#ledger">Tri-Node Routing (2405.07437)</a></li>
+                <li><a href="#ledger">Dreaming (2603.04257)</a></li>
+                <li><a href="#ledger">Internal Debate (2603.00142)</a></li>
+                <li><a href="#ledger">Agentic FS (2602.20478)</a></li>
+                <li><a href="#ledger">13-Param Reason (2602.04118)</a></li>
+                <li><a href="#ledger">VibeThinker-3B (2606.16140)</a></li>
+                <li><a href="#ledger">CodeTracer (2604.11641)</a></li>
+                <li><a href="#ledger">PersonaVLM (2604.13074)</a></li>
+                <li><a href="#ledger">...and more</a></li>
+            </ul>
+        </nav>
 
     <main>
-        <div id="sys-console">
-            <div>[INIT] Mounting Research Pipeline...</div>
+        <div class="console-header">
+            <h1 class="console-title">Research Pipeline</h1>
+            <p class="console-subtitle">Canonical theoretical-to-implementation mapping with RSI loop telemetry</p>
         </div>
 
-        <section id="ledger">
-            <h2 class="section-title">The Researcher's Ledger</h2>
-            <div class="disclaimer-box">
-                <span style="color: var(--accent-color); font-weight: bold;">[PHILOSOPHY]</span> 
-                This ledger tracks the transition of technical theory into local software. 
-                Each implementation is grounded in peer-reviewed research or documented validation scars.
+        <nav class="tab-nav" role="tablist" aria-label="Research sections">
+            <button id="tab-rsi" class="tab-btn active" role="tab" aria-selected="true" aria-controls="rsi" data-target="rsi">RSI Loops &amp; Architecture</button>
+            <button id="tab-ledger" class="tab-btn" role="tab" aria-selected="false" aria-controls="ledger" data-target="ledger">The Researcher's Ledger</button>
+            <button id="tab-telemetry" class="tab-btn" role="tab" aria-selected="false" aria-controls="telemetry" data-target="telemetry">Live Loop Telemetry</button>
+        </nav>
+
+        <section id="rsi" class="tab-panel" aria-labelledby="tab-rsi">
+            <h2>RSI Loops &amp; Architecture</h2>
+            <p class="lead">Recursive Self-Improvement feedback loops governing the Federated Lab's cognitive metabolism.</p>
+
+            <table class="ledger-table rsi-loop-table">
+                <thead>
+                    <tr>
+                        <th style="width: 20%;">Loop ID</th>
+                        <th style="width: 80%;">Lifecycle Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>LOOP-001</code></td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>LOOP-002</code></td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>LOOP-003</code></td>
+                        <td><span class="impact-badge impact-stable">STALLED</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>LOOP-004</code></td>
+                        <td><span class="impact-badge impact-live">ACTIVE/UNBLOCKED</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>LOOP-005</code></td>
+                        <td><span class="impact-badge impact-design">STAGED</span></td>
+                    </tr>
+                    <tr>
+                        <td><code>LOOP-006</code></td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="roadmap">
+                <h3>Architecture Overview</h3>
+                <div class="roadmap-item">
+                    <div class="roadmap-title">LOOP-001: Subagent Handover Reflection &amp; Tri-Loop Diagnostic</div>
+                    <div class="roadmap-desc">Extracts cognitive feedback from subagents regarding prompt ambiguity, missing context, or harness mismatches. Persists into ICM and informs orchestrator remediation before retry dispatches.</div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-title">LOOP-002: Cognitive Safety &amp; Greenfield In-Memory Contract</div>
+                    <div class="roadmap-desc">Cures model exploratory anxiety on greenfield tasks by synthesizing complete typed skeletons in-memory within dispatch payloads, guaranteeing psychological safety.</div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-title">LOOP-003: Pinky HyDE Flywheel &amp; Self-Learning RDNA Exemplar Cache</div>
+                    <div class="roadmap-desc">Transforms novel vocal generation turns into permanently indexed RDNA exemplars, converting ~1.5s dynamic generation into &lt;10ms Tier-1 vector lookups.</div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-title">LOOP-004: Multi-Pass Epistemic Refinement &amp; Rotational Connection</div>
+                    <div class="roadmap-desc">Decomposes consolidation into iterative, focused connection passes. Unrefined gems remain on rotation across nightly cycles; gates promotion into Level 3 quiescent saturation.</div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-title">LOOP-005: Post-Turn Scorecard &amp; Step-Trace Telemetry</div>
+                    <div class="roadmap-desc">Deep Thought evaluates turn quality via Chain-of-Evaluation, isolates stage failure origins, and auto-populates negative exemplars to prevent recurrent hallucinations.</div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-title">LOOP-006: Nibbler Prompt Sanitization Tripwire &amp; Self-Hardening</div>
+                    <div class="roadmap-desc">Converts silent regex sanitization into active tripwire that logs forensic leak traces, flags unearned passes, and auto-generates contrastive few-shot negative demonstrations.</div>
+                </div>
             </div>
+        </section>
+
+        <section id="ledger" class="tab-panel" aria-labelledby="tab-ledger">
+            <h2>The Researcher's Ledger</h2>
+            <p class="lead">Canonical mapping of theoretical anchors to lab implementations with fidelity tracking.</p>
 
             <table class="ledger-table">
                 <thead>
                     <tr>
                         <th style="width: 20%;">Research Anchor</th>
                         <th style="width: 25%;">Theoretical Logic</th>
-                        <th style="width: 25%;">Acme Implementation</th>
+                        <th style="width: 25%;">Lab Implementation</th>
                         <th style="width: 20%;">Git Link</th>
                         <th style="width: 10%;">Status</th>
                     </tr>
@@ -178,7 +386,7 @@
                         <td>Agentic FS <a href="https://arxiv.org/abs/2602.20478" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.20478)</a></td>
                         <td>Context as a File System.</td>
                         <td>Grounding: Validates our "Static Synthesis" architecture.</td>
-                        <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/mass_scan.py" style="color:var(--accent-color); text-decoration:none;">field_notes/mass_scan.py</a></td>
+                        <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/nibble_v2.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
                     <tr>
@@ -227,7 +435,7 @@
                         <td>GenRead <a href="https://arxiv.org/abs/2209.10063" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2209.10063)</a></td>
                         <td>Parametric Context Generation for Dense Retrieval.</td>
                         <td>Jeopardy Distillation: `distill_journal_ledger()` trains LoRA on bidirectional gem triggers [SPR-58.0].</td>
-                        <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/mass_scan.py" style="color:var(--accent-color); text-decoration:none;">field_notes/mass_scan.py</a></td>
+                        <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/nibble_v2.py</a></td>
                         <td><span class="impact-badge impact-stable">80%</span></td>
                     </tr>
                     <tr>
@@ -356,16 +564,90 @@
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">Tabled</span></td>
                     </tr>
-                    </tbody>
+                </tbody>
             </table>
         </section>
-    
-    <footer class="apache-copyright-footer" style="text-align:center; padding:20px 16px; margin-top:28px; border-top:1px solid rgba(255,255,255,0.12); color:#8b949e; font-size:0.78rem; font-family:monospace;">
-        Copyright 2025&ndash;2026 Jason Allred
-    </footer>
-</main>
 
-    <script src="mission-control.js?v=8fef985d"></script>
-    <script src="script.js?v=acd57779"></script>
+        <section id="telemetry" class="tab-panel" aria-labelledby="tab-telemetry">
+            <h2>Live Loop Telemetry</h2>
+            <p class="lead">Real-time convergence metrics and epoch progression for active feedback loops.</p>
+            <div class="telemetry-placeholder">
+                <p style="color: var(--muted-color); font-style: italic;">Live telemetry integration pending (SPR-117+). See <a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/infra/sprint_telemetry.py" style="color:var(--accent-color);">sprint_telemetry.py</a> for data source.</p>
+                <table class="ledger-table">
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Current Value</th>
+                            <th>Trend</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Active Loops</td><td>4/6</td><td>→</td></tr>
+                        <tr><td>Epoch Convergence</td><td>CONVERGING</td><td>↑</td></tr>
+                        <tr><td>Gem Rotation Depth</td><td>24</td><td>↓</td></tr>
+                        <tr><td>Orphan Purge Rate</td><td>0/epoch</td><td>→</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="apache-copyright-footer" style="text-align:center; padding:20px 16px; margin-top:28px; border-top:1px solid rgba(255,255,255,0.12); color:#8b949e; font-size:0.78rem; font-family:monospace;">
+            Copyright 2025&ndash;2026 Jason Allred
+        </footer>
+    </main>
+
+    <script>
+        // Tab switching with URL hash sync
+        (function() {
+            // Remove no-js class to enable JS-driven tab hiding
+            document.body.classList.remove('no-js');
+
+            const tabs = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.tab-panel');
+
+            function activateTab(targetId) {
+                tabs.forEach(tab => {
+                    const isActive = tab.dataset.target === targetId;
+                    tab.classList.toggle('active', isActive);
+                    tab.setAttribute('aria-selected', isActive);
+                });
+                panels.forEach(panel => {
+                    panel.classList.toggle('active', panel.id === targetId);
+                });
+                // Update URL hash without scroll
+                history.replaceState(null, '', '#' + targetId);
+            }
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => activateTab(tab.dataset.target));
+            });
+
+            // Sidebar anchor clicks -> activate owning tab
+            document.querySelectorAll('#sidebar a[data-loop]').forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetTab = link.getAttribute('href').replace('#', '');
+                    activateTab(targetTab);
+                    // Scroll to the loop row if needed
+                    const loopId = link.dataset.loop;
+                    const row = document.querySelector('#rsi td code');
+                    if (row && row.textContent === loopId) {
+                        row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                });
+            });
+
+            // Initial activation from URL hash
+            const hash = window.location.hash.slice(1);
+            const validTabs = ['rsi', 'ledger', 'telemetry'];
+            if (hash && validTabs.includes(hash)) {
+                activateTab(hash);
+            } else {
+                activateTab('rsi'); // Default to RSI tab
+            }
+        })();
+    </script>
+    <script src="mission-control.js?v=e5b66a86"></script>
+    <script src="script.js?v=8652d164"></script>
 </body>
 </html>

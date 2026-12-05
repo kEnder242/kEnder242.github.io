@@ -1,4 +1,5 @@
-// Copyright 2025-2026 Jason Allred. All rights reserved.
+// Copyright 2025-2026 Jason Allred
+// SPDX-License-Identifier: Apache-2.0
 // [FEAT-223] Global Error Sentry
 // ── CONSOLIDATED GLOBAL ERROR TRAP (FEAT-268) ──
 (function() {
