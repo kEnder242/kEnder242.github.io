@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-11-13T06:02:04.007171",
-  "date": "2026-11-13",
+  "timestamp": "2026-12-05T06:03:07.045535",
+  "date": "2026-12-05",
   "auditor": "standalone_accountability_watchdog (FEAT-619)",
   "overall_status": "DEGRADED",
-  "total_checks": 9,
-  "passed_checks": 8,
+  "total_checks": 10,
+  "passed_checks": 9,
   "failed_checks": 1,
   "checks": [
     {
-      "name": "GPU Power Clamp (165W)",
+      "name": "GPU Power Clamp (250W)",
       "passed": true,
-      "detail": "Power limit is 165.0W (max 170.0W)",
+      "detail": "Power limit is 165.0W (max 260.0W)",
       "val": 165.0
     },
     {
       "name": "Foyer Re-Ignition & Hot-Reload",
       "passed": true,
-      "detail": "Foyer state: OPERATIONAL, status: ONLINE, engine: UP"
+      "detail": "Foyer state: OPERATIONAL, status: ONLINE, engine: UP (local :8088 verified)"
     },
     {
       "name": "Lockfile Cleanliness & Quiescence",
@@ -27,9 +27,9 @@
     {
       "name": "Nightly Forge Orchestration",
       "passed": true,
-      "detail": "Status: COMPLETED (Age: 1.0h)",
+      "detail": "Status: COMPLETED (Age: 3.3h)",
       "status": "COMPLETED",
-      "age_hours": 1.0
+      "age_hours": 3.3
     },
     {
       "name": "LoRA Fine-Tuning Multi-Adapter Pass",
@@ -40,7 +40,7 @@
     {
       "name": "Accountable Subconscious Dreaming",
       "passed": true,
-      "detail": "Fresh: 1.3h, Active Gems: 4",
+      "detail": "Fresh: 3.4h, Active Gems: 4",
       "count": 4
     },
     {
@@ -51,19 +51,25 @@
     {
       "name": "Synthetic Morning Round Table Probe",
       "passed": false,
-      "detail": "Probe exit 1: ountability Probe against http://127.0.0.1:8765 (Topic: Clearwater Forest (CWF) & Diamond Rapids (DMR) Manageability)...",
+      "detail": "Probe exit 1: empty output",
       "critic_score": 0.0
     },
     {
       "name": "Cgroup Swap Pressure Monitor",
       "passed": true,
-      "detail": "Swap: 15742MB/15742MB peak (100.0%)",
-      "swap_peak_mb": 15741.9,
-      "swap_current_mb": 15741.9,
-      "swap_utilization_pct": 100.0
+      "detail": "Swap: 834MB/834MB peak (7.1%)",
+      "swap_peak_mb": 834.43,
+      "swap_current_mb": 834.43,
+      "swap_utilization_pct": 7.09
+    },
+    {
+      "name": "Arc B580 ReBAR (16GB BAR2)",
+      "passed": true,
+      "detail": "BAR2=16.0 GiB (16GB ReBAR active)",
+      "bar2_mb": 16384.0
     }
   ],
   "discrepancies": [
-    "Probe exit 1: ountability Probe against http://127.0.0.1:8765 (Topic: Clearwater Forest (CWF) & Diamond Rapids (DMR) Manageability)..."
+    "Probe exit 1: empty output"
   ]
 }

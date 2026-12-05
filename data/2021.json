@@ -18,7 +18,7 @@
     "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 3,
-    "trigger_context": "[FOYER] Request da597893 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETEDtake\": \"That's fascinating, Jason! I'm checking in our records on the Kayak and Montana platforms, specifically around the successful integration of PECI+MCTP tests.\",\n  \"search_terms\": \"Kayak Montana PECI MCTP 2017\", \n  \"upvote\": true\n}",
+    "trigger_context": "[FOYER] Request da597893 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETEDtake\": \"That's fascinating, Jason! I'm checking in our records on the Kayak and Montana platforms, specifically around the successful integration of PECI+MCTP tests.\",\n  \"search_terms\": \"Kayak Montana PECI MCTP 2017\", \n  \"upvote\": true\n}",
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "spatial_anchor": {
@@ -83,7 +83,26 @@
     "technical_gem": "Development and release of custom scripting tools (pcidevices_unit.py, redfish_utils.py) to aid in Purley RAS Gap Analysis",
     "rank": 4,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-01",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    },
+    "event_era": "2021-01-01",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "document_date": "2021-01-01",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2021-01-01",
@@ -97,15 +116,26 @@
     "event_era": "2021-01-01",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-01",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-01-02",
@@ -126,7 +156,7 @@
     "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 3,
-    "trigger_context": "[FOYER] Request 2895be7b secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETEDInitiating Pinky (Triage) intuition... \"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
+    "trigger_context": "[FOYER] Request 2895be7b secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETEDInitiating Pinky (Triage) intuition... \"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "spatial_anchor": {
@@ -163,7 +193,7 @@
     "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 3,
-    "trigger_context": "[FOYER] Request dbe2bea2 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED[ANALYSIS]\n- CHUNK-1: Anchor Match: BMC for MCTP stack validation link shared; Anchor Missing: None => KEEP\n- CHUNK-2: Anchor Match: None; Anchor Missing: None => DROP\n\n[BEDROCK SELECTION]\n- CHUNK-1: KEEP\n\n<boost_interest>\n\n[USER_QUERY]: Debug condition or inquiry that activates this knowledge: Platform enablement for CWF and DMR.",
+    "trigger_context": "[FOYER] Request dbe2bea2 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED[ANALYSIS]\n- CHUNK-1: Anchor Match: BMC for MCTP stack validation link shared; Anchor Missing: None => KEEP\n- CHUNK-2: Anchor Match: None; Anchor Missing: None => DROP\n\n[BEDROCK SELECTION]\n- CHUNK-1: KEEP\n\n<boost_interest>\n\n[USER_QUERY]: Debug condition or inquiry that activates this knowledge: Platform enablement for CWF and DMR.",
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "spatial_anchor": {
@@ -193,15 +223,26 @@
     "event_era": "2021-01-07",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-07",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-01-11",
@@ -253,15 +294,26 @@
     "event_era": "2021-01-11",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-11",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-01-15",
@@ -283,10 +335,10 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 4,
-    "refinement_level": 2,
-    "trigger_context": "[FOYER] Request db4d8f55 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED \"spoken_take\": \"Jason, it sounds like you're looking into the MCTP bus owner selection configuration. I'm checking our records on how we handled this scenario in the past, specifically around using ipmitool to send raw commands.\",\n  \"search_terms\": \"MCTP bus owner selection, ipmitool, OOB MSMS, CSME, MCTP bus configuration\",\n  \"upvote\": true\n}",
-    "passes": 2,
-    "consecutive_zero_deltas": 1,
+    "refinement_level": 3,
+    "trigger_context": "[FOYER] Request db4d8f55 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED \"spoken_take\": \"Jason, it sounds like you're looking into the MCTP bus owner selection configuration. I'm checking our records on how we handled this scenario in the past, specifically around using ipmitool to send raw commands.\",\n  \"search_terms\": \"MCTP bus owner selection, ipmitool, OOB MSMS, CSME, MCTP bus configuration\",\n  \"upvote\": true\n}",
+    "passes": 3,
+    "consecutive_zero_deltas": 2,
     "spatial_anchor": {
       "source_file": "2021.json",
       "line_start": 1,
@@ -318,7 +370,7 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "Triggered during platform validation of report, MIV. (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)",
     "spatial_anchor": {
       "source_file": "2021_01.json",
@@ -331,10 +383,11 @@
       "quarter": "2021-Q1",
       "precision": "EXACT"
     },
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "id": "GEM-2efc",
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2021-01-20",
@@ -347,18 +400,29 @@
       "sysdebug_dashboard"
     ],
     "document_date": "2021-01-20",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-01-20",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-20",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-01-21",
@@ -377,9 +441,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'PECI poison test execution with random...This is a FOCAL_DRAFT representing a Tier 2 milestone in silicon validation methodology. The specific debug condition activating this knowledge is the need to verify PECI channel signal integrity by executing poison tests against randomized selection sequences to isolate timing or routing defects.",
     "spatial_anchor": {
@@ -393,7 +457,8 @@
       "quarter": "2021-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2021-01-26",
@@ -446,15 +511,26 @@
     "event_era": "2021-01-26",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-26",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-01-27",
@@ -470,15 +546,26 @@
     "event_era": "2021-01-27",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-01-27",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-01",
@@ -568,7 +655,7 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "Triggered during platform validation of ptu, calibration, issue. (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)",
     "spatial_anchor": {
       "source_file": "2021_02.json",
@@ -581,10 +668,11 @@
       "quarter": "2021-Q1",
       "precision": "EXACT"
     },
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "id": "GEM-aa48",
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2021-02-01",
@@ -604,9 +692,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Execution of PECI framework diagnostic...This diagnostic suite is triggered by the need to validate PECI channel integrity and poison-bit propagation on a single-socket platform during RAS telemetry validation or post-silicon bring-up, specifically when verifying that MSR flood/sweep operations correctly surface error states via RDIAMSR and MMIO paths.",
     "spatial_anchor": {
@@ -620,7 +708,8 @@
       "quarter": "2021-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2021-02-03",
@@ -638,9 +727,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 2,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Executed stress-ng load generation on ...The event is an operational stress test execution on AC0195 (JF53SPV0009) at 10.23.20.106, not a retrospective career summary or focal draft; the engineering trigger context is validating CPU thermal and power envelope stability under controlled multi-threaded load using `stress-ng -c <threads> -l <load>` to isolate silicon-level RAS telemetry anomalies during sustained high-utilization states.",
     "spatial_anchor": {
@@ -654,7 +743,8 @@
       "quarter": "2021-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage"
+    "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
+    "status": "SATURATED"
   },
   {
     "date": "2021-02-03",
@@ -670,15 +760,26 @@
     "event_era": "2021-02-03",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-03",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-04",
@@ -693,18 +794,29 @@
       "CC_0x90"
     ],
     "document_date": "2021-02-04",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-02-04",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-04",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-09",
@@ -717,18 +829,29 @@
       "performance"
     ],
     "document_date": "2021-02-09",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-02-09",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-09",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-10",
@@ -744,15 +867,26 @@
     "event_era": "2021-02-10",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-10",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-10",
@@ -768,15 +902,26 @@
     "event_era": "2021-02-10",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-10",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-15",
@@ -790,15 +935,26 @@
     "event_era": "2021-02-15",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-15",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-15",
@@ -812,15 +968,26 @@
     "event_era": "2021-02-15",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-15",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-15",
@@ -833,18 +1000,29 @@
       "montana"
     ],
     "document_date": "2021-02-15",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-02-15",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-15",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-18",
@@ -855,15 +1033,26 @@
     "event_era": "2021-02-18",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-18",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-18",
@@ -876,18 +1065,29 @@
       "register_unlock"
     ],
     "document_date": "2021-02-18",
-    "event_era": "2020",
-    "event_year": 2020,
-    "event_quarter": "2020-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Whitley\\b|\\bIce Lake[- ]SP\\b|\\bICX",
+    "event_era": "2021-02-18",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-18",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-18",
@@ -900,18 +1100,29 @@
       "montana"
     ],
     "document_date": "2021-02-18",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-02-18",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-18",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-18",
@@ -927,15 +1138,26 @@
     "event_era": "2021-02-18",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-18",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-18",
@@ -952,15 +1174,26 @@
     "event_era": "2021-02-18",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-18",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-18",
@@ -976,15 +1209,26 @@
     "event_era": "2021-02-18",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-18",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-19",
@@ -1001,15 +1245,26 @@
     "event_era": "2021-02-19",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-19",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-02-21",
@@ -1022,18 +1277,29 @@
       "domain_0"
     ],
     "document_date": "2021-02-21",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-02-21",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-02-21",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-01",
@@ -1156,15 +1422,26 @@
     "event_era": "2021-03-05",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-05",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-08",
@@ -1181,15 +1458,26 @@
     "event_era": "2021-03-08",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-08",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-22",
@@ -1202,18 +1490,29 @@
       "python"
     ],
     "document_date": "2021-03-22",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-03-22",
+    "event_year": 2021,
+    "event_quarter": "2021-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-22",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-23",
@@ -1228,15 +1527,26 @@
     "event_era": "2021-03-23",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-23",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-24",
@@ -1252,15 +1562,26 @@
     "event_era": "2021-03-24",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-24",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-25",
@@ -1277,15 +1598,26 @@
     "event_era": "2021-03-25",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-25",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-30",
@@ -1301,15 +1633,26 @@
     "event_era": "2021-03-30",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-30",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-03-30",
@@ -1325,15 +1668,26 @@
     "event_era": "2021-03-30",
     "event_year": 2021,
     "event_quarter": "2021-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-03-30",
+      "year": 2021,
+      "quarter": "2021-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-05",
@@ -1350,15 +1704,26 @@
     "event_era": "2021-04-05",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-05",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-06",
@@ -1369,15 +1734,26 @@
     "event_era": "2021-04-06",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-06",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-06",
@@ -1392,15 +1768,26 @@
     "event_era": "2021-04-06",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-06",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-06",
@@ -1415,15 +1802,26 @@
     "event_era": "2021-04-06",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-06",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-06",
@@ -1439,15 +1837,26 @@
     "event_era": "2021-04-06",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-06",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-07",
@@ -1461,18 +1870,29 @@
       "debug"
     ],
     "document_date": "2021-04-07",
-    "event_era": "2021-04-06",
+    "event_era": "2021-04-07",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-07",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-15",
@@ -1486,18 +1906,29 @@
       "commit"
     ],
     "document_date": "2021-04-15",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-04-15",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-15",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-16",
@@ -1513,15 +1944,26 @@
     "event_era": "2021-04-16",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-16",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-16",
@@ -1535,18 +1977,29 @@
       "msr"
     ],
     "document_date": "2021-04-16",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-04-16",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-16",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-16",
@@ -1561,15 +2014,26 @@
     "event_era": "2021-04-16",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-16",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-19",
@@ -1582,18 +2046,29 @@
       "validation"
     ],
     "document_date": "2021-04-19",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-04-19",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-19",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-20",
@@ -1609,15 +2084,26 @@
     "event_era": "2021-04-20",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-20",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-22",
@@ -1630,18 +2116,29 @@
       "telemetry"
     ],
     "document_date": "2021-04-22",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-04-22",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-22",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-23",
@@ -1657,15 +2154,26 @@
     "event_era": "2021-04-23",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-23",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-26",
@@ -1683,7 +2191,7 @@
     "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 3,
-    "trigger_context": "[FOYER] Request cf967cff secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED[ANALYSIS]\n- CHUNK-1: Anchor Match: /dev/peci-mctp and RdEndPointCfg (0xC1) match; Anchor Missing: None => KEEP\n- CHUNK-2: Anchor Match: ipmitool used to send raw commands match; Anchor Missing: None => KEEP\n\n[BEDROCK SELECTION]\n- CHUNK-1: KEEP\n- CHUNK-2: KEEP",
+    "trigger_context": "[FOYER] Request cf967cff secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED[ANALYSIS]\n- CHUNK-1: Anchor Match: /dev/peci-mctp and RdEndPointCfg (0xC1) match; Anchor Missing: None => KEEP\n- CHUNK-2: Anchor Match: ipmitool used to send raw commands match; Anchor Missing: None => KEEP\n\n[BEDROCK SELECTION]\n- CHUNK-1: KEEP\n- CHUNK-2: KEEP",
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "spatial_anchor": {
@@ -1713,18 +2221,29 @@
       "enumeration"
     ],
     "document_date": "2021-04-26",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-04-26",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-04-26",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-04-27",
@@ -1875,18 +2394,29 @@
       "patch_release"
     ],
     "document_date": "2021-05-03",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-05-03",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-03",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-03",
@@ -1902,15 +2432,26 @@
     "event_era": "2021-05-03",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-03",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-03",
@@ -1926,15 +2467,26 @@
     "event_era": "2021-05-03",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-03",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-04",
@@ -1950,15 +2502,26 @@
     "event_era": "2021-05-04",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-04",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-06",
@@ -1976,15 +2539,26 @@
     "event_era": "2021-05-06",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-06",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-14",
@@ -2000,15 +2574,26 @@
     "event_era": "2021-05-14",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-14",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-14",
@@ -2024,15 +2609,26 @@
     "event_era": "2021-05-14",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-14",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-17",
@@ -2049,15 +2645,26 @@
     "event_era": "2021-05-17",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-17",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-18",
@@ -2075,15 +2682,26 @@
     "event_era": "2021-05-18",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-18",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-24",
@@ -2099,15 +2717,26 @@
     "event_era": "2021-05-24",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-24",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-25",
@@ -2123,15 +2752,26 @@
     "event_era": "2021-05-25",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-25",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-05-25",
@@ -2145,18 +2785,29 @@
       "montana"
     ],
     "document_date": "2021-05-25",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-05-25",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-05-25",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-02",
@@ -2174,15 +2825,26 @@
     "event_era": "2021-06-02",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-02",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-07",
@@ -2199,15 +2861,26 @@
     "event_era": "2021-06-07",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-07",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-07",
@@ -2220,18 +2893,29 @@
       "Emmitsburg"
     ],
     "document_date": "2021-06-07",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-06-07",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-07",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-17",
@@ -2246,15 +2930,26 @@
     "event_era": "2021-06-17",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-17",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-21",
@@ -2267,18 +2962,29 @@
       "pci_config"
     ],
     "document_date": "2021-06-21",
-    "event_era": "2020",
-    "event_year": 2020,
-    "event_quarter": "2020-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Whitley\\b|\\bIce Lake[- ]SP\\b|\\bICX",
+    "event_era": "2021-06-21",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-21",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-21",
@@ -2294,15 +3000,26 @@
     "event_era": "2021-06-21",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-21",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-22",
@@ -2318,18 +3035,29 @@
       "PCS"
     ],
     "document_date": "2021-06-22",
-    "event_era": "2020",
-    "event_year": 2020,
-    "event_quarter": "2020-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Whitley\\b|\\bIce Lake[- ]SP\\b|\\bICX",
+    "event_era": "2021-06-22",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-22",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-24",
@@ -2346,15 +3074,26 @@
     "event_era": "2021-06-24",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-24",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-28",
@@ -2371,15 +3110,26 @@
     "event_era": "2021-06-28",
     "event_year": 2021,
     "event_quarter": "2021-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-28",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-06-30",
@@ -2397,7 +3147,26 @@
     "rank": 5,
     "id": "GEM-13fa07",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-06-30",
+      "year": 2021,
+      "quarter": "2021-Q2",
+      "precision": "EXACT"
+    },
+    "event_era": "2021-06-30",
+    "event_year": 2021,
+    "event_quarter": "2021-Q2",
+    "document_date": "2021-06-30",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2021-06-30",
@@ -2446,18 +3215,29 @@
       "python"
     ],
     "document_date": "2021-07-06",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-07-06",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-06",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-06",
@@ -2474,15 +3254,26 @@
     "event_era": "2021-07-06",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-06",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-07",
@@ -2498,15 +3289,26 @@
     "event_era": "2021-07-07",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-07",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-07",
@@ -2521,15 +3323,26 @@
     "event_era": "2021-07-07",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-07",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-12",
@@ -2542,18 +3355,29 @@
       "deprecation"
     ],
     "document_date": "2021-07-12",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-07-12",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-12",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-13",
@@ -2566,18 +3390,29 @@
       "open_bmc"
     ],
     "document_date": "2021-07-13",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-07-13",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-13",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-22",
@@ -2591,18 +3426,29 @@
       "pythonsv"
     ],
     "document_date": "2021-07-22",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-07-22",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-22",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-22",
@@ -2618,15 +3464,26 @@
     "event_era": "2021-07-22",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-22",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-27",
@@ -2647,7 +3504,7 @@
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
-    "trigger_context": "[FOYER] Request 32f2910f secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED{\n  \"spoken_take\": \"Jason, it sounds like you're looking into the MIV test case where Postman was used with IP address 10.23.20.135 and Redfish protocol. I'm checking our telemetry records to see how this interaction impacted our system.\",\n  \"search_terms\": \n    \"[['Redfish', 'Postman', 'IP address'], ['MIV test case', 'API interactions'], ['10.23.20.135', 'Redfish protocol']]\", \n  \"upvote\": true\n}",
+    "trigger_context": "[FOYER] Request 32f2910f secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED{\n  \"spoken_take\": \"Jason, it sounds like you're looking into the MIV test case where Postman was used with IP address 10.23.20.135 and Redfish protocol. I'm checking our telemetry records to see how this interaction impacted our system.\",\n  \"search_terms\": \n    \"[['Redfish', 'Postman', 'IP address'], ['MIV test case', 'API interactions'], ['10.23.20.135', 'Redfish protocol']]\", \n  \"upvote\": true\n}",
     "spatial_anchor": {
       "source_file": "2021_07.json",
       "line_start": 1,
@@ -2678,15 +3535,26 @@
     "event_era": "2021-07-27",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-27",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-28",
@@ -2739,15 +3607,26 @@
     "event_era": "2021-07-28",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-28",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-28",
@@ -2760,18 +3639,29 @@
       "Rework"
     ],
     "document_date": "2021-07-28",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-07-28",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-28",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-29",
@@ -2829,7 +3719,7 @@
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
-    "trigger_context": "[FOYER] Request 4a7cd13e secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED{\n  \"spoken_take\": \"Jason, it sounds like we're dealing with a critical issue where MSR accesses are failing due to missing 0x40 responses from all 56 thread IDs. I'm checking our telemetry data to see if there's any correlation between this error and recent changes to the CPU or memory configurations.\",\n  \"search_terms\": \"MSR access errors, 0x40 responses, CR3.Punit, NCEVENTS_SCF_UBOX, thread ID failures\",\n  \"upvote\": true\n}",
+    "trigger_context": "[FOYER] Request 4a7cd13e secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED{\n  \"spoken_take\": \"Jason, it sounds like we're dealing with a critical issue where MSR accesses are failing due to missing 0x40 responses from all 56 thread IDs. I'm checking our telemetry data to see if there's any correlation between this error and recent changes to the CPU or memory configurations.\",\n  \"search_terms\": \"MSR access errors, 0x40 responses, CR3.Punit, NCEVENTS_SCF_UBOX, thread ID failures\",\n  \"upvote\": true\n}",
     "spatial_anchor": {
       "source_file": "2021_07.json",
       "line_start": 1,
@@ -2903,7 +3793,7 @@
     "passes": 6,
     "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
-    "trigger_context": "[FOYER] Request 23d2fd0a secured in queue. Igniting Brain...[STAGE 1/5] Preamble & Triage — STARTED[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED{ \"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
+    "trigger_context": "[FOYER] Request 23d2fd0a secured in queue. Igniting Brain...[STAGE 1/5] Preamble & Triage \u2014 STARTED[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED{ \"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
     "spatial_anchor": {
       "source_file": "2021_07.json",
       "line_start": 1,
@@ -2934,15 +3824,26 @@
     "event_era": "2021-07-30",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-30",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-07-30",
@@ -2958,15 +3859,26 @@
     "event_era": "2021-07-30",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-07-30",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-01",
@@ -2980,15 +3892,26 @@
     "id": "GEM-e88d",
     "rank": 4,
     "document_date": "2021-08-01",
-    "event_era": "2023-06-01",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-08-01",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-01",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-01",
@@ -3006,12 +3929,23 @@
     "event_era": "2021-08-01",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-01",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-01",
@@ -3025,15 +3959,26 @@
     "id": "GEM-96b0",
     "rank": 4,
     "document_date": "2021-08-01",
-    "event_era": "2023-06-01",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-08-01",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 1,
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-01",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-02",
@@ -3046,18 +3991,29 @@
       "PFR"
     ],
     "document_date": "2021-08-02",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-08-02",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-02",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-04",
@@ -3074,15 +4030,26 @@
     "event_era": "2021-08-04",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-04",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-04",
@@ -3098,15 +4065,26 @@
     "event_era": "2021-08-04",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-04",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-04",
@@ -3122,15 +4100,26 @@
     "event_era": "2021-08-04",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-04",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-04",
@@ -3144,18 +4133,29 @@
       "egs_spr_b0"
     ],
     "document_date": "2021-08-04",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-08-04",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-04",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-12",
@@ -3169,18 +4169,29 @@
       "performance"
     ],
     "document_date": "2021-08-12",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-08-12",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-12",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-23",
@@ -3197,15 +4208,26 @@
     "event_era": "2021-08-23",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-23",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-23",
@@ -3222,15 +4244,26 @@
     "event_era": "2021-08-23",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-23",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-23",
@@ -3246,15 +4279,26 @@
     "event_era": "2021-08-23",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-23",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-23",
@@ -3270,15 +4314,26 @@
     "event_era": "2021-08-23",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-23",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-25",
@@ -3292,18 +4347,29 @@
       "debug"
     ],
     "document_date": "2021-08-25",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-08-25",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-25",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-31",
@@ -3319,7 +4385,26 @@
     "rank": 5,
     "id": "GEM-27ef07",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-31",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    },
+    "event_era": "2021-08-31",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "document_date": "2021-08-31",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2021-08-31",
@@ -3335,15 +4420,26 @@
     "event_era": "2021-08-31",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-31",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-08-31",
@@ -3359,15 +4455,26 @@
     "event_era": "2021-08-31",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-08-31",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-01",
@@ -3383,15 +4490,26 @@
     "event_era": "2021-09-01",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-01",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-01",
@@ -3407,15 +4525,26 @@
     "event_era": "2021-09-01",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-01",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-01",
@@ -3431,15 +4560,26 @@
     "event_era": "2021-09-01",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-01",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-07",
@@ -3457,15 +4597,26 @@
     "event_era": "2021-09-07",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-07",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-13",
@@ -3482,15 +4633,26 @@
     "event_era": "2021-09-13",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-13",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-14",
@@ -3507,15 +4669,26 @@
     "event_era": "2021-09-14",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-14",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-28",
@@ -3533,15 +4706,26 @@
     "event_era": "2021-09-28",
     "event_year": 2021,
     "event_quarter": "2021-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-28",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-30",
@@ -3558,7 +4742,26 @@
     "rank": 5,
     "id": "GEM-4889ae",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-30",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    },
+    "event_era": "2021-09-30",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "document_date": "2021-09-30",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2021-09-30",
@@ -3572,18 +4775,29 @@
       "crashlog"
     ],
     "document_date": "2021-09-30",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-09-30",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-30",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-09-30",
@@ -3599,18 +4813,29 @@
       "egs"
     ],
     "document_date": "2021-09-30",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-09-30",
+    "event_year": 2021,
+    "event_quarter": "2021-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-09-30",
+      "year": 2021,
+      "quarter": "2021-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-01",
@@ -3626,15 +4851,26 @@
     "event_era": "2021-10-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-04",
@@ -3651,15 +4887,26 @@
     "event_era": "2021-10-04",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-04",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-05",
@@ -3676,15 +4923,26 @@
     "event_era": "2021-10-05",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-05",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-06",
@@ -3699,18 +4957,29 @@
       "boot_hang"
     ],
     "document_date": "2021-10-06",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-10-06",
+    "event_year": 2021,
+    "event_quarter": "2021-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-06",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-08",
@@ -3724,18 +4993,29 @@
       "debug"
     ],
     "document_date": "2021-10-08",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2021-10-08",
+    "event_year": 2021,
+    "event_quarter": "2021-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-08",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-11",
@@ -3751,15 +5031,26 @@
     "event_era": "2021-10-11",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-11",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-11",
@@ -3775,15 +5066,26 @@
     "event_era": "2021-10-11",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-11",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-14",
@@ -3799,15 +5101,26 @@
     "event_era": "2021-10-14",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-14",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-14",
@@ -3824,15 +5137,26 @@
     "event_era": "2021-10-14",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-14",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-14",
@@ -3849,15 +5173,26 @@
     "event_era": "2021-10-14",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-14",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-15",
@@ -3873,15 +5208,26 @@
     "event_era": "2021-10-15",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-15",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-18",
@@ -3894,18 +5240,29 @@
       "redfish_peci"
     ],
     "document_date": "2021-10-18",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2021-10-18",
+    "event_year": 2021,
+    "event_quarter": "2021-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-18",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-18",
@@ -3921,15 +5278,26 @@
     "event_era": "2021-10-18",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-18",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-18",
@@ -3944,15 +5312,26 @@
     "event_era": "2021-10-18",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-18",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-19",
@@ -3969,15 +5348,26 @@
     "event_era": "2021-10-19",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-19",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-20",
@@ -3993,15 +5383,26 @@
     "event_era": "2021-10-20",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-20",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-20",
@@ -4016,15 +5417,26 @@
     "event_era": "2021-10-20",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-20",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-20",
@@ -4039,15 +5451,26 @@
     "event_era": "2021-10-20",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-20",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-26",
@@ -4065,15 +5488,26 @@
     "event_era": "2021-10-26",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-26",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-27",
@@ -4092,14 +5526,25 @@
     "event_era": "2021-10-27",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 2,
-    "trigger_context": "[FOYER] Request 22c3db4c secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETEDInitiating Pinky (Triage) intuition... \"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
+    "trigger_context": "[FOYER] Request 22c3db4c secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETEDInitiating Pinky (Triage) intuition... \"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
     "passes": 1,
     "consecutive_zero_deltas": 0,
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-27",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-27",
@@ -4116,14 +5561,25 @@
     "event_era": "2021-10-27",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 2,
-    "trigger_context": "[FOYER] Request c847b3ce secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED \"spoken_take\": \"Jason, it sounds like you're looking into the BMC's LogServices/Journal/Entries endpoint using Redfish API. I'm checking our archives to see if we have any records related to a dumpJournal.py script.\",\n  \"search_terms\": \n    \"[era_marker: 2016-2021], BMC LogServices, Journal Entries, Redfish API, dumpJournal.py\",\n  \"upvote\": true\n}",
+    "trigger_context": "[FOYER] Request c847b3ce secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED \"spoken_take\": \"Jason, it sounds like you're looking into the BMC's LogServices/Journal/Entries endpoint using Redfish API. I'm checking our archives to see if we have any records related to a dumpJournal.py script.\",\n  \"search_terms\": \n    \"[era_marker: 2016-2021], BMC LogServices, Journal Entries, Redfish API, dumpJournal.py\",\n  \"upvote\": true\n}",
     "passes": 1,
     "consecutive_zero_deltas": 0,
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-27",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-27",
@@ -4139,15 +5595,26 @@
     "event_era": "2021-10-27",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-27",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-10-31",
@@ -4164,7 +5631,26 @@
     "rank": 5,
     "id": "GEM-8db257",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-10-31",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2021-10-31",
+    "event_year": 2021,
+    "event_quarter": "2021-Q4",
+    "document_date": "2021-10-31",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2021-11-01",
@@ -4181,12 +5667,23 @@
     "event_era": "2021-11-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-11-01",
@@ -4203,12 +5700,23 @@
     "event_era": "2021-11-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-11-01",
@@ -4225,12 +5733,23 @@
     "event_era": "2021-11-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-11-01",
@@ -4245,15 +5764,26 @@
     "event_era": "2021-11-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-11-01",
@@ -4268,15 +5798,26 @@
     "event_era": "2021-11-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-11-01",
@@ -4291,15 +5832,26 @@
     "event_era": "2021-11-01",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-01",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-11-30",
@@ -4316,15 +5868,26 @@
     "event_era": "2021-11-30",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-11-30",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-12-15",
@@ -4344,7 +5907,7 @@
     "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 3,
-    "trigger_context": "[FOYER] Request 8b98a921 secured in queue. Igniting Brain...[STAGE 1/5] Preamble & Triage — STARTED[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED \"inferred_intent\": \"debug_condition_inquiry\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
+    "trigger_context": "[FOYER] Request 8b98a921 secured in queue. Igniting Brain...[STAGE 1/5] Preamble & Triage \u2014 STARTED[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED \"inferred_intent\": \"debug_condition_inquiry\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "spatial_anchor": {
@@ -4376,15 +5939,26 @@
     "event_era": "2021-12-15",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-12-15",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-12-16",
@@ -4401,15 +5975,26 @@
     "event_era": "2021-12-16",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-12-16",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-12-16",
@@ -4425,15 +6010,26 @@
     "event_era": "2021-12-16",
     "event_year": 2021,
     "event_quarter": "2021-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-12-16",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2021-12-20",
@@ -4520,6 +6116,25 @@
     "rank": 5,
     "id": "GEM-c2f077",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2021.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2021-12-31",
+      "year": 2021,
+      "quarter": "2021-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2021-12-31",
+    "event_year": 2021,
+    "event_quarter": "2021-Q4",
+    "document_date": "2021-12-31",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   }
 ]

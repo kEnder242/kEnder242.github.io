@@ -12,23 +12,25 @@
         "created_at": "2026-09-17T17:00:00Z"
       },
       "synthesis": {
-        "title": "The RAKP Security Catch (CVE-2013-4786)",
-        "narrative_context": "Although my concerns were dismissed by senior engineers at the time, this exact vulnerability was later confirmed as industry-wide flaw CVE-2013-4786.",
+        "title": "RAKP Pre-Identity Hash Leakage",
+        "narrative_context": "Implementing RMCP+ from scratch revealed that the BMC returned a salted password hash before the client proved its identity, enabling offline dictionary attacks. The architectural insight is that authentication must not disclose credential-derived secrets until the client has demonstrated possession of the secret. This prevents the failure mode where early hash disclosure turns a protected channel into a brute-force oracle.",
         "lab_anchors": [
           "BKM-012",
           "FEAT-583"
         ],
-        "review_notes": "Ingested from empirical field note #rakp-security.",
-        "last_refined_by": "AGY",
-        "refinement_version": 1,
+        "review_notes": "This axiom grounds active RMCP+ and BMC authentication work by requiring identity proof before any credential-derived hash is exposed.",
+        "last_refined_by": "M5_AIR",
+        "refinement_version": 2,
         "mutations": [],
         "revisions": []
       },
       "metadata": {
         "tags": [
-          "security-manageability",
-          "security",
-          "cve-discovery"
+          "rmcp",
+          "rakp",
+          "authentication",
+          "cve-2013-4786",
+          "security"
         ],
         "explicit_links": [
           "BKM-012",
@@ -54,23 +56,26 @@
         "created_at": "2026-09-17T17:00:00Z"
       },
       "synthesis": {
-        "title": "The Kernel Patch (Topology & Architecture)",
-        "narrative_context": "This eliminated the noise, allowing the team to focus on real bugs.",
+        "title": "Kernel Flexibility Unblocks Custom Silicon Validation",
+        "narrative_context": "A custom-silicon module flooded dmesg because driver assumptions treated topology as fixed. The patch added conditional topology handling, preserving kernel stability while removing diagnostic noise. This prevents rigid hardware assumptions from masking real validation bugs.",
         "lab_anchors": [
           "BKM-012",
-          "FEAT-583"
+          "FEAT-583",
+          "Dev_Lab/kernel/topology-flex.patch"
         ],
-        "review_notes": "Ingested from empirical field note #kernel-patch.",
-        "last_refined_by": "AGY",
-        "refinement_version": 1,
+        "review_notes": "Grounds active systems by treating topology as a configurable validation boundary rather than a fixed hardware contract.",
+        "last_refined_by": "M5_AIR",
+        "refinement_version": 2,
         "mutations": [],
         "revisions": []
       },
       "metadata": {
         "tags": [
-          "security-manageability",
-          "kernel",
-          "fix"
+          "kernel-patch",
+          "custom-silicon",
+          "topology-flexibility",
+          "dmesg-noise",
+          "validation"
         ],
         "explicit_links": [
           "BKM-012",
@@ -9863,15 +9868,15 @@
       "paper_order": 230,
       "origin": {
         "author": "jallred",
-        "text": "BMC provisioning BKM through host interface involves issuing a command to enable special user `root` with password `0penBmc1`",
+        "text": "BMC provisioning BKM through host interface involves issuing a command to enable special user `root` with password `[REDACTED_PASSWORD]`",
         "source": "Historical Journal Ledger (2020-04-27)",
-        "evidence": "BMC provisioning BKM through host interface involves issuing a command from EFI shell to enable the special user `root` with password `0penBmc1`",
+        "evidence": "BMC provisioning BKM through host interface involves issuing a command from EFI shell to enable the special user `root` with password `[REDACTED_PASSWORD]`",
         "immutable": false,
         "created_at": "2026-09-18T18:21:45.391518+00:00"
       },
       "synthesis": {
         "title": "BMC provisioning BKM through host interface involves issuing a command to enable",
-        "narrative_context": "BMC provisioning BKM through host interface involves issuing a command to enable special user `root` with password `0penBmc1`",
+        "narrative_context": "BMC provisioning BKM through host interface involves issuing a command to enable special user `root` with password `[REDACTED_PASSWORD]`",
         "lab_anchors": [
           "FEAT-592",
           "BKM-060"
@@ -13692,7 +13697,7 @@
         "author": "jallred",
         "text": "Platform Energy Counter (PCS) interaction with BMC and SUT using ipmitool and Redfish API",
         "source": "Historical Journal Ledger (2023-01-01)",
-        "evidence": "ipmitool raw 0x30 0xB4 0x3 2, curl -k -u \"debuguser1:0penBmc1\" -H \"Content-Type: application/json\" -X GET https://10.45.228.208/redfish/v1/Managers/bmc/MctpService",
+        "evidence": "ipmitool raw 0x30 0xB4 0x3 2, curl -k -u \"debuguser1:[REDACTED_PASSWORD]\" -H \"Content-Type: application/json\" -X GET https://10.45.228.208/redfish/v1/Managers/bmc/MctpService",
         "immutable": false,
         "created_at": "2026-09-18T18:21:45.403837+00:00"
       },
@@ -14466,7 +14471,7 @@
         "author": "jallred",
         "text": "Sending/receiving MCTP messages using curl and busctl",
         "source": "Historical Journal Ledger (2023-09-25)",
-        "evidence": "['curl -k -u \"debuguser:0penBmc1\" -H \"Content-Type: application/json\" -X POST https://10.23.20.160/redfish/v1/Managers/bmc/MctpService/MCTP_PCIe/MctpPayload/Actions/MctpPayload.SendReceiveMctpMessagePayload -d \"{\\\\\"dstEid\\\\\": 8, \\\\\"payload\\\\\":[10, 4, 0, 129, 3, 0, 100], \\\\\"timeout\\\\\": 1000}\"']",
+        "evidence": "['curl -k -u \"debuguser:[REDACTED_PASSWORD]\" -H \"Content-Type: application/json\" -X POST https://10.23.20.160/redfish/v1/Managers/bmc/MctpService/MCTP_PCIe/MctpPayload/Actions/MctpPayload.SendReceiveMctpMessagePayload -d \"{\\\\\"dstEid\\\\\": 8, \\\\\"payload\\\\\":[10, 4, 0, 129, 3, 0, 100], \\\\\"timeout\\\\\": 1000}\"']",
         "immutable": false,
         "created_at": "2026-09-18T18:21:45.406672+00:00"
       },
@@ -14724,7 +14729,7 @@
         "author": "jallred",
         "text": "Sending PECI command over network using curl",
         "source": "Historical Journal Ledger (2023-11-02)",
-        "evidence": "curl -k -u \"debuguser:0penBmc1\" -H \"Content-Type: application/json\" -X POST https://10.112.121.142/redfish/v1/Sys",
+        "evidence": "curl -k -u \"debuguser:[REDACTED_PASSWORD]\" -H \"Content-Type: application/json\" -X POST https://10.112.121.142/redfish/v1/Sys",
         "immutable": false,
         "created_at": "2026-09-18T18:21:45.407691+00:00"
       },
@@ -15240,7 +15245,7 @@
         "author": "jallred",
         "text": "Connected to target system using IPMI and MTM on DMR-7 platform",
         "source": "Historical Journal Ledger (2024-06-25)",
-        "evidence": "curl -sku \"debuguser:0penBmc1\" -H \"Content-Type: application/json\" -X GET https://10.10.0.100:4099/redfish/v1/Managers/bmc/MctpService/MCTP_I3C_MNG_CPU1",
+        "evidence": "curl -sku \"debuguser:[REDACTED_PASSWORD]\" -H \"Content-Type: application/json\" -X GET https://10.10.0.100:4099/redfish/v1/Managers/bmc/MctpService/MCTP_I3C_MNG_CPU1",
         "immutable": false,
         "created_at": "2026-09-18T18:21:45.409629+00:00"
       },
@@ -25456,28 +25461,28 @@
     },
     {
       "id": "FEAT-101",
-      "title": "Dual-Pipeline Synthesis & Load-Aware Nibbling",
+      "title": "[CONSOLIDATED] Dual-Pipeline Synthesis & Load-Aware Nibbling",
       "origin": {
         "author": "Federated Lab",
-        "text": "Delineates on-demand fast finishing scans (`scan_librarian.py`) from continuous slow-burn historical refinement (`mass_scan.py`). Deep multi-epoch synthesis is strictly bound to off-peak 2:00 AM windows (`field-notes-nightly.timer`) via a single-epoch bounded pass (`--once`), preserving full H2 Lean Sleep VRAM hibernation during daytime working hours.",
+        "text": "Historical Phase 9 dual-pipeline scanner (`mass_scan.py` continuous daemon + H2 Lean Sleep daytime hibernation blackout). Superseded after `LAB-110` retired daytime hibernation and `SPR-110`/`SPR-112.1`/`SPR-116.21` transitioned daytime ingestion to `field_notes/nibble_v2.py` driven by Linux `systemd` `field-notes-nibbler.timer` (`*:00,30`, quiet `02:00\u201305:59`, native `limit=2`).",
         "source": "FeatureTracker.md",
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "Delineates on-demand fast finishing scans (`scan_librarian.py`) from continuous slow-burn historical refinement (`mass_scan.py`). Deep multi-epoch synthesis is strictly bound to off-peak 2:00 AM windows (`field-notes-nightly.timer`) via a single-epoch bounded pass (`--once`), preserving full H2 Lean Sleep VRAM hibernation during daytime working hours.\n\n`scan_librarian.py` (on-demand fast finishing), `mass_scan.py --once` (single-epoch 2AM timer), `field-notes-nightly.timer` systemd unit.",
+        "narrative_context": "Historical Phase 9 dual-pipeline scanner (`mass_scan.py` continuous daemon + H2 Lean Sleep daytime hibernation blackout). Superseded after `LAB-110` retired daytime hibernation and `SPR-110`/`SPR-112.1`/`SPR-116.21` transitioned daytime ingestion to `field_notes/nibble_v2.py` driven by Linux `systemd` `field-notes-nibbler.timer` (`*:00,30`, quiet `02:00\u201305:59`, native `limit=2`).\n\nSuperseded by `[FEAT-416]` (`nibble_v2.py` + `field-notes-nibbler.timer`).",
         "lab_anchors": [
-          "[field_notes/mass_scan.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/mass_scan.py#L22) \u2014 Dual-Pipeline Synthesis & Load-Aware Nibbling."
+          "[field_notes/nibble_v2.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py#L438) \u2014 Superseded by FEAT-416 sparse daytime oneshot nibbler."
         ],
-        "review_notes": "Status: ACTIVE",
+        "review_notes": "Status: CONSOLIDATED (Superseded by [FEAT-416], [LAB-110], and `field_notes/nibble_v2.py` via `field-notes-nibbler.timer` in Sprint 116 Phase 2 Story 116.21)",
         "refinement_version": 1
       },
       "metadata": {
         "tags": [
           "feature",
           "code-anchor",
-          "active"
+          "consolidated (superseded by [feat-416], [lab-110], and `field_notes/nibble_v2.py` via `field-notes-nibbler.timer` in sprint 116 phase 2 story 116.21)"
         ],
-        "status": "ACTIVE",
+        "status": "CONSOLIDATED (Superseded by [FEAT-416], [LAB-110], and `field_notes/nibble_v2.py` via `field-notes-nibbler.timer` in Sprint 116 Phase 2 Story 116.21)",
         "bucket_id": "bucket_5_infra"
       }
     },
@@ -25537,17 +25542,17 @@
     },
     {
       "id": "FEAT-104",
-      "title": "Research Pipeline Ledger",
+      "title": "Research Pipeline Ledger & Recursive Self-Improvement (RSI) Surface",
       "origin": {
         "author": "Federated Lab",
-        "text": "A technical hub mapping ArXiv papers (e.g., TTCS, CLaRa) to specific Lab implementation milestones.",
+        "text": "Compiles ArXiv research pedigree (\"The Researcher's Ledger\") and Recursive Self-Improvement closed loops (`LOOP-001`\u2013`LOOP-006`) directly into sanitized public `www_deploy/research.html` with Option C Hybrid top tabs + sidebar anchor navigation and graceful `.no-js` fallback (retiring legacy `field_notes/research.html` and bypassed `sync_research.sh` per Sprint 116 Phase 2 Story 116.22).",
         "source": "FeatureTracker.md",
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "A technical hub mapping ArXiv papers (e.g., TTCS, CLaRa) to specific Lab implementation milestones.\n\n`research.html` dashboard tracking the intellectual pedigree of the Bicameral Mind.",
+        "narrative_context": "Compiles ArXiv research pedigree (\"The Researcher's Ledger\") and Recursive Self-Improvement closed loops (`LOOP-001`\u2013`LOOP-006`) directly into sanitized public `www_deploy/research.html` with Option C Hybrid top tabs + sidebar anchor navigation and graceful `.no-js` fallback (retiring legacy `field_notes/research.html` and bypassed `sync_research.sh` per Sprint 116 Phase 2 Story 116.22).\n\n`field_notes/research_build.py` invoked by `field_notes/build_site.py` targeting `www_deploy/research.html`.",
         "lab_anchors": [
-          "[field_notes/research.html](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/research.html#L1) \u2014 Research Pipeline Ledger."
+          "[field_notes/research_build.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/research_build.py#L1) \u2014 Direct Class-1 Airlock Compiler for `www_deploy/research.html`."
         ],
         "review_notes": "Status: ACTIVE",
         "refinement_version": 1
@@ -26573,7 +26578,7 @@
       "synthesis": {
         "narrative_context": "Implements a Server-Sent Events transport for the Attendant to allow non-TTY remote tool connectivity.\n\n`GET /events` endpoint in `lab_attendant_v2.py`.\n**High-Fidelity Signal:** Heartbeats include **Live VRAM Characterization**, allowing the Agent to perceive VRAM limits before attempting heavy tool calls.",
         "lab_anchors": [
-          "[monitor/scan_cloudflare.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/monitor/scan_cloudflare.py#L41) \u2014 SSE Evolution (Hot Link)."
+          "documented only (legacy `lab_attendant_v2.py` `GET /events` SSE transport; superseded by V5 Foyer WebSocket in `HomeLabAI/src/v5/foyer/router.py`)."
         ],
         "review_notes": "Status: ACTIVE",
         "refinement_version": 1
@@ -29452,17 +29457,17 @@
     },
     {
       "id": "FEAT-416",
-      "title": "Single-Epoch Nightly Refinement Sweeper & Daytime Ingestion Transition",
+      "title": "Single-Epoch Nightly Refinement Sweeper & Sparse Daytime Nibbler Timer",
       "origin": {
         "author": "Federated Lab",
-        "text": "Prevents background mass scanning from thrashing host memory or conflicting with early morning interactive lab usage, shifting chunk ingestion to explicit daytime batches while maintaining clean host memory.",
+        "text": "Prevents background mass scanning from thrashing host memory or conflicting with overnight maintenance or interactive lab usage, letting Linux `systemd` timers own schedule boundaries cleanly without in-process daemon loops or locks.",
         "source": "FeatureTracker.md",
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "Executes note nibbling and gem refinement in daytime bounded batches (`nibble_v2.py --once` / `--limit 2`), permanently retiring continuous scanning daemons and excising `mass_scan.py` from overnight maintenance per SPR-112.1. The overnight forge preserves a 30-minute quiet thermal soak and memory settlement window (02:00\u201302:30 AM) with dual swap flushing (`flush_swap_residency` and `flush_host_swap`), leaving the 03:00\u201306:00 AM window clean for subconscious dreaming, wisdom refinement, and morning watchdog verification.\n\nDaytime batch invocations of `nibble_v2.py`, oneshot service `field-notes-nightly.service`, `flush_host_swap()`, and `field-notes-nightly.timer` systemd unit.",
+        "narrative_context": "Executes note nibbling in sparse daytime oneshot batches via Linux `systemd` (`field-notes-nibbler.timer` firing every 30 min at `:00,:30`, quiet `02:00\u201305:59` per `[INS-051]`, invoking `nibble_v2.py` with native default `limit=2` and Foyer WS `:8765` preemption via `should_yield()`), permanently retiring the legacy `mass_scan.py` continuous scanning daemon per SPR-112.1 & SPR-116.21. The overnight forge preserves a 30-minute quiet thermal soak and memory settlement window (02:00\u201302:30 AM) with dual swap flushing (`flush_swap_residency` and `flush_host_swap`), leaving the 03:00\u201306:00 AM window clean for subconscious dreaming, wisdom refinement, and morning watchdog verification.\n\n`field-notes-nibbler.timer` + `field-notes-nibbler.service` (`Type=oneshot` \u2192 `field_notes/nibble_v2.py`), `field-notes-nightly.timer`, `field-notes-nightly.service`, and `flush_host_swap()`.",
         "lab_anchors": [
-          "[field_notes/mass_scan.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/mass_scan.py#L375) \u2014 Single-Epoch Refinement Sweeper; `HomeLabAI/src/infra/nightly_forge.py`."
+          "[field_notes/nibble_v2.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py#L438) \u2014 Sparse Daytime Oneshot Nibbler; [HomeLabAI/src/infra/nightly_forge.py](https://github.com/kEnder242/HomeLabAI/blob/main/src/infra/nightly_forge.py#L1) \u2014 Nightly Forge Conveyor Belt."
         ],
         "review_notes": "Status: ACTIVE",
         "refinement_version": 1
@@ -31569,6 +31574,33 @@
         "narrative_context": "async def handle_stream_ingest(self, request): [FEAT-233.7] Real-time token ingestion from decoupled nodes. try: data = await request.json()\n\n`src/v5/foyer/router.py` at line 1204.",
         "lab_anchors": [
           "[src/v5/foyer/router.py](https://github.com/kEnder242/HomeLabAI/blob/main/src/v5/foyer/router.py#L1204) \u2014 Real-time token ingestion from decoupled nodes.."
+        ],
+        "review_notes": "Status: ACTIVE",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "feature",
+          "code-anchor",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_5_infra"
+      }
+    },
+    {
+      "id": "FEAT-233.8",
+      "title": "Internal Pipe vs. Edge Pop Invariant (Decoupled Waterfall)",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "Establishes that BKM-095 Single Delivery Authority Pop is strictly an Edge WebSocket Egress Invariant for conversational channels (`chat`, `pinky`, `voice`). Inter-node backend streaming between accelerator nodes operates freely via async generators and queues, eliminating monolithic string accumulation.",
+        "source": "FeatureTracker.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "Establishes that BKM-095 Single Delivery Authority Pop is strictly an Edge WebSocket Egress Invariant for conversational channels (`chat`, `pinky`, `voice`). Inter-node backend streaming between accelerator nodes operates freely via async generators and queues, eliminating monolithic string accumulation.\n\n`src/v5/foyer/router.py:5260` and `src/logic/cognitive_hub.py:3748,4108`.",
+        "lab_anchors": [
+          "[src/v5/foyer/router.py](https://github.com/kEnder242/HomeLabAI/blob/main/src/v5/foyer/router.py#L5260), [src/logic/cognitive_hub.py](https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py#L3748)"
         ],
         "review_notes": "Status: ACTIVE",
         "refinement_version": 1
@@ -37356,15 +37388,13 @@
       "title": "Heterogeneous Silicon Media Isolation & Dynamic DRM Alignment Standard",
       "origin": {
         "author": "Federated Lab",
-        "text": "Eliminates silent subtitle playback crashes in Jellyfin, prevents GPU driver deadlocks between `iHD` and `nvidia`, and guarantees compute availability for the AI Foyer.",
+        "text": "LAB-123: Heterogeneous Silicon Media Isolation & Dynamic DRM Alignment Standard",
         "source": "FeatureTracker.md",
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "Codifies the architectural boundary and boot-time hardware synchronization for multi-GPU media isolation between dedicated AI compute (NVIDIA RTX 2080 Ti) and hardware-accelerated media transcoding (Intel Arc B580):\n1. **Zero-VRAM NVIDIA Isolation**: 100% of the NVIDIA RTX 2080 Ti (11GB CUDA) VRAM is reserved for local LLM inference (vLLM / llama.cpp / Foyer on port 8088/8765). Media server processes (Jellyfin) are strictly barred from initializing CUDA or NVENC, maintaining 0 MB VRAM overhead.\n2. **Dedicated Arc B580 QSV Pipeline**: Media transcoding is exclusively routed to the Intel Arc B580 (PCI `0000:03:00.0`, Battlemage G21) using Intel QuickSync (`qsv`) with modern codec acceleration (AV1 encode/decode, HEVC 10-bit, VP9, H.264) and VPP tonemapping.\n3. **Dynamic DRM Node Alignment (The Enumeration Trap)**: Linux kernel DRM render node numbers (`/dev/dri/renderD*`) are non-deterministic across reboots and driver unbind/rescan cycles (`renderD128` Haswell iGPU, `renderD129` RTX 2080 Ti, `renderD130` Arc B580). Pinning static node numbers in `encoding.xml` causes severe transcode failure (Intel `iHD` driver failing on NVIDIA GPU during subtitle burning). `jellyfin_autotune.py` resolves the immutable PCI bus token `/dev/dri/by-path/pci-0000:03:00.0-render` to its active `renderD*` node dynamically via `os.path.realpath()`.\n4. **Current State**: `encoding.xml` is actively aligned to `/dev/dri/renderD130` (Arc B580 QSV). Subtitle burning transcode runs at 16.1x realtime with 0 MB NVIDIA VRAM allocation. `jellyfin_autotune.py` has been modernized to enforce this invariant idempotently.\n5. **Next Actions / Target Trajectory**:\n   - Install a systemd oneshot boot service (`jellyfin-drm-sync.service` or via `lab-boot-sentinel.service`) executing `jellyfin_autotune.py` before Jellyfin accepts client playback requests on system boot.\n   - Author `/etc/udev/rules.d/92-jellyfin-arc.rules` to create a permanent `/dev/dri/arc_render` symlink from PCI `0000:03:00.0`.\n   - Maintain multi-tenancy testing to ensure 4K AV1 subtitle transcoding coexists transparently with 35B MoE dual-GPU inference.",
-        "lab_anchors": [
-          "[Portfolio_Dev/field_notes/jellyfin_autotune.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/jellyfin_autotune.py#L1), `/var/lib/jellyfin-data/config/config/encoding.xml`, `Dev_Lab/jellyfin_resolution.md`"
-        ],
+        "narrative_context": "LAB-123: Heterogeneous Silicon Media Isolation & Dynamic DRM Alignment Standard",
+        "lab_anchors": [],
         "review_notes": "Status: ACTIVE",
         "refinement_version": 1
       },
@@ -37375,6 +37405,33 @@
           "active"
         ],
         "status": "ACTIVE",
+        "bucket_id": "bucket_5_infra"
+      }
+    },
+    {
+      "id": "LAB-126",
+      "title": "Dual-Homed Network Precedence, AX210 Microcode Hangs & Powerline Jitter Mitigation Standard",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "Establishes permanent operational guidance for Intel AX210 Wi-Fi card microcode hangs (`iwlwifi err=-5` / `NMI_INTERRUPT_UMAC_FATAL`). When Wi-Fi drops, the host falls back to high-jitter Ethernet over Powerline (`eno1`), which isolates the host from Node KENDER (`192.168.1.26`) and trips false 127.0.0.1 loopback failures during nightly accountability probes. Standardizes route metric precedence (Wi-Fi metric `100` vs Powerline metric `150`), strong AP BSSID pinning (`jason 2` \u2192 `94:18:65:74:9A:38` on 5 GHz Ch 40 to stop 802.11v mesh roaming crashes), `modprobe -r iwlmvm iwlwifi && modprobe iwlwifi` register resets, power management parameter clamps, AX210 microcode step-back to `ty-a0-gf-a0-78.ucode`, and `apt-mark hold` on `linux-firmware` + `linux-firmware-intel-wireless`.",
+        "source": "FeatureTracker.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "Codifies the architectural boundary and boot-time hardware synchronization for multi-GPU media isolation between dedicated AI compute (NVIDIA RTX 2080 Ti) and hardware-accelerated media transcoding (Intel Arc B580):\n1. **Zero-VRAM NVIDIA Isolation**: 100% of the NVIDIA RTX 2080 Ti (11GB CUDA) VRAM is reserved for local LLM inference (vLLM / llama.cpp / Foyer on port 8088/8765). Media server processes (Jellyfin) are strictly barred from initializing CUDA or NVENC, maintaining 0 MB VRAM overhead.\n2. **Dedicated Arc B580 QSV Pipeline**: Media transcoding is exclusively routed to the Intel Arc B580 (PCI `0000:03:00.0`, Battlemage G21) using Intel QuickSync (`qsv`) with modern codec acceleration (AV1 encode/decode, HEVC 10-bit, VP9, H.264) and VPP tonemapping.\n3. **Dynamic DRM Node Alignment (The Enumeration Trap)**: Linux kernel DRM render node numbers (`/dev/dri/renderD*`) are non-deterministic across reboots and driver unbind/rescan cycles (`renderD128` Haswell iGPU, `renderD129` RTX 2080 Ti, `renderD130` Arc B580). Pinning static node numbers in `encoding.xml` causes severe transcode failure (Intel `iHD` driver failing on NVIDIA GPU during subtitle burning). `jellyfin_autotune.py` resolves the immutable PCI bus token `/dev/dri/by-path/pci-0000:03:00.0-render` to its active `renderD*` node dynamically via `os.path.realpath()`.\n4. **Current State**: `encoding.xml` is actively aligned to `/dev/dri/renderD130` (Arc B580 QSV). Subtitle burning transcode runs at 16.1x realtime with 0 MB NVIDIA VRAM allocation. `jellyfin_autotune.py` has been modernized to enforce this invariant idempotently.\n5. **Next Actions / Target Trajectory**:\n   - Install a systemd oneshot boot service (`jellyfin-drm-sync.service` or via `lab-boot-sentinel.service`) executing `jellyfin_autotune.py` before Jellyfin accepts client playback requests on system boot.\n   - Author `/etc/udev/rules.d/92-jellyfin-arc.rules` to create a permanent `/dev/dri/arc_render` symlink from PCI `0000:03:00.0`.\n   - Maintain multi-tenancy testing to ensure 4K AV1 subtitle transcoding coexists transparently with 35B MoE dual-GPU inference.",
+        "lab_anchors": [
+          "[docs/LAB_INFRASTRUCTURE.md](https://github.com/kEnder242/HomeLabAI/blob/main/docs/LAB_INFRASTRUCTURE.md#L702)"
+        ],
+        "review_notes": "Status: ACTIVE | **Code:** [docs/LAB_INFRASTRUCTURE.md](https://github.com/kEnder242/HomeLabAI/blob/main/docs/LAB_INFRASTRUCTURE.md#L702)",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "feature",
+          "code-anchor",
+          "active | **code:** [docs/lab_infrastructure.md](https://github.com/kender242/homelabai/blob/main/docs/lab_infrastructure.md#l702)"
+        ],
+        "status": "ACTIVE | **Code:** [docs/LAB_INFRASTRUCTURE.md](https://github.com/kEnder242/HomeLabAI/blob/main/docs/LAB_INFRASTRUCTURE.md#L702)",
         "bucket_id": "bucket_5_infra"
       }
     },
@@ -37415,9 +37472,9 @@
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "Enforces strict temporal serialization for all overnight maintenance operations, establishing that file race conditions must be resolved by schedule design rather than multi-process file locks. Operations execute as a single-threaded conveyor belt: 02:00\u201302:30 AM LoRA Forge / Thermal Soak & Dual Swap Flush (`flush_swap_residency` & `flush_host_swap`) with quiesced VRAM $\\to$ 02:30\u201303:00 AM Subconscious Dreaming & Wisdom Refinement $\\to$ 03:00\u201305:00 AM Tail Mop-up (Historical Journal-to-DNA Bridge; `mass_scan.py` permanently transitioned to daytime batch execution per SPR-112.1) $\\to$ 05:00\u201306:00 AM Quiescent Buffer (zero jobs) $\\to$ 06:00 AM Morning Probe Watchdog (`[FEAT-608]`). Bars 24/7 background scanning daemons (`field-notes-nibbler.service`) and forbids external batch scripts from directly mutating or truncating files actively tailed by running daemons (`foyer_queue.jsonl`).",
+        "narrative_context": "Enforces strict temporal serialization for all overnight maintenance operations, establishing that file race conditions must be resolved by schedule design rather than multi-process file locks. Operations execute as a single-threaded conveyor belt: 02:00\u201302:30 AM LoRA Forge / Thermal Soak & Dual Swap Flush (`flush_swap_residency` & `flush_host_swap`) with quiesced VRAM $\\to$ 02:30\u201303:00 AM Subconscious Dreaming & Wisdom Refinement $\\to$ 03:00\u201305:00 AM Tail Mop-up (Historical Journal-to-DNA Bridge & `refine_gem.py`) $\\to$ 05:00\u201306:00 AM Quiescent Buffer (zero jobs) $\\to$ 06:00 AM Morning Probe Watchdog (`[FEAT-608]`). Daytime archive ingestion executes strictly outside the 02:00\u201305:59 window via `field-notes-nibbler.timer` (`Type=oneshot` invoking `field_notes/nibble_v2.py` every 30 min with Foyer WS preemption); persistent 24/7 scanning daemons (`mass_scan.py` loop) are permanently retired, and external batch scripts must never directly mutate or truncate files actively tailed by running daemons (`foyer_queue.jsonl`).",
         "lab_anchors": [
-          "[HomeLabAI/src/infra/nightly_forge.py](https://github.com/kEnder242/HomeLabAI/blob/main/src/infra/nightly_forge.py#L1), `field_notes/mass_scan.py`, `HomeLabAI/src/v5/foyer/router.py`"
+          "[HomeLabAI/src/infra/nightly_forge.py](https://github.com/kEnder242/HomeLabAI/blob/main/src/infra/nightly_forge.py#L1), [field_notes/nibble_v2.py](https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py#L438), `HomeLabAI/src/v5/foyer/router.py`"
         ],
         "review_notes": "Status: ACTIVE",
         "refinement_version": 1
@@ -38794,7 +38851,7 @@
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "## BKM-051: Subagent MCP Tool Scoping & Context Ballast Protocol\n**Feature Anchor:** `[FEAT-526]` / `[BKM-051]`  \n**Domain:** OpenAgent Swarm Topology, MCP Overhead Mitigation & Subagent Prompt Budget  \n**Status:** ACTIVE / MANDATORY  \n\n#### 1. The Tool Schema Overhead Problem\nWhen an MCP server exposes many tools (e.g. ICM with 31 tools, LSP with 15 tools), OpenCode injects the full JSON Schema for every single tool into the system prompt of every agent. For child workers, this creates **24,488 tokens of static tool ballast** before reading any code, causing:\n1. Massive prefill dead-air (90+ seconds on unified memory hosts).\n2. Metal VRAM exhaustion (`AI_APICallError: oMLX prefill memory guard rejected this prompt`).\n3. Diluted model attention across dozens of irrelevant tools.\n\n#### 2. The Tool Scoping Law\n1. **Architect Nodes (Atlas / Sisyphus):** Granted full access to `icm_*`, `clara-dna_*`, and research tools to formulate structured plans and recall historical context.\n2. **Worker Nodes (Sisyphus-Junior / Hephaestus):** MUST have heavy and unused MCP tools denied in `oh-my-openagent.json`:\n   ```json\n   \"permission\": {\n     \"edit\": \"allow\",\n     \"icm_*\": \"deny\",\n     \"websearch_*\": \"deny\",\n     \"codegraph_*\": \"deny\",\n     \"question\": \"deny\"\n   }\n   ```\n3. **Target Worker Input Ceiling:** A worker subagent's initial prompt MUST stay below **1,500 tokens**.\n\n---",
+        "narrative_context": "## BKM-051: Subagent MCP Tool Scoping & Context Ballast Protocol\n**Feature Anchor:** `[FEAT-526]` / `[BKM-051]`  \n**Domain:** OpenAgent Swarm Topology, MCP Overhead Mitigation & Subagent Prompt Budget  \n**Status:** ACTIVE / MANDATORY  \n\n#### 1. The Tool Schema Overhead Problem\nWhen an MCP server exposes many tools (e.g. ICM with 31 tools, LSP with 15 tools), OpenCode injects the full JSON Schema for every single tool into the system prompt of every agent. For child workers, this creates **24,488 tokens of static tool ballast** before reading any code, causing:\n1. Massive prefill dead-air (90+ seconds on unified memory hosts).\n2. Metal VRAM exhaustion (`AI_APICallError: oMLX prefill memory guard rejected this prompt`).\n3. Diluted model attention across dozens of irrelevant tools.\n\n#### 2. The Tool Scoping Law\n1. **Architect Nodes (Atlas / Sisyphus):** Granted full access to `icm_*`, `clara-dna_*`, and research tools to formulate structured plans and recall historical context.\n2. **Worker Nodes (Sisyphus-Junior / Hephaestus):** MUST have heavy and unused MCP tools denied in `oh-my-openagent.json`:\n   ```json\n   \"permission\": {\n     \"edit\": \"allow\",\n     \"icm_*\": \"deny\",\n     \"websearch_*\": \"deny\",\n     \"codegraph_*\": \"deny\",\n     \"context7_*\": \"deny\",\n     \"grep_app_*\": \"deny\",\n     \"lsp_*\": \"deny\",\n     \"question\": \"deny\"\n   }\n   ```\n3. **Target Worker Input Ceiling:** A worker subagent's initial prompt MUST stay below **1,500 tokens**.\n\n---",
         "lab_anchors": [
           "HomeLabAI/docs/Protocols.md"
         ],
@@ -38821,7 +38878,7 @@
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "## BKM-049: The Delegation Execution Rulebook (Tri-Loop Story Delegation Protocol)\n**Feature Anchor:** `[FEAT-522]` / `[BKM-049]` / `[BKM-071]` / `[BKM-069]` / `[VIBE-009]`  \n**Domain:** Swarm Delegation, Autonomous Subagent Execution, Story Lifecycle & Execution Invariants  \n**Status:** ACTIVE / MANDATORY  \n\n#### 1. The Tri-Loop Law\n1. **Execution Tiers & Feedback Remediation Boundaries:**\n   * **`[SWARM:LOCAL]` (The 3-Loop Diagnostic Mandate):** When targeting sovereign local silicon (Windows RTX 4090 Kender + macOS M5 Air Brain), the orchestrator MUST execute up to **3 full diagnostic remediation rounds on local silicon** before considering tier escalation:\n     - **Attempt 1a (Initial Specification Dispatch):** Dispatches the baseline 4-anchor story contract.\n     - **Attempt 1b (Diagnostic Remediation Round 1):** Mandatory ingestion of the subagent's `[HANDOVER REFLECTION]` ([INS-009]) and test failure trace; dispatches targeted corrective feedback.\n     - **Attempt 1c (Diagnostic Remediation Round 2):** In-depth adjustment of harness, anchors, or model knobs per **[BKM-071]**.\n     - Local silicon is NEVER abandoned after a single failure. Only after all 3 diagnosed feedback rounds on local silicon are exhausted does the story escalate to Cloud Swarm (`[SWARM:CLOUD]`), followed by Primary Takeover (`[AGY:TAKEOVER]`).\n   * **`[SWARM:CLOUD]` (Direct Cloud Route):** When a story is tagged `[SWARM:CLOUD]`, local attempts are skipped entirely. The dispatch routes directly to Cloud Swarm (Groq / OpenCode Cloud / Big-Pickle / Cohere). If Cloud Swarm fails after feedback remediation, it skips local retries and routes straight to Primary Takeover (`[AGY:TAKEOVER]`).\n   * **`[AGY:PRIMARY]` (Direct Architectural Core):** Architectural scaffolding, protocol governance, and schema bootstrap executed directly by the primary agent.\n2. **Never Blindly Retry (Feedback Loop Mandate):** `delegate.py` is strictly a single-shot execution harness; blind script loops are prohibited. All subsequent dispatches are **Contracted Feedback Loops**, NOT blind re-prompts. Repeating an identical dispatch without injecting diagnosed failure traces or worker reflections is an explicit architectural violation (*\"Definition of Insanity\" Law*).\n3. **Non-Convergence Circuit Breaker:** If a local worker generates degenerate output, enters an unrecoverable non-convergent loop, or demonstrates fundamental capacity failure for a specific task and a viable harness/prompt remedy is not apparent, the orchestrator is authorized to trip the circuit breaker immediately. The orchestrator logs the diagnostic failure reason in the sprint ledger and escalates directly to `[SWARM:CLOUD]` or `[AGY:TAKEOVER]` without burning futile iterations.\n4. **Safe-Patch Mandate (Anti-Bash-Clobber):** Subagents MUST NOT use destructive bash file writes (`cat << 'EOF' >` or `echo >`) on existing codebase files. Subagents must invoke `clara-dna_safe_patch` (or atomic patchers) for existing files, reserving `write` strictly for new standalone files.\n\n#### 2. The 5-Minute Watchdog & Inspection Gate Law\n1. **Inspection Gate, Not an Automatic Kill:** The 5-minute watchdog ceiling is an **Inspection Gate**, not a blind termination trigger. Reaching 5 minutes does NOT mean immediate cancellation.\n2. **Active Progress Probe:** At the 5-minute mark, the orchestrator must inspect the live session:\n   - Query `GET /session/{id}` or `GET /session/{id}/message` to inspect token generation and tool calls.\n   - **Progressing:** If tokens are actively flowing and constructive work is progressing, extend the timer window.\n   - **Stalled:** If token generation is dead, or the agent is spinning in an unresolvable tool retry loop or orphaned subagent wait, only then terminate the attempt.\n3. **Mandatory Zombie Cleanup:** When an attempt is halted, timed out, or interrupted, the harness (`delegate.py`) and orchestrator MUST issue an explicit `POST /session/{id}/abort` frame to the OpenCode REST port (`4097`). Never allow orphaned subagent loops to churn GPU silicon after client disconnects.\n\n#### 3. The Story Owner Tag & Anti-Bypass Guard\n1. **Mandatory Owner Tag in Sprint Stories:** Every story defined in `SPRINT_PLAN_*.md` MUST specify an explicit `Assigned Owner:` tag:\n   - `[SWARM:LOCAL]`: Story is assigned to local silicon execution via `delegate.py` with up to 3 diagnostic remediation rounds on local silicon.\n   - `[SWARM:CLOUD]`: Story is assigned to cloud swarm burst via `delegate.py` directly, skipping local retries.\n   - `[SWARM:ORACLE]`: Story is an architectural evaluation, pre-pass plan certification, or post-sprint regression audit executed via high-reasoning oracle nodes without mutating runtime codebase files.\n   - `[AGY:PRIMARY]`: Story is architectural scaffolding, protocol governance, and schema bootstrap reserved for the primary orchestrator.\n2. **Local-First Default & The 3-Attempt Invariant:** Stories default to local silicon (`[SWARM:LOCAL]`) for targeted code surgery and unit testing. Under `[SWARM:LOCAL]`, AGY is strictly forbidden from directly modifying the target codebase files and must focus entirely on enabling delegation as L1 orchestrator across all 3 local attempts (Attempt 1a baseline, 1b diagnostic remediation, 1c harness/anchor calibration).\n3. **The Escalation Ladder & Last-Resort Takeover:** Only after local silicon exhausts all 3 diagnostic rounds does a story promote to Cloud Swarm (`[SWARM:CLOUD]`). Direct code takeover (`[AGY:TAKEOVER]`) is strictly the final last resort, permissible only after both local and cloud swarms have executed, failed, and logged an explicit diagnostic post-mortem in the sprint report.\n4. **Anti \"Across-the-Board\" Review Trigger:** If 100% of the stories in a sprint phase share the identical assignment tag (e.g. all `[AGY:PRIMARY]`, all `[SWARM:LOCAL]`, or all `[SWARM:CLOUD]`), the orchestrator MUST pause during pre-flight planning to review the distribution. Confirm whether tasks were genuinely evaluated by scope or batched out of convenience. Specifically, 100% `[AGY:PRIMARY]` assignment trips **Pre-Flight Checklist Gate Item 4.1 (`BKM-082 \u00a7GATE`)** and halts sprint planning until leaf code surgeries are decomposed into `[SWARM:LOCAL]`.\n5. **Task Scope & Complexity Tiering Matrix (Assignment Guidance):**\n   To avoid misrouting complex tasks to ultra-compact local weights or burning cloud tokens on trivial edits, story assignment during sprint planning MUST follow this scope tiering matrix:\n   - **`[SWARM:LOCAL]` (Sovereign Bicameral Silicon - Kender 4090 + M5 Air):**\n     * **Scope Boundary:** Single-file or tightly bounded intra-file edits (<2,000 tokens changed), localized unit testing, or well-scoped AST leaf refactoring.\n     * **Requirements:** Deterministic 4-anchor contracts (`[ANCHOR: TARGET]`, `[ANCHOR: INTENT]`, `[ANCHOR: TEST]`, `[ANCHOR: BOUNDARY]`), pre-existing test harnesses, single-repository scope.\n     * **Prohibitions:** Multi-repo or cross-submodule synchronizations, greenfield test harness authoring, wide exploratory search across multiple directories.\n   - **`[SWARM:CLOUD]` (High-Capacity Cloud Swarm - OpenRouter Free / Sisyphus):**\n     * **Scope Boundary:** Multi-file refactorings (>3 files), cross-submodule or cross-repository implementations (e.g. schema/ledger in `Portfolio_Dev` + runtime consumers in `HomeLabAI`), greenfield test suites, and tasks requiring >10,000 tokens of architectural context.\n     * **Requirements:** Clear interface contracts and explicit target file lists.\n   - **`[SWARM:ORACLE]` (Deep Analytical Reasoning - Cohere / High-Reasoning Nodes):**\n     * **Scope Boundary:** Pre-sprint architectural evaluations, regression risk audits, and policy reconciliation without codebase mutations.\n   - **`[AGY:PRIMARY]` (Primary Conductor / Human-in-the-Loop Pair):**\n     * **Scope Boundary:** Systemd daemon lifecycle (`systemctl restart`), port management, physical silicon connectivity and live shakedown (`BKM-024`), sprint roll-up, authority certification, and emergency takeovers (`[AGY:TAKEOVER]`).\n\n#### 4. Sovereign Local Silicon Topology Invariant (KENDER -> Air)\n1. **The Sovereign Conductor & Leaf Worker Pattern:**\n   `[SWARM:LOCAL]` execution MUST strictly adhere to the canonical bicameral silicon topology:\n   - **Conductor (Root Dispatch / Architectural Roles):** Node KENDER (Windows RTX 4090 Ollama: `hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL` / `Atlas` / `Architect`). Receives the sprint story, conducts architecture planning, and dispatches bounded leaf tasks.\n   - **Leaf Worker (Surgical Patching / Execution):** Node Brain (macOS M5 Air MLX via Headroom `:8002`: `TokenAI-zer--Ternary-Bonsai-2-27B-MLX-oQ2-mtp` / `Sisyphus-Junior` or `Daedalus`). Receives spoon-fed 4-anchor tasks, applies atomic `clara-dna_safe_patch` edits, and is strictly forbidden from delegating further (`task: deny`).\n2. **Topology Deviation Invariant:** Any inversion or deviation from this pattern constitutes an immediate operational failure. `delegate.py` and diagnostic monitors MUST enforce this check and fail immediately upon deviation.\n3. **Local 2-Bit Attention & Prompt Noise Guardrail:**\n   - Node Brain (M5 Air) runs `TokenAI-zer--Ternary-Bonsai-2-27B-MLX` packed in 2-bit quantization (`PQ2_0` / `oQ2`). Highly quantized ternary weights have razor-thin attention entropy margins and are susceptible to catastrophic attention collapse when exposed to conflicting instructions or non-essential prompt ballast.\n   - **Prohibition of Contradictory Upstream Hooks:** Hook extensions that inject competing reminders or intrusive task nagging (e.g. `agent-usage-reminder`) MUST remain explicitly disabled (`\"disabled_hooks\": [\"agent-usage-reminder\"]` in `oh-my-openagent.json`) during local worker execution.\n   - **Strict Single-Role Focus:** Leaf workers must receive single, unambiguous objectives. Feeding uncurated diff debris, ambient hook memory bloat, or multi-role tasks to local 2-bit workers triggers repetitive loops (`evaluation_s = evaluation_s`) and constitutes an operational violation.\n\n#### 5. Handover Reflection Ingestion, Live Mandate Audit & Action ([FEAT-654] / [BKM-024])\n1. **Standardized Reflection & Live Gate Tag Capture:** Every delegation dispatch automatically extracts the subagent's `[HANDOVER REFLECTION]` and parses for machine-readable Live Gate tags:\n   - `[LIVE_GATE_PENDING: daemon=<port/name> endpoint=<path> probe=<test_command>]`\n   - `[LIVE_GATE: PASSED]`\n2. **Persistent Storage & Ledger Status:** Reflections, `live_gate_status`, and `live_gate_details` are recorded in `HomeLabAI/data/delegation_ledger.jsonl` and persisted to `icm store -t delegation_feedback`.\n3. **Orchestrator Action on `LIVE_GATE_PENDING` (The Live Gate):**\n   - When `LIVE_GATE_PENDING` is reported, sandbox unit-test passes are strictly **Provisional**.\n   - The primary orchestrator (AGY) is **STRICTLY FORBIDDEN from executing `git commit` or certifying task completion** on sandbox mocks alone.\n   - AGY MUST execute the mandatory live validation actions:\n     1. Hot-reload the live daemon (`POST http://127.0.0.1:8765/reload_residents` or `systemctl --user restart ...`).\n     2. Run the designated live probe / integration test against active daemons and reachable silicon endpoints (`BKM-024`).\n     3. Verify real runtime logs and confirm zero degradation before committing code.\n4. **Orchestrator Action on `LIVE_GATE: PASSED`:** If `[LIVE_GATE: PASSED]` is reported (pure algorithmic logic with 100% genuine execution and zero daemon dependencies), AGY audits git diffs, verifies tests, and certifies the story.\n5. **Action on Missing Tag:** If a subagent modifies codebase logic but omits the Live Gate tag, AGY must treat the story as `LIVE_GATE_PENDING` and perform live daemon verification before committing.\n6. **Inter-Attempt Diagnostic Index:** For all failure diagnosis, prompt tuning, circular trap prevention, and playbook references, proceed immediately to **[BKM-071]**.\n\n#### 7. The Git Backchannel & Inter-Story Cleanliness Law\n1. **The Causal Why (Git as an Active Inter-Tier Channel):**\n   * The Git working tree is NOT merely passive local storage; it is an active **forensic backchannel between Layer 2 (Tactical Conductor) and Layer 3 (Leaf Worker)**. Conductor personas (Atlas on Node KENDER) continuously execute `git status` and `git diff --stat` to verify story isolation and detect rogue file modifications.\n   * **The Failure Mode:** When the primary orchestrator (AGY / L1) withholds `git commit` across stories (e.g. attempting to batch commits at phase boundaries), preceding story changes linger in the working tree as dirty uncommitted files. During the subsequent story, L2's automated scope enforcement inspects `git diff`, cannot distinguish between *prior authorized work* and *L3 scope bleed*, assumes L3 went rogue, and executes `git checkout -- <file>`. This inadvertently destroys preceding stories.\n2. **The Mandate (Immediate Per-Story Checkpoint):**\n   * The primary orchestrator (AGY / L1) MUST execute an atomic `git commit` immediately upon certifying each story, before dispatching the next story.\n3. **Prohibition of Multi-Story Dirty Trees:**\n   * Leaving uncommitted modifications in the workspace across story dispatches is strictly forbidden. Every dispatch MUST start from a clean, unambiguous Git HEAD so L2's scope-enforcement lens reflects 100% active-story changes.\n\n#### 8. Canonical Story Argument Law (Dotted Identifier Mandate)\n1. **The Invariant Formatting Law:**\n   * All dispatch launchers (`delegate.py --story <id>`), JIT checkpoints (`clara-dna_jit_checkpoint`), and sprint telemetry analyzers MUST format the story argument in **canonical dotted notation**: `<sprint>.<story_index>` (e.g. `102.1`, `102.9`, `102.10`, `101.15`).\n2. **Prohibition of Un-dotted and Free-form Prefixes:**\n   * Passing un-dotted integers (`--story 1029`) or free-form strings (`--story \"STORY 1029\"`) is strictly prohibited. Un-dotted notation breaks regex deduplication in `sprint_telemetry.py`, prevents correlation between conductor `delegate.py` records and worker `jit_checkpoint` records, and pollutes public web feeds with undecorated stubs.\n\n#### 9. Primary Conductor Telemetry Mandate (`--log-agy`)\n1. **The Invariant Law:**\n   * Whenever AGY executes directly as Primary Conductor (`[AGY:PRIMARY]`), executes an emergency takeover, or certifies an architectural story that bypassed OpenCode headless delegation, AGY MUST record its actual conductor tokens and duration to `delegation_ledger.jsonl` using:\n     `HomeLabAI/.venv/bin/python3 HomeLabAI/src/tests/delegate.py --log-agy --sprint <S> --story <S.N> --title \"<Title>\" --tokens <T> --duration <D>`\n2. **Preventing Telemetry Blindness:**\n   * Omitting AGY logging leaves the Primary Conductor tracked at 0 tokens in public and web telemetry (`delegation_runs.json`). Conductor expenditures represent true lab development volume and must be committed alongside swarm dispatches.\n\n---",
+        "narrative_context": "## BKM-049: The Delegation Execution Rulebook (Tri-Loop Story Delegation Protocol)\n**Feature Anchor:** `[FEAT-522]` / `[BKM-049]` / `[BKM-071]` / `[BKM-069]` / `[VIBE-009]`  \n**Domain:** Swarm Delegation, Autonomous Subagent Execution, Story Lifecycle & Execution Invariants  \n**Status:** ACTIVE / MANDATORY  \n\n#### 1. The Tri-Loop Law\n1. **Execution Tiers & Feedback Remediation Boundaries:**\n   * **`[SWARM:LOCAL]` (The 3-Loop Diagnostic Mandate):** When targeting sovereign local silicon (Windows RTX 4090 Kender + macOS M5 Air Brain), the orchestrator MUST execute up to **3 full diagnostic remediation rounds on local silicon** before considering tier escalation:\n     - **Attempt 1a (Initial Specification Dispatch):** Dispatches the baseline 4-anchor story contract.\n     - **Attempt 1b (Diagnostic Remediation Round 1):** Mandatory ingestion of the subagent's `[HANDOVER REFLECTION]` ([INS-009]) and test failure trace; dispatches targeted corrective feedback.\n     - **Attempt 1c (Diagnostic Remediation Round 2):** In-depth adjustment of harness, anchors, or model knobs per **[BKM-071]**.\n     - Local silicon is NEVER abandoned after a single failure. Only after all 3 diagnosed feedback rounds on local silicon are exhausted does the story escalate to Cloud Swarm (`[SWARM:CLOUD]`), followed by Primary Takeover (`[AGY:TAKEOVER]`).\n   * **`[SWARM:CLOUD]` (Direct Cloud Route - Single Shot):** When a story is tagged `[SWARM:CLOUD]`, local attempts are skipped entirely. The dispatch routes directly to Cloud Swarm (Groq / OpenCode Cloud / Big-Pickle / Cohere). Cloud stories receive **exactly one dispatch attempt (1 try, 0 retries)**. If that single cloud attempt fails or times out, it escalates to Primary Takeover (`[AGY:TAKEOVER]`) for that story only.\n   * **`[AGY:PRIMARY]` (Direct Architectural Core):** Architectural scaffolding, protocol governance, and schema bootstrap executed directly by the primary agent.\n2. **Never Blindly Retry (Feedback Loop Mandate):** `delegate.py` is strictly a single-shot execution harness; blind script loops are prohibited. All subsequent dispatches are **Contracted Feedback Loops**, NOT blind re-prompts. Repeating an identical dispatch without injecting diagnosed failure traces or worker reflections is an explicit architectural violation (*\"Definition of Insanity\" Law*).\n3. **Non-Convergence Circuit Breaker:** If a local worker generates degenerate output, enters an unrecoverable non-convergent loop, or demonstrates fundamental capacity failure for a specific task and a viable harness/prompt remedy is not apparent, the orchestrator is authorized to trip the circuit breaker immediately. The orchestrator logs the diagnostic failure reason in the sprint ledger and escalates directly to `[SWARM:CLOUD]` or `[AGY:TAKEOVER]` without burning futile iterations.\n4. **Safe-Patch Mandate (Anti-Bash-Clobber):** Subagents MUST NOT use destructive bash file writes (`cat << 'EOF' >` or `echo >`) on existing codebase files. Subagents must invoke `clara-dna_safe_patch` (or atomic patchers) for existing files, reserving `write` strictly for new standalone files.\n\n#### 2. The 5-Minute Watchdog & Inspection Gate Law\n1. **Inspection Gate, Not an Automatic Kill:** The 5-minute watchdog ceiling is an **Inspection Gate**, not a blind termination trigger. Reaching 5 minutes does NOT mean immediate cancellation.\n2. **Active Progress Probe:** At the 5-minute mark, the orchestrator must inspect the live session:\n   - Query `GET /session/{id}` or `GET /session/{id}/message` to inspect token generation and tool calls.\n   - **Progressing:** If tokens are actively flowing and constructive work is progressing, extend the timer window.\n   - **Stalled:** If token generation is dead, or the agent is spinning in an unresolvable tool retry loop or orphaned subagent wait, only then terminate the attempt.\n3. **Mandatory Zombie Cleanup:** When an attempt is halted, timed out, or interrupted, the harness (`delegate.py`) and orchestrator MUST issue an explicit `POST /session/{id}/abort` frame to the OpenCode REST port (`4097`). Never allow orphaned subagent loops to churn GPU silicon after client disconnects.\n\n#### 3. The Story Owner Tag & Anti-Bypass Guard\n1. **Mandatory Owner Tag in Sprint Stories:** Every story defined in `SPRINT_PLAN_*.md` MUST specify an explicit `Assigned Owner:` tag:\n   - `[SWARM:LOCAL]`: Story is assigned to local silicon execution via `delegate.py` with up to 3 diagnostic remediation rounds on local silicon.\n   - `[SWARM:CLOUD]`: Story is assigned to cloud swarm burst via `delegate.py` directly, skipping local retries.\n   - `[SWARM:ORACLE]`: Story is an architectural evaluation, pre-pass plan certification, or post-sprint regression audit executed via high-reasoning oracle nodes without mutating runtime codebase files.\n   - `[AGY:PRIMARY]`: Story is architectural scaffolding, protocol governance, and schema bootstrap reserved for the primary orchestrator.\n2. **Local-First Default & The 3-Attempt Invariant:** Stories default to local silicon (`[SWARM:LOCAL]`) for targeted code surgery and unit testing. Under `[SWARM:LOCAL]`, AGY is strictly forbidden from directly modifying the target codebase files and must focus entirely on enabling delegation as L1 orchestrator across all 3 local attempts (Attempt 1a baseline, 1b diagnostic remediation, 1c harness/anchor calibration).\n3. **The Escalation Ladder & Last-Resort Takeover:** Only after local silicon exhausts all 3 diagnostic rounds does a story promote to Cloud Swarm (`[SWARM:CLOUD]`). Direct code takeover (`[AGY:TAKEOVER]`) is strictly the final last resort, permissible only after both local and cloud swarms have executed, failed, and logged an explicit diagnostic post-mortem in the sprint report.\n4. **Anti \"Across-the-Board\" Review Trigger:** If 100% of the stories in a sprint phase share the identical assignment tag (e.g. all `[AGY:PRIMARY]`, all `[SWARM:LOCAL]`, or all `[SWARM:CLOUD]`), the orchestrator MUST pause during pre-flight planning to review the distribution. Confirm whether tasks were genuinely evaluated by scope or batched out of convenience. Specifically, 100% `[AGY:PRIMARY]` assignment trips **Pre-Flight Checklist Gate Item 4.1 (`BKM-082 \u00a7GATE`)** and halts sprint planning until leaf code surgeries are decomposed into `[SWARM:LOCAL]`.\n5. **Task Scope & Complexity Tiering Matrix (Assignment Guidance):**\n   To avoid misrouting complex tasks to ultra-compact local weights or burning cloud tokens on trivial edits, story assignment during sprint planning MUST follow this scope tiering matrix:\n   - **`[SWARM:LOCAL]` (Sovereign Bicameral Silicon - Kender 4090 + M5 Air):**\n     * **Scope Boundary:** Single-file or tightly bounded intra-file edits (<2,000 tokens changed), localized unit testing, or well-scoped AST leaf refactoring.\n     * **Requirements:** Deterministic 4-anchor contracts (`[ANCHOR: TARGET]`, `[ANCHOR: INTENT]`, `[ANCHOR: TEST]`, `[ANCHOR: BOUNDARY]`), pre-existing test harnesses, single-repository scope.\n     * **Prohibitions:** Multi-repo or cross-submodule synchronizations, greenfield test harness authoring, wide exploratory search across multiple directories.\n   - **`[SWARM:CLOUD]` (High-Capacity Cloud Swarm - OpenRouter Free / Sisyphus):**\n     * **Scope Boundary:** Multi-file refactorings (>3 files), cross-submodule or cross-repository implementations (e.g. schema/ledger in `Portfolio_Dev` + runtime consumers in `HomeLabAI`), greenfield test suites, and tasks requiring >10,000 tokens of architectural context.\n     * **Requirements:** Clear interface contracts and explicit target file lists.\n   - **`[SWARM:ORACLE]` (Deep Analytical Reasoning - Cohere / High-Reasoning Nodes):**\n     * **Scope Boundary:** Pre-sprint architectural evaluations, regression risk audits, and policy reconciliation without codebase mutations.\n   - **`[AGY:PRIMARY]` (Primary Conductor / Human-in-the-Loop Pair):**\n     * **Scope Boundary:** Systemd daemon lifecycle (`systemctl restart`), port management, physical silicon connectivity and live shakedown (`BKM-024`), sprint roll-up, authority certification, and emergency takeovers (`[AGY:TAKEOVER]`).\n6. **Anti-Bleeding Story Isolation Invariant (No Blanket Takeovers):**\n   Escalation is strictly story-scoped. A failure or timeout on Story $N$ (whether local or cloud) that triggers `[AGY:TAKEOVER]` applies exclusively to Story $N$. It is strictly prohibited for an agent to infer widespread swarm failure or grant itself blanket takeover authority for subsequent stories. Story $N+1$ MUST reset to its assigned tier (`[SWARM:LOCAL]` or `[SWARM:CLOUD]`) and receive its full independent allocation of attempts.\n\n#### 4. Sovereign Local Silicon Topology Invariant (KENDER -> Air)\n1. **The Sovereign Conductor & Leaf Worker Pattern:**\n   `[SWARM:LOCAL]` execution MUST strictly adhere to the canonical bicameral silicon topology:\n   - **Conductor (Root Dispatch / Architectural Roles):** Node KENDER (Windows RTX 4090 Ollama: `hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL` / `Atlas` / `Architect`). Receives the sprint story, conducts architecture planning, and dispatches bounded leaf tasks.\n   - **Leaf Worker (Surgical Patching / Execution):** Node Brain (macOS M5 Air oMLX via Headroom `:8002` with `\"options\": {\"compress\": false}`: dynamic `my-m5-mlx/default` \u2192 `Tess-4.5-26B-A3B-oQ3e`, `affine8` KV, `dflash2` drafter / `Sisyphus-Junior` or `Daedalus`). Receives spoon-fed 4-anchor tasks, applies atomic `clara_dna_safe_patch` edits, and is strictly forbidden from delegating further (`task: deny`).\n2. **Topology Deviation Invariant:** Any inversion or deviation from this pattern constitutes an immediate operational failure. `delegate.py` and diagnostic monitors MUST enforce this check and fail immediately upon deviation.\n3. **Local Quantized Worker Attention, Lossless Blueprint & Prompt Noise Guardrail:**\n   - Node Brain (M5 Air) runs `Tess-4.5-26B-A3B-oQ3e` (`affine8` KV, `dflash2`, `reasoningEffort: \"minimal\"` for L3 workers; superseded 2-bit `Ternary-Bonsai-2-27B` in Sprint 116.0 Phase 2). Quantized local MoE/ternary weights remain sensitive to prompt noise and lossy proxy compression.\n   - **Mandatory Lossless Blueprint Guardrail (`Dev_Lab` `f1842f8`):** OpenCode `my-m5-mlx` model entries MUST set `\"options\": {\"compress\": false}` so `:8002` `headroom.compress()` (`router:text:0.59`) never strips `<div`, `const`, `=>`, or emits `<<ccr:...>>` stubs inside staged `clara_dna_jit_research` blueprints.\n   - **Prohibition of Contradictory Upstream Hooks:** Hook extensions that inject competing reminders or intrusive task nagging (e.g. `agent-usage-reminder`) MUST remain explicitly disabled (`\"disabled_hooks\": [\"agent-usage-reminder\"]` in `oh-my-openagent.json`) during local worker execution.\n   - **Strict Single-Role Focus:** Leaf workers must receive single, unambiguous objectives with verbatim multi-line anchored `old_pattern`/`new_pattern` blocks (`BKM-071`). Feeding uncurated diff debris, ambient hook memory bloat, or multi-role tasks to local workers triggers repetitive loops and constitutes an operational violation.\n\n#### 5. Handover Reflection Ingestion, Live Mandate Audit & Action ([FEAT-654] / [BKM-024])\n1. **Standardized Reflection & Live Gate Tag Capture:** Every delegation dispatch automatically extracts the subagent's `[HANDOVER REFLECTION]` and parses for machine-readable Live Gate tags:\n   - `[LIVE_GATE_PENDING: daemon=<port/name> endpoint=<path> probe=<test_command>]`\n   - `[LIVE_GATE: PASSED]`\n2. **Persistent Storage & Ledger Status:** Reflections, `live_gate_status`, and `live_gate_details` are recorded in `HomeLabAI/data/delegation_ledger.jsonl` and persisted to `icm store -t delegation_feedback`.\n3. **Orchestrator Action on `LIVE_GATE_PENDING` (The Live Gate):**\n   - When `LIVE_GATE_PENDING` is reported, sandbox unit-test passes are strictly **Provisional**.\n   - The primary orchestrator (AGY) is **STRICTLY FORBIDDEN from executing `git commit` or certifying task completion** on sandbox mocks alone.\n   - AGY MUST execute the mandatory live validation actions:\n     1. Hot-reload the live daemon (`POST http://127.0.0.1:8765/reload_residents` or `systemctl --user restart ...`).\n     2. Run the designated live probe / integration test against active daemons and reachable silicon endpoints (`BKM-024`).\n     3. Verify real runtime logs and confirm zero degradation before committing code.\n4. **Orchestrator Action on `LIVE_GATE: PASSED`:** If `[LIVE_GATE: PASSED]` is reported (pure algorithmic logic with 100% genuine execution and zero daemon dependencies), AGY audits git diffs, verifies tests, and certifies the story.\n5. **Action on Missing Tag:** If a subagent modifies codebase logic but omits the Live Gate tag, AGY must treat the story as `LIVE_GATE_PENDING` and perform live daemon verification before committing.\n6. **Inter-Attempt Diagnostic Index:** For all failure diagnosis, prompt tuning, circular trap prevention, and playbook references, proceed immediately to **[BKM-071]**.\n\n#### 7. The Git Backchannel & Inter-Story Cleanliness Law\n1. **The Causal Why (Git as an Active Inter-Tier Channel):**\n   * The Git working tree is NOT merely passive local storage; it is an active **forensic backchannel between Layer 2 (Tactical Conductor) and Layer 3 (Leaf Worker)**. Conductor personas (Atlas on Node KENDER) continuously execute `git status` and `git diff --stat` to verify story isolation and detect rogue file modifications.\n   * **The Failure Mode:** When the primary orchestrator (AGY / L1) withholds `git commit` across stories (e.g. attempting to batch commits at phase boundaries), preceding story changes linger in the working tree as dirty uncommitted files. During the subsequent story, L2's automated scope enforcement inspects `git diff`, cannot distinguish between *prior authorized work* and *L3 scope bleed*, assumes L3 went rogue, and executes `git checkout -- <file>`. This inadvertently destroys preceding stories.\n2. **The Mandate (Immediate Per-Story Checkpoint):**\n   * The primary orchestrator (AGY / L1) MUST execute an atomic `git commit` immediately upon certifying each story, before dispatching the next story.\n3. **Prohibition of Multi-Story Dirty Trees:**\n   * Leaving uncommitted modifications in the workspace across story dispatches is strictly forbidden. Every dispatch MUST start from a clean, unambiguous Git HEAD so L2's scope-enforcement lens reflects 100% active-story changes.\n\n#### 8. Canonical Story Argument Law (Dotted Identifier Mandate)\n1. **The Invariant Formatting Law:**\n   * All dispatch launchers (`delegate.py --story <id>`), JIT checkpoints (`clara-dna_jit_checkpoint`), and sprint telemetry analyzers MUST format the story argument in **canonical dotted notation**: `<sprint>.<story_index>` (e.g. `102.1`, `102.9`, `102.10`, `101.15`).\n2. **Prohibition of Un-dotted and Free-form Prefixes:**\n   * Passing un-dotted integers (`--story 1029`) or free-form strings (`--story \"STORY 1029\"`) is strictly prohibited. Un-dotted notation breaks regex deduplication in `sprint_telemetry.py`, prevents correlation between conductor `delegate.py` records and worker `jit_checkpoint` records, and pollutes public web feeds with undecorated stubs.\n\n#### 9. Primary Conductor Telemetry Mandate (`--log-agy`)\n1. **The Invariant Law:**\n   * Whenever AGY executes directly as Primary Conductor (`[AGY:PRIMARY]`), executes an emergency takeover, or certifies an architectural story that bypassed OpenCode headless delegation, AGY MUST record its actual conductor tokens and duration to `delegation_ledger.jsonl` using:\n     `HomeLabAI/.venv/bin/python3 HomeLabAI/src/tests/delegate.py --log-agy --sprint <S> --story <S.N> --title \"<Title>\" --tokens <T> --duration <D>`\n2. **Preventing Telemetry Blindness:**\n   * Omitting AGY logging leaves the Primary Conductor tracked at 0 tokens in public and web telemetry (`delegation_runs.json`). Conductor expenditures represent true lab development volume and must be committed alongside swarm dispatches.\n\n---",
         "lab_anchors": [
           "HomeLabAI/docs/Protocols.md"
         ],
@@ -39253,7 +39310,7 @@
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "## BKM-069: The Loop Ledger Protocol (Feedback Loop Registry)\n**Feature / Vibe Anchor:** `[VIBE-009]` / `[BKM-069]` / `[BKM-068]`  \n**Colloquial Alias:** \"The Loop Ledger Protocol\"  \n**Domain:** Architecture, Governance, Emergent Systems, Feedback Loops  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Principle & Vibe Grounding\nGoverned by **`VIBE-009` (Feedback Loops as Complexity Engines)**: Systems achieve resilience, continuous self-correction, and emergent intelligence not from static constraints, but from active, layered feedback loops. Rather than presuming a fixed inventory of loops, the Federated Lab dynamically identifies, harvests, and registers feedback loops as they emerge across software, hardware, and cognitive layers.\n\n### 2. Canonical Registry Location\n* **Primary Ledger File:** `Portfolio_Dev/field_notes/data/loop_ledger.jsonl`\n* **Human Architectural Summary:** `Portfolio_Dev/field_notes/data/LOOP_LEDGER.md`\n\n### 3. Registry Schema & Entry Criteria\nEvery feedback loop identified in the lab is recorded in the Loop Ledger with the following core dimensions:\n1. **Loop Identifier & Name:** Unique key and descriptive title for the feedback mechanism.\n2. **Vibe & Complexity Driver (`VIBE-009`):** How this specific loop drives self-correction, backpressure, or anti-fragility in the lab.\n3. **Signal Emitter (Source):** The component, daemon, sentinel, model, or probe generating the feedback signal.\n4. **Signal Consumer (Actuator / Gate):** The downstream receptor that actively ingests the feedback and executes a state transition, retry adjustment, metric gate, or dataset mutation.\n5. **Operational Horizon / Cadence:** The temporal boundary when the loop triggers (e.g., synchronous turn boundary, sub-minute stream, nightly maintenance window, post-sprint closeout).\n6. **Lifecycle State:** Status of the feedback loop (`EMERGING`, `ACTIVE`, or `REFINED`).\n\n\n\n---",
+        "narrative_context": "## BKM-069: The Loop Ledger Protocol (Feedback Loop Registry)\n**Feature / Vibe Anchor:** `[VIBE-009]` / `[BKM-069]` / `[BKM-068]`  \n**Colloquial Alias:** \"The Loop Ledger Protocol\"  \n**Domain:** Architecture, Governance, Emergent Systems, Feedback Loops  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Principle & Vibe Grounding\nGoverned by **`VIBE-009` (Feedback Loops as Complexity Engines)**: Systems achieve resilience, continuous self-correction, and emergent intelligence not from static constraints, but from active, layered feedback loops. Rather than presuming a fixed inventory of loops, the Federated Lab dynamically identifies, harvests, and registers feedback loops as they emerge across software, hardware, and cognitive layers.\n\n### 2. Canonical Registry Location\n* **Primary Ledger File:** `Portfolio_Dev/field_notes/data/loop_ledger.jsonl`\n* **Human Architectural Summary:** `Portfolio_Dev/field_notes/data/LOOP_LEDGER.md`\n\n### 3. Registry Schema & Entry Criteria\nEvery feedback loop identified in the lab is recorded in the Loop Ledger with the following core dimensions:\n1. **Loop Identifier & Name:** Unique key and descriptive title for the feedback mechanism.\n2. **Vibe & Complexity Driver (`VIBE-009`):** How this specific loop drives self-correction, backpressure, or anti-fragility in the lab.\n3. **Signal Emitter (Source):** The component, daemon, sentinel, model, or probe generating the feedback signal.\n4. **Signal Consumer (Actuator / Gate):** The downstream receptor that actively ingests the feedback and executes a state transition, retry adjustment, metric gate, or dataset mutation.\n5. **Operational Horizon / Cadence:** The temporal boundary when the loop triggers (e.g., synchronous turn boundary, sub-minute stream, nightly maintenance window, post-sprint closeout).\n6. **Lifecycle State:** Status of the feedback loop (`EMERGING`, `ACTIVE`, or `REFINED`).\n7. **Graduation & Non-Starvation Invariant (`Story 116.20`):** Rotational feedback loops (e.g., `LOOP-004` `refine_gem.py`) MUST enforce bounded pass caps (`MAX_ROTATION_PASSES = 6`) and diminishing-returns graduation (`diminishing_returns_l0` after `>= 3` consecutive zero-delta passes at L0/L1, or `rotation_pass_cap` at `6` passes) so non-improving items vacate active slots immediately without deleting archive provenance, and MUST emit honest `STALLED` ledger telemetry after `>= 2` consecutive zero-progress epochs rather than masking deadlocks as `STABLE`.\n\n\n\n---",
         "lab_anchors": [
           "HomeLabAI/docs/Protocols.md"
         ],
@@ -39577,7 +39634,7 @@
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "## BKM-086: The Paved-Path Sprint Protocol (AFK / Sovereign Execution)\n**Feature Anchor:** `[BKM-086]` / `[BKM-082]` / `[BKM-085]` / `[BKM-030]` / `[BKM-043]` / `[BKM-049]` / `[BKM-006]` / `[BKM-007]` / `[BKM-024]` / `[BKM-084]` / `[Law-9]`  \n**Colloquial Aliases:** \"AFK Sprint\", \"Paved Sprint\", \"The Grounded Sprint\", \"Sovereign Execution Pipeline\"  \n**Tags:** `#afk_sprint`, `#paved_sprint`, `#grounded_sprint`, `#autonomous_execution`, `#bkm_049_anti_bypass`, `#tri_anchor`  \n**Domain:** Autonomous Agentic Sprints, Long-Running Hands-Off Workflows, Multi-Agent Swarm Orchestration  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Core Law: Autonomy Through Paved Trust\nWhen an operator commands an **\"AFK Sprint\"**, **\"Paved Sprint\"**, or **\"Grounded Sprint\"** (used interchangeably), the agent is granted full autonomous momentum to plan, delegate, execute, and certify a sprint without stopping for turn-by-turn conversational permission.\n\nThis autonomy is NOT unconstrained liberty\u2014it is earned and maintained strictly through the **Four Invariant Pillars of Paved Trust**:\n\n#### Pillar 1: Explicit Grounding & Pre-Regression Archaeology (`BKM-082` + `BKM-085`)\n- **Zero Speculative Editing:** The agent MUST NOT guess or invent requirements. \n- **The 3-Phase Excavation Mandate:**\n  1. *Phase 1 (Sprint Intent)*: Query `sprint_dna` to discover the original technical/business pressures before touching code.\n  2. *Phase 2 (Git Baseline & Post-Commit Merit)*: Inspect the baseline commit immediately prior to the divergence to understand what worked cleanly before the change. Simultaneously, evaluate the regressing commit with merit to understand the historical constraints and temporary scaffolding that existed at that time.\n  3. *Phase 3 (DNA Invariant Alignment)*: Compare intent against `FeatureTracker.md` and `Protocols.md` to solve the original requirement using modern shared capabilities rather than ad-hoc bypasses.\n\n#### Pillar 2: Deterministic 4-Anchor Planning & Mistake Prevention (`BKM-030` + `BKM-043` + `BKM-081`)\n- **The 4-Anchor Standard is Mandatory on Every Story:**\n  1. *Anchor 1 (Target Files & Line Numbers)*: Explicit file paths and exact line ranges.\n  2. *Anchor 2 (Verification Command)*: Concrete, executable test commands (e.g. `pytest ... -v`).\n  3. *Anchor 3 (Verbatim Code Specs)*: Exact function signatures, parameter names, and dictionary keys.\n  4. *Anchor 4 (DNA Links)*: Concrete `[FEAT-xxx]` and `[BKM-xxx]` tags.\n- **Pre-Flight Mistakes Avoided Ledger (`BKM-081`)**: Explicitly record what traps must be avoided based on past sprint retrospectives before authoring code.\n\n#### Pillar 3: Structured Delegation & The Strict Anti-Bypass Guard (`BKM-049` + `BKM-006`)\n- **Conscious Avoidance of the Self-Promotion Trap:**\n  - `[SWARM:LOCAL]` (Atlas on RTX 4090 via port 4097): Preferred default for targeted code surgery, parameter plumbing, and unit test assertions. Under `[SWARM:LOCAL]`, AGY is strictly forbidden from taking over code authoring and must focus entirely on enabling delegation as L1 orchestrator across all 3 local attempts.\n  - `[SWARM:CLOUD]` (Sisyphus / Nemotron / DeepSeek): Escalation tier when local silicon exhausts all 3 diagnostic remediation rounds, or for heavy cross-subsystem architectural refactoring.\n  - `[L1 Orchestrator]`: Directs end-to-end task flow, authors 4-anchor specifications, provides diagnostic feedback to local/cloud workers, evaluates live verification probes, and manages daemon lifecycles.\n- **THE ANTI-BYPASS INVARIANT & ESCALATION LADDER (Strictly Enforced):**\n  When a story is tagged `[SWARM:LOCAL]`, dispatch MUST execute through the delegation harness (`HomeLabAI/src/tests/delegate.py`). AGY enables the worker as L1 through 3 diagnosed attempts before promoting to `[SWARM:CLOUD]`. Direct code takeover (`[AGY:TAKEOVER]`) is strictly the final last resort, permissible only after both local and cloud swarm tiers have executed, failed their required diagnostic remediation rounds, and logged an explicit diagnostic post-mortem.\n\n#### Pillar 4: Adversarial Audit & Physical Silicon Certification (`BKM-007` + `BKM-024` + `INS-047`)\n- **Pre-Flight Adversarial Review:** Run Cloud Oracle audit on the sprint plan via the delegation harness (`python3 HomeLabAI/src/tests/delegate.py --mode oracle --dir Portfolio_Dev` $\\to$ `ORACLE_REVIEW_SPRINT_*.md`, governed by `[BKM-061]`) to challenge assumptions and expose blind spots before code dispatch. (Note: The FastMCP tool `clara-dna_ask_oracle` under `[BKM-080]` is strictly an L2 worker-to-Tier-1 clean-kill escalation tool, NOT the pre-flight sprint reviewer).\n- **Offline Harness Gate:** Unit and replay test suites (`FEAT-645`) must pass 100% green without mocks masking live behavior.\n- **LIVE IS KING (`BKM-024` / `INS-047`):** Final story and sprint certification mandates testing against the physical running daemon (`lab-attendant.service` matching Git HEAD) and live reachable silicon endpoints via synthetic probe injection. Sandbox unit tests alone are never sufficient for sprint closure.\n\n### 1.1 Checklist & Artifact Currency Standard (The Idempotency & Level-of-Entry Rule)\n`BKM-086` can be treated as an operational checklist:\n- **Digital Checkbox Paper Trail**: The AFK checklist lives directly inside the active sprint plan (`SPRINT_PLAN_*.md`) as an interactive markdown checklist (`- [ ] / - [x]`). Avoid standalone scratch files; digitally checking each box forces deliberate verification and creates a durable paper trail that prevents glossing over pre-flight gates.\n- **Idempotent Execution**: Paved paths do not need to be followed twice **ONLY WHEN** the BKM flow has **ALREADY** been followed and the corresponding artifacts (grounding, 4-anchor plans, delegation targets, and test harnesses) are **CURRENT**.\n- **Level-of-Entry Flow-Down**: Any additions, scope changes, or newly introduced stories **MUST** trigger a new path flow at the exact level they were added (e.g., introducing a new story mandates Grounding $\\to$ 4-Anchor Specification $\\to$ Delegation/Verification, rather than jumping directly to execution or skipping preceding BKM gates).\n\n### 1.2 The Waiver Scope Law (Anti-Waiver Bleed Invariant)\nOperator waivers (e.g., *\"don't use local delegation for this phase\"*, *\"skip oracle audit\"*, *\"assign AGY primary\"*) are strictly **ephemeral, non-transferable, and temporally bounded**:\n1. **Single-Phase Expiration**: An operator waiver expires automatically upon completion of the specific phase or sprint in which it was granted.\n2. **Strict Anti-Bleed Invariant**: An agent is strictly forbidden from carrying a historical waiver forward across sprint or phase boundaries. Treating a past tactical allowance as permanent architectural permission (\"Waiver Bleed\") is a severe protocol failure.\n3. **Explicit Renewal Mandate**: If an agent believes driver, systemd, or hardware risks still justify bypassing local delegation in a new sprint or phase, it MUST explicitly request a fresh waiver from the operator in chat text before authoring the plan. Self-granting a waiver based on prior conversations is null and void.\n\n### 2. Operational Trigger & Protocol Loop\nWhen commanded to run an **AFK Sprint** or **Paved Sprint**:\n1. Check out an isolated sprint branch (`sprint-<ID>`).\n2. Execute the 4-Pillar Pipeline continuously until all stories are certified or an unresolvable grounding gap is reached.\n3. Maintain the Dropped Threads Ledger (`BKM-084`) and Conversational Continuity (`Law 9`) on all interim updates.\n4. Fast-forward merge back to `main` only after full regression verification and physical daemon certification.\n5. **Handover via BKM-007 (The Heads-Up Protocol)**: Formally exit the autonomous cycle by delivering the full **BKM-007 Heads-Up Report**. Exiting Heads Down is strictly invalid without passing the **Mandatory Live Silicon Probe Gate (`BKM-024` / `INS-010` / `INS-047`)**. Offline unit test passes alone NEVER permit closing an AFK / Heads Down cycle.\n\n---",
+        "narrative_context": "## BKM-086: The Paved-Path Sprint Protocol (AFK / Sovereign Execution)\n**Feature Anchor:** `[BKM-086]` / `[BKM-082]` / `[BKM-085]` / `[BKM-030]` / `[BKM-043]` / `[BKM-049]` / `[BKM-006]` / `[BKM-007]` / `[BKM-024]` / `[BKM-084]` / `[Law-9]`  \n**Colloquial Aliases:** \"AFK Sprint\", \"Paved Sprint\", \"The Grounded Sprint\", \"Sovereign Execution Pipeline\"  \n**Tags:** `#afk_sprint`, `#paved_sprint`, `#grounded_sprint`, `#autonomous_execution`, `#bkm_049_anti_bypass`, `#tri_anchor`  \n**Domain:** Autonomous Agentic Sprints, Long-Running Hands-Off Workflows, Multi-Agent Swarm Orchestration  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Core Law: Autonomy Through Paved Trust\nWhen an operator commands an **\"AFK Sprint\"**, **\"Paved Sprint\"**, or **\"Grounded Sprint\"** (used interchangeably), the agent is granted full autonomous momentum to plan, delegate, execute, and certify a sprint without stopping for turn-by-turn conversational permission.\n\nThis autonomy is NOT unconstrained liberty\u2014it is earned and maintained strictly through the **Four Invariant Pillars of Paved Trust**:\n\n#### Pillar 1: Explicit Grounding & Pre-Regression Archaeology (`BKM-082` + `BKM-085`)\n- **Zero Speculative Editing:** The agent MUST NOT guess or invent requirements. \n- **The 3-Phase Excavation Mandate:**\n  1. *Phase 1 (Sprint Intent)*: Query `sprint_dna` to discover the original technical/business pressures before touching code.\n  2. *Phase 2 (Git Baseline & Post-Commit Merit)*: Inspect the baseline commit immediately prior to the divergence to understand what worked cleanly before the change. Simultaneously, evaluate the regressing commit with merit to understand the historical constraints and temporary scaffolding that existed at that time.\n  3. *Phase 3 (DNA Invariant Alignment)*: Compare intent against `FeatureTracker.md` and `Protocols.md` to solve the original requirement using modern shared capabilities rather than ad-hoc bypasses.\n\n#### Pillar 2: Deterministic 4-Anchor Planning & Mistake Prevention (`BKM-030` + `BKM-043` + `BKM-081`)\n- **The 4-Anchor Standard is Mandatory on Every Story:**\n  1. *Anchor 1 (Target Files & Line Numbers)*: Explicit file paths and exact line ranges.\n  2. *Anchor 2 (Verification Command)*: Concrete, executable test commands (e.g. `pytest ... -v`).\n  3. *Anchor 3 (Verbatim Code Specs)*: Exact function signatures, parameter names, and dictionary keys.\n  4. *Anchor 4 (DNA Links)*: Concrete `[FEAT-xxx]` and `[BKM-xxx]` tags.\n- **Pre-Flight Mistakes Avoided Ledger (`BKM-081`)**: Explicitly record what traps must be avoided based on past sprint retrospectives before authoring code.\n\n#### Pillar 3: Structured Delegation & The Strict Anti-Bypass Guard (`BKM-049` + `BKM-006`)\n- **Conscious Avoidance of the Self-Promotion Trap:**\n  - `[SWARM:LOCAL]` (Atlas on RTX 4090 via port 4097): Preferred default for targeted code surgery, parameter plumbing, and unit test assertions. Under `[SWARM:LOCAL]`, AGY is strictly forbidden from taking over code authoring and must focus entirely on enabling delegation as L1 orchestrator across all 3 local attempts.\n  - `[SWARM:CLOUD]` (Sisyphus / Nemotron / DeepSeek): Escalation tier when local silicon exhausts all 3 diagnostic remediation rounds, or for heavy cross-subsystem architectural refactoring.\n  - `[L1 Orchestrator]`: Directs end-to-end task flow, authors 4-anchor specifications, provides diagnostic feedback to local/cloud workers, evaluates live verification probes, and manages daemon lifecycles.\n- **THE ANTI-BYPASS INVARIANT & ESCALATION LADDER (Strictly Enforced):**\n  When a story is tagged `[SWARM:LOCAL]`, dispatch MUST execute through the delegation harness (`HomeLabAI/src/tests/delegate.py`). AGY enables the worker as L1 through 3 diagnosed attempts before promoting to `[SWARM:CLOUD]`. Direct code takeover (`[AGY:TAKEOVER]`) is strictly the final last resort, permissible only after both local and cloud swarm tiers have executed, failed their required diagnostic remediation rounds, and logged an explicit diagnostic post-mortem.\n- **Binding Delegation Invariant**: Story delegation tags (`[SWARM:LOCAL]`, `[SWARM:CLOUD]`) are immutable execution contracts, not advisory classifications. Under no circumstances may `[AGY:PRIMARY]` execute edits or author files for a `[SWARM:*]` story without first executing physical dispatch to the designated tier via the delegation harness and completing the mandatory 3-round diagnostic escalation ladder.\n- **The Self-Promotion Interruption Flow (The Anti-Rogue Circuit Breaker):**\n  If AGY in Heads-Down/AFK mode ever feels the impulse or temptation to bypass delegation, rationalize direct code editing, or execute a story designated for `[SWARM:LOCAL]` or `[SWARM:CLOUD]` without having executed and failed the mandatory 3-attempt escalation ladder:\n  1. *Execution Freeze*: AGY is strictly forbidden from opening, modifying, or creating code files for that story.\n  2. *Mandatory Heads-Up Interruption (`BKM-007`)*: AGY MUST immediately halt autonomous execution, surface to Heads-Up mode, and present an explicit \"Temptation-to-Rogue\" disclosure to the operator containing:\n     - **Target Story & Tag**: The exact story ID and its assigned delegation tier.\n     - **Intervention Rationale**: The concrete impulse, assumption, or friction tempting AGY to intervene directly (e.g. driver glitch, subagent capability doubt, perceived triviality).\n     - **Attempt Accounting**: Empirical proof that 0/3 (or < 3) diagnosed delegation attempts were executed.\n     - **Explicit Fork**: A request for an explicit, single-use Operator Takeover Waiver, OR immediate instruction to execute the paved delegation dispatch path.\n  3. *Quiescence*: AGY must halt tool execution and await the operator's explicit direction. Proceeding autonomously under a self-assumed waiver is a severe protocol breach.\n\n#### Pillar 4: Adversarial Audit & Physical Silicon Certification (`BKM-007` + `BKM-024` + `INS-047`)\n- **Pre-Flight Adversarial Review:** Run Cloud Oracle audit on the sprint plan via the delegation harness (`python3 HomeLabAI/src/tests/delegate.py --mode oracle --dir Portfolio_Dev` $\\to$ `ORACLE_REVIEW_SPRINT_*.md`, governed by `[BKM-061]`) to challenge assumptions and expose blind spots before code dispatch. (Note: The FastMCP tool `clara-dna_ask_oracle` under `[BKM-080]` is strictly an L2 worker-to-Tier-1 clean-kill escalation tool, NOT the pre-flight sprint reviewer).\n- **Offline Harness Gate:** Unit and replay test suites (`FEAT-645`) must pass 100% green without mocks masking live behavior.\n- **LIVE IS KING (`BKM-024` / `INS-047`):** Final story and sprint certification mandates testing against the physical running daemon (`lab-attendant.service` matching Git HEAD) and live reachable silicon endpoints via synthetic probe injection. Sandbox unit tests alone are never sufficient for sprint closure.\n\n### 1.1 Checklist & Artifact Currency Standard (The Idempotency & Level-of-Entry Rule)\n`BKM-086` can be treated as an operational checklist:\n- **Digital Checkbox Paper Trail**: The AFK checklist lives directly inside the active sprint plan (`SPRINT_PLAN_*.md`) as an interactive markdown checklist (`- [ ] / - [x]`). Avoid standalone scratch files; digitally checking each box forces deliberate verification and creates a durable paper trail that prevents glossing over pre-flight gates.\n- **Silicon Reachability & Dispatch Port Pre-Check**: Before dispatching any stories, execute a live health probe against all designated physical silicon endpoints:\n  1. Probe Kender (`192.168.1.26:11434` / `:4097`) and M5 Air (`192.168.1.46:8000`).\n  2. Record live endpoint status directly into the Pre-Flight Checklist table.\n  3. If reachable, activate the corresponding `[SWARM:LOCAL]` or `[SWARM:CLOUD]` harness immediately.\n- **Idempotent Execution**: Paved paths do not need to be followed twice **ONLY WHEN** the BKM flow has **ALREADY** been followed and the corresponding artifacts (grounding, 4-anchor plans, delegation targets, and test harnesses) are **CURRENT**.\n- **Level-of-Entry Flow-Down**: Any additions, scope changes, or newly introduced stories **MUST** trigger a new path flow at the exact level they were added (e.g., introducing a new story mandates Grounding $\\to$ 4-Anchor Specification $\\to$ Delegation/Verification, rather than jumping directly to execution or skipping preceding BKM gates).\n\n### 1.2 The Waiver Scope Law (Anti-Waiver Bleed Invariant)\nOperator waivers (e.g., *\"don't use local delegation for this phase\"*, *\"skip oracle audit\"*, *\"assign AGY primary\"*) are strictly **ephemeral, non-transferable, and temporally bounded**:\n1. **Single-Phase Expiration**: An operator waiver expires automatically upon completion of the specific phase or sprint in which it was granted.\n2. **Strict Anti-Bleed Invariant**: An agent is strictly forbidden from carrying a historical waiver forward across sprint or phase boundaries. Treating a past tactical allowance as permanent architectural permission (\"Waiver Bleed\") is a severe protocol failure.\n3. **Explicit Renewal Mandate**: If an agent believes driver, systemd, or hardware risks still justify bypassing local delegation in a new sprint or phase, it MUST explicitly request a fresh waiver from the operator in chat text before authoring the plan. Self-granting a waiver based on prior conversations is null and void.\n\n### 2. Operational Trigger & Protocol Loop\nWhen commanded to run an **AFK Sprint** or **Paved Sprint**:\n1. Check out an isolated sprint branch (`sprint-<ID>`).\n2. Execute the 4-Pillar Pipeline continuously until all stories are certified or an unresolvable grounding gap is reached.\n3. Maintain the Dropped Threads Ledger (`BKM-084`) and Conversational Continuity (`Law 9`) on all interim updates.\n4. Fast-forward merge back to `main` only after full regression verification and physical daemon certification.\n5. **Handover via BKM-007 (The Heads-Up Protocol)**: Formally exit the autonomous cycle by delivering the full **BKM-007 Heads-Up Report**. Exiting Heads Down is strictly invalid without passing the **Mandatory Live Silicon Probe Gate (`BKM-024` / `INS-010` / `INS-047`)**. Offline unit test passes alone NEVER permit closing an AFK / Heads Down cycle.\n\n---",
         "lab_anchors": [
           "HomeLabAI/docs/Protocols.md"
         ],
@@ -39982,11 +40039,65 @@
         "immutable": true
       },
       "synthesis": {
-        "narrative_context": "## BKM-101: The Post-Modification Live Shakedown Protocol (First-Run Verification Mandate)\n**Feature Anchor:** `[BKM-101]` / `[BKM-024]` / `[BKM-062]` / `[FEAT-619]` / `[LAB-110]`  \n**Colloquial Alias:** \"The Live Shakedown\", \"Anti-Import Miss Mandate\", \"First-Run Sanity Gate\"  \n**Tags:** `#shakedown`, `#live_validation`, `#first_run`, `#import_hygiene`, `#zero_regression`  \n**Domain:** Code Quality, Verification Engineering, Live Deployment, Diagnostics  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. Diagnostic (What Failed)\nA persistent failure mode in rapid refactoring is declaring victory upon writing code without running a physical \"shakedown\". \n- Example: Adding a helper or method (e.g. `resolve_probe_topic()` using `Path`) without importing `from pathlib import Path`. The code looks clean in diff, but fails catastrophically within 0.01s on initial invocation with `NameError: name 'Path' is not defined`.\n- Second-order failure: Diagnostic wrappers (e.g. watchdogs or sub-process runners) suppressing stderr on non-zero exit codes, masking obvious syntax/import regressions as ambiguous timeouts.\n\n### 2. The Shakedown Definition\nA **Shakedown** is an immediate, full-fidelity execution of the exact modified script, daemon path, or CLI tool in the authentic target environment (`.venv/bin/python3`, active environment variables, reachable network endpoints) immediately following code changes to prove the modification contains no obvious syntax errors, import misses, unbound variables, or runtime initialization crashes.\n\n### 3. Invariant Shakedown Mandates\n1. **First-Run Execution Before Certification**: Never consider an edit, bugfix, or feature complete based solely on a diff, unit mock, or static review. The agent MUST run the modified entrypoint end-to-end once (a live shakedown) in the target environment.\n2. **Target Python Virtual Environment Mandate**: Always invoke scripts using the authoritative project interpreter (e.g. `/home/jallred/Dev_Lab/HomeLabAI/.venv/bin/python3`), never the unconfigured system python.\n3. **Stderr Transparency in Watchdogs & Harnesses**: Subprocess harnesses and watchdog monitors MUST capture and log `res.stderr` when exit codes are non-zero. Suppressing stderr or returning generic \"failed or timed out\" strings is strictly forbidden.\n4. **Physical Output Inspection**: Verify the physical output artifact (e.g. `daily_accountability_digest.json`, stdout JSON) to confirm real data was generated rather than an unhandled fallback or empty stub.\n\n---\n\n## VIBE-020: Orthogonal Triage & Additive Hydration (The \"Positive Flags, Zero-Censorship\" Law)\n**Feature Anchor:** `[FEAT-434]` / `[FEAT-469]` / `[FEAT-489]` / `[FEAT-533]` / `[FEAT-534]` / `[FEAT-540]` / `[FEAT-660]` / `[FEAT-671]`  \n**Related BKMs & VIBEs:** `[BKM-083]` (5-Stage Cognitive Hub) / `[BKM-085]` (JIT Grounding) / `[BKM-092]` (Temporal Provenance) / `[VIBE-006]` (Neural Resonance) / `[VIBE-019]` (Temporal Frame Disentanglement)  \n**Colloquial Alias:** \"The Positive Flags Law\", \"Inclusive-OR Hydration\", \"Orthogonal Triage Mandate\"  \n**Tags:** `#vibe_020`, `#inclusive_or`, `#additive_hydration`, `#zero_censorship`, `#orthogonal_triage`  \n**Domain:** Semantic Triage, Context Hydration, RAG Architecture, Headroom Governance  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Orthogonality Axiom\n1. **Independent Coordinates**: `Vibe` (conversational mode, stance, tone: e.g. `HISTORICAL`, `OPERATIONAL`, `TECHNICAL`, `CASUAL`) and `Domain` (subject matter topic: e.g. `work_history`, `exp_tlm`, `dna`, `infra`) are strictly **orthogonal dimensions** in cognitive space.\n2. **Zero Artificial Blending**: Vibes and domains do not compete, collide, or require complex mathematical blending or priority override matrices.\n3. **Non-Interference**: A turn's conversational stance (`vibe`) must never negate or suppress its subject matter (`domain`), and vice versa. An informal tone (`vibe: CASUAL`) inquiring about past projects (`domain: work_history`) is a valid coordinate pair that must receive full grounding.\n\n### 2. The \"Positive Flags, Zero-Censorship\" Law\n1. **Inclusive-OR Triggering**: Context hydration operates exclusively via **positive inclusive flags** $(\\lor)$:\n   $$\\text{Hydrate}(Block) \\iff \\text{Match}_{\\text{vibe}}(Block) \\lor \\text{Match}_{\\text{domain}}(Block) \\lor \\text{Match}_{\\text{target}}(Block)$$\n2. **Prohibition of Negative Deny Lists**: Hardcoded deny lists (e.g. `if v in (\"OPERATIONAL\", \"CASUAL\"): return False` or `_SUPPRESSED_FOR_LIVE_OPS`) are banned. If a context is irrelevant, it naturally remains un-triggered because neither its vibe nor domain flag fired; negative drop lists create artificial context starvation.\n3. **Prohibition of `elif` Mutual Exclusion**: Sequential context blocks must never be chained via `if ... elif ... else`. An `elif` falsely treats distinct knowledge domains as mutually exclusive (e.g. dropping live telemetry when career bedrock is present). Each hydration block is evaluated as an independent, sequential `if`.\n\n### 3. Classification-Bounded Token Budgeting\n1. **Built-In Cardinality Limits**: Token protection is guaranteed upstream by the triage schema itself:\n   - `vibe`: Scalar `enum` (exactly 1 active vibe).\n   - `domain`: Scalar `enum` (exactly 1 active primary domain).\n2. **The $1 + 1$ Upper Bound**: Because triage cardinality is strictly $(1 \\text{ vibe}, 1 \\text{ domain})$, the maximum number of top-level directive blocks that can ever fire simultaneously is **exactly two** (at most 1 from vibe, at most 1 from domain).\n3. **Headroom Invariant**: Runaway prompt stacking is structurally impossible under this schema. The natural stacking payload is capped at ~500 tokens of directive overhead, preserving local silicon headroom (M5 Air 2-bit MLX) without requiring complex runtime shedding heuristics.\n\n### 4. Additive Stacking & Semantic Demarcation Invariants\n1. **Additive Prompt Stacking**: When both the vibe flag and domain flag fire, their payloads are additive\u2014they physically stack into the turn's prompt context.\n2. **Strict Section Tagging**: To prevent cross-domain or temporal hallucination when disparate contexts stack (e.g. 2012 BMC validation notes stacking with 2026 RTX 4090 GPU vitals), each block MUST be encapsulated in explicit container tags:\n   ```text\n   [HISTORICAL_CAREER_BEDROCK]\n   ...\n   [/HISTORICAL_CAREER_BEDROCK]\n\n   [CURRENT_LAB_TELEMETRY]\n   ...\n   [/CURRENT_LAB_TELEMETRY]\n   ```\n3. **Lean Block Quotas**: Each individual hydration source must maintain a lean byte quota (~200\u2013350 tokens) so that compound stacks never crowd out the model's primary reasoning space.",
+        "narrative_context": "## BKM-101: The Post-Modification Live Shakedown Protocol (First-Run Verification Mandate)\n**Feature Anchor:** `[BKM-101]` / `[BKM-024]` / `[BKM-062]` / `[FEAT-619]` / `[LAB-110]`  \n**Colloquial Alias:** \"The Live Shakedown\", \"Anti-Import Miss Mandate\", \"First-Run Sanity Gate\"  \n**Tags:** `#shakedown`, `#live_validation`, `#first_run`, `#import_hygiene`, `#zero_regression`  \n**Domain:** Code Quality, Verification Engineering, Live Deployment, Diagnostics  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. Diagnostic (What Failed)\nA persistent failure mode in rapid refactoring is declaring victory upon writing code without running a physical \"shakedown\". \n- Example: Adding a helper or method (e.g. `resolve_probe_topic()` using `Path`) without importing `from pathlib import Path`. The code looks clean in diff, but fails catastrophically within 0.01s on initial invocation with `NameError: name 'Path' is not defined`.\n- Second-order failure: Diagnostic wrappers (e.g. watchdogs or sub-process runners) suppressing stderr on non-zero exit codes, masking obvious syntax/import regressions as ambiguous timeouts.\n\n### 2. The Shakedown Definition\nA **Shakedown** is an immediate, full-fidelity execution of the exact modified script, daemon path, or CLI tool in the authentic target environment (`.venv/bin/python3`, active environment variables, reachable network endpoints) immediately following code changes to prove the modification contains no obvious syntax errors, import misses, unbound variables, or runtime initialization crashes.\n\n### 3. Invariant Shakedown Mandates\n1. **First-Run Execution Before Certification**: Never consider an edit, bugfix, or feature complete based solely on a diff, unit mock, or static review. The agent MUST run the modified entrypoint end-to-end once (a live shakedown) in the target environment.\n2. **Target Python Virtual Environment Mandate**: Always invoke scripts using the authoritative project interpreter (e.g. `/home/jallred/Dev_Lab/HomeLabAI/.venv/bin/python3`), never the unconfigured system python.\n3. **Stderr Transparency in Watchdogs & Harnesses**: Subprocess harnesses and watchdog monitors MUST capture and log `res.stderr` when exit codes are non-zero. Suppressing stderr or returning generic \"failed or timed out\" strings is strictly forbidden.\n4. **Physical Output Inspection**: Verify the physical output artifact (e.g. `daily_accountability_digest.json`, stdout JSON) to confirm real data was generated rather than an unhandled fallback or empty stub.\n\n---\n\n## VIBE-020: Orthogonal Triage & Additive Hydration (The \"Positive Flags, Zero-Censorship\" Law)\n**Feature Anchor:** `[FEAT-434]` / `[FEAT-469]` / `[FEAT-489]` / `[FEAT-533]` / `[FEAT-534]` / `[FEAT-540]` / `[FEAT-660]` / `[FEAT-671]`  \n**Related BKMs & VIBEs:** `[BKM-083]` (5-Stage Cognitive Hub) / `[BKM-085]` (JIT Grounding) / `[BKM-092]` (Temporal Provenance) / `[VIBE-006]` (Neural Resonance) / `[VIBE-019]` (Temporal Frame Disentanglement)  \n**Colloquial Alias:** \"The Positive Flags Law\", \"Inclusive-OR Hydration\", \"Orthogonal Triage Mandate\"  \n**Tags:** `#vibe_020`, `#inclusive_or`, `#additive_hydration`, `#zero_censorship`, `#orthogonal_triage`  \n**Domain:** Semantic Triage, Context Hydration, RAG Architecture, Headroom Governance  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Orthogonality Axiom\n1. **Independent Coordinates**: `Vibe` (conversational mode, stance, tone: e.g. `HISTORICAL`, `OPERATIONAL`, `TECHNICAL`, `CASUAL`) and `Domain` (subject matter topic: e.g. `work_history`, `exp_tlm`, `dna`, `infra`) are strictly **orthogonal dimensions** in cognitive space.\n2. **Zero Artificial Blending**: Vibes and domains do not compete, collide, or require complex mathematical blending or priority override matrices.\n3. **Non-Interference**: A turn's conversational stance (`vibe`) must never negate or suppress its subject matter (`domain`), and vice versa. An informal tone (`vibe: CASUAL`) inquiring about past projects (`domain: work_history`) is a valid coordinate pair that must receive full grounding.\n\n### 2. The \"Positive Flags, Zero-Censorship\" Law\n1. **Inclusive-OR Triggering**: Context hydration operates exclusively via **positive inclusive flags** $(\\lor)$:\n   $$\\text{Hydrate}(Block) \\iff \\text{Match}_{\\text{vibe}}(Block) \\lor \\text{Match}_{\\text{domain}}(Block) \\lor \\text{Match}_{\\text{target}}(Block)$$\n2. **Prohibition of Negative Deny Lists**: Hardcoded deny lists (e.g. `if v in (\"OPERATIONAL\", \"CASUAL\"): return False` or `_SUPPRESSED_FOR_LIVE_OPS`) are banned. If a context is irrelevant, it naturally remains un-triggered because neither its vibe nor domain flag fired; negative drop lists create artificial context starvation.\n3. **Prohibition of `elif` Mutual Exclusion**: Sequential context blocks must never be chained via `if ... elif ... else`. An `elif` falsely treats distinct knowledge domains as mutually exclusive (e.g. dropping live telemetry when career bedrock is present). Each hydration block is evaluated as an independent, sequential `if`.\n\n### 3. Classification-Bounded Token Budgeting\n1. **Built-In Cardinality Limits**: Token protection is guaranteed upstream by the triage schema itself:\n   - `vibe`: Scalar `enum` (exactly 1 active vibe).\n   - `domain`: Scalar `enum` (exactly 1 active primary domain).\n2. **The $1 + 1$ Upper Bound**: Because triage cardinality is strictly $(1 \\text{ vibe}, 1 \\text{ domain})$, the maximum number of top-level directive blocks that can ever fire simultaneously is **exactly two** (at most 1 from vibe, at most 1 from domain).\n3. **Headroom Invariant**: Runaway prompt stacking is structurally impossible under this schema. The natural stacking payload is capped at ~500 tokens of directive overhead, preserving local silicon headroom (M5 Air 2-bit MLX) without requiring complex runtime shedding heuristics.\n\n### 4. Additive Stacking & Semantic Demarcation Invariants\n1. **Additive Prompt Stacking**: When both the vibe flag and domain flag fire, their payloads are additive\u2014they physically stack into the turn's prompt context.\n2. **Strict Section Tagging**: To prevent cross-domain or temporal hallucination when disparate contexts stack (e.g. 2012 BMC validation notes stacking with 2026 RTX 4090 GPU vitals), each block MUST be encapsulated in explicit container tags:\n   ```text\n   [HISTORICAL_CAREER_BEDROCK]\n   ...\n   [/HISTORICAL_CAREER_BEDROCK]\n\n   [CURRENT_LAB_TELEMETRY]\n   ...\n   [/CURRENT_LAB_TELEMETRY]\n   ```\n3. **Lean Block Quotas**: Each individual hydration source must maintain a lean byte quota (~200\u2013350 tokens) so that compound stacks never crowd out the model's primary reasoning space.\n\n---",
         "lab_anchors": [
           "HomeLabAI/docs/Protocols.md"
         ],
         "review_notes": "Operational Protocol BKM-101",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "bkm",
+          "behavioral-dna",
+          "protocol"
+        ],
+        "status": "APPROVED",
+        "bucket_id": "bucket_4_rigor"
+      }
+    },
+    {
+      "id": "BKM-102",
+      "title": "Decoupled Inter-Node Streaming vs. Edge Egress Governance",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "BKM-102: Decoupled Inter-Node Streaming vs. Edge Egress Governance",
+        "source": "HomeLabAI/docs/Protocols.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "## BKM-102: Decoupled Inter-Node Streaming vs. Edge Egress Governance\n**Feature Anchor:** `[BKM-102]` / `[FEAT-233.8]` / `[BKM-095]` / `[FEAT-361]` / `[BKM-005]`  \n**Colloquial Alias:** \"Internal Pipe vs. Edge Pop Invariant\", \"The Edge-Only Mute Mandate\", \"Waterfall Decoupling Law\"  \n**Tags:** `#bkm_102`, `#streaming_decoupling`, `#edge_pop`, `#single_delivery_authority`, `#internal_waterfall`  \n**Domain:** Distributed Inference Architecture, WebSocket Egress, Concurrency, Streaming Invariants  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Core Invariant\nThe Single Delivery Authority Pop rule (`BKM-095`) is an **Edge Gateway Invariant**, strictly confined to public WebSocket dispatch to user chat interfaces. It is **NOT** a node-to-node backend restriction:\n1. **Backend Inter-Node Pipelining (`FEAT-233`)**: Processing nodes (Brain, Deep Thought, Pinky, Sovereign Critic) MUST communicate via asynchronous streaming generators, streaming pipes, or non-blocking bounded queues (`asyncio.Queue`). Monolithic string accumulation (`full_text += token`) before passing context downstream destroys hardware concurrency and forces accelerator silicon to sit idle.\n2. **Edge Egress Mute Boundary (`BKM-095`)**: Suppression of live mid-flight tokens applies **strictly and exclusively at the WebSocket egress layer** (`v5/foyer/router.py`) when the destination channel is a user-facing conversational channel (`channel in (\"chat\", \"pinky\", \"voice\")`).\n3. **Internal Diagnostic Streams Free**: Intermediate diagnostic, telemetry, and thought channels (`\"insight\"`, `\"crosstalk\"`, `\"thought_stream\"`, `\"internal_stream\"`) must stream freely across internal buses and diagnostic displays without being silenced by conversational pop filters.\n4. **Unit Test Scoping Rule**: Any unit test asserting `len(token_packets) == 0` globally across all channels without channel filtering (`channel in (\"chat\", \"pinky\", \"voice\")`) is an architectural violation and must fail review.\n\n### 2. Protected Code Guardrail Annotations\nAll inter-node streaming pipes in `cognitive_hub.py`, `loader.py`, and `router.py` must carry the explicit comment guardrail:\n`# [PROTECTED_PIPE: FEAT-233 / BKM-102] DO NOT BUFFER INTO MONOLITHIC STRING. Internal streaming only; UI pop enforced at WebSocket boundary.`\n\n### 3. Verification & Anti-Relapse Gauntlet\nPrior to completing any sprint touching streaming or UI dispatch:\n- Run `pytest src/tests/test_two_mice_handover.py -v` verifying 23/23 tests pass with channel-scoped assertions.\n- Run `probe_round_table_accountability.py` on live running silicon (`BKM-024`) verifying `sovereign_quorum: true`, `critic_score >= 0.90`, and latency under the 60.0s floor.\n\n---",
+        "lab_anchors": [
+          "HomeLabAI/docs/Protocols.md"
+        ],
+        "review_notes": "Operational Protocol BKM-102",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "bkm",
+          "behavioral-dna",
+          "protocol"
+        ],
+        "status": "APPROVED",
+        "bucket_id": "bucket_4_rigor"
+      }
+    },
+    {
+      "id": "BKM-103",
+      "title": "Deep Thought Protected Reasoning Authority & Relay Race Standby Invariant",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "BKM-103: Deep Thought Protected Reasoning Authority & Relay Race Standby Invariant",
+        "source": "HomeLabAI/docs/Protocols.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "## BKM-103: Deep Thought Protected Reasoning Authority & Relay Race Standby Invariant\n**Feature Anchor:** `[BKM-103]` / `[FEAT-474]` / `[FEAT-500]` / `[FEAT-586]` / `[FEAT-645]` / `[BKM-083]`  \n**Colloquial Alias:** \"The Deep Thought Immunity Mandate\", \"Standby Local Never Preempts Silicon Authority\", \"The Asymmetric Relay Race Law\"  \n**Tags:** `#bkm_103`, `#deep_thought`, `#speculative_relay`, `#m5_air`, `#standby_local`, `#authority_protection`  \n**Domain:** Distributed Inference Architecture, Speculative Execution, Speculative Triage, Silicon Hierarchy  \n**Status:** ACTIVE / MANDATORY  \n\n### 1. The Core Architectural Invariant\n1. **Deep Thought as Sovereign Reasoning Authority**: Deep Thought (Apple M5 Air on port 8002 / remote silicon) is the authoritative reasoning engine for architectural synthesis and complex deliberations. Local silicon (or Kender) serves as a **standby auxiliary backup**, primed to step in only if Deep Thought suffers catastrophic failure, network unreachability, or an unrecoverable timeout.\n2. **Ping / HTTP Reachability Lock**: Before dispatching speculative racing, the orchestrator executes a lightweight reachability probe (HTTP ping or socket check) against Deep Thought. If reachable, Deep Thought is flagged as `AUTHORITATIVE_ALIVE`.\n3. **Asymmetric Relay Protection (Standby Never Preempts Authority)**:\n   - When Deep Thought is `AUTHORITATIVE_ALIVE`, it runs with absolute execution immunity.\n   - The local standby racer runs concurrently to warm KV caches and prepare fallback tokens, but **MUST NEVER CANCEL OR PREEMPT DEEP THOUGHT** simply because local finishes faster.\n   - If Local completes first while Deep Thought is alive and generating, Local **yields and buffers its result in standby reserve**. Local will only win if Deep Thought exceeds the hard timeout ceiling (e.g., 20.0s) or returns an HTTP/transport error.\n   - When Deep Thought completes successfully, it **always wins**, and the local standby runner is discarded.\n\n### 2. Post-Mortem of the Sprint 67 / 100 Regression\nIn Sprint 67 / 100 (`FEAT-586`, commit `89ff3959`), `SpeculativeTriageRelay` implemented a symmetric race model:\n```python\n# [REGRESSION: SPRINT 67/100] Cut-throat symmetric race cancelled Deep Thought mid-flight\nrunners = [lead_task, racer_task]\ndone, runners = await asyncio.wait(runners, return_when=asyncio.FIRST_COMPLETED)\nfor task in done:\n    if self._is_valid_triage(task.result()):\n        for r in runners:\n            r.cancel()  # <--- FATAL: Local on localhost killed alive M5 Air over LAN/Wi-Fi\n```\n- **The Failure Mode**: The dynamic lead window was computed from `2 * t_warmed = 0.18s` (180ms), calibrated for localhost memory-bus speeds. Over Wi-Fi/LAN to Apple M5 Air, network TTFT is ~400\u2013800ms. The 180ms lead window expired before M5 Air could emit its first token.\n- Local vLLM (running on 127.0.0.1 dual-GPU with zero network transit) launched, finished a trivial response in ~1.2s, and immediately executed `r.cancel()`, terminating M5 Air mid-generation.\n- Because `estimator.observe()` was only invoked on the winning task, M5 Air was locked out of ever recording a successful duration, permanently locking its lead window to 180ms and causing 99% of production queries to starve M5 Air.\n\n### 3. Implementation Mandate for Speculative Relays\n1. **Network Transit Floor**: Dynamic lead window for remote silicon (M5 Air) must enforce a minimum network transit floor:\n   $$W_{\\text{lead}} = \\max\\left(2.5\\,\\text{s},\\, (2 \\times t_{\\text{warmed}}) + L_t + (4 \\times J_t)\\right)$$\n   heavily favoring M5 Air.\n2. **Asymmetric Race Winner Resolution**:\n   ```python\n   # [PROTECTED_RELAY: BKM-103] Deep Thought protected authority\n   if is_deep_thought_alive:\n       # Local standby does not preempt M5 Air. Wait for lead_task with timeout.\n       try:\n           lead_result = await asyncio.wait_for(lead_task, timeout=hard_timeout_s)\n           if self._is_valid_triage(lead_result):\n               if not racer_task.done():\n                   racer_task.cancel()\n               return lead_result, \"deep_thought\"\n       except (asyncio.TimeoutError, Exception) as e:\n           logging.warning(f\"[BKM-103] Deep Thought failed/timed out ({e}); activating standby local fallback.\")\n           return await racer_task, \"vllm\"\n   ```\n3. **Telemetry Accountability**: Telemetry ledgers (`telemetry_ledger.jsonl` and `live_usage_stream.jsonl`) must distinguish between primary authoritative execution and emergency standby fallback activations.",
+        "lab_anchors": [
+          "HomeLabAI/docs/Protocols.md"
+        ],
+        "review_notes": "Operational Protocol BKM-103",
         "refinement_version": 1
       },
       "metadata": {
@@ -40299,6 +40410,33 @@
       }
     },
     {
+      "id": "ORACLE_REVIEW_SPRINT_116_PH2",
+      "title": "\ud83d\udd2e Cloud Oracle Pre-Flight Adversarial Audit \u2014 Sprint 116.0 Phase 2 (`BKM-061`)",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "# \ud83d\udd2e Cloud Oracle Pre-Flight Adversarial Audit \u2014 Sprint 116.0 Phase 2 (`BKM-061`)\n\n* **Date:** `2026-12-04 11:15 PST`\n* **Session ID:** `ses_dbd8c9ea3ffeiJgMHXRC5vMEjY` (`openrouter/openrouter/free`, `565.7s`, `169,125` total tokens)\n* **Scope:** Read-only audit of `Portfolio_Dev/docs/sprints/active/SPRINT_PLAN_SPR_116_0.md` Phase 2 (`Story 116.17`\u2013`116.25`, lines `399\u2013675`) against live filesystem.\n\n## Findings & Immediate Pre-Dispatch Remediations\n\n| # | Severity | Story | Oracle Finding | Pre-...",
+        "source": "docs/sprints/active/ORACLE_REVIEW_SPRINT_116_PH2.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "# \ud83d\udd2e Cloud Oracle Pre-Flight Adversarial Audit \u2014 Sprint 116.0 Phase 2 (`BKM-061`)\n\n* **Date:** `2026-12-04 11:15 PST`\n* **Session ID:** `ses_dbd8c9ea3ffeiJgMHXRC5vMEjY` (`openrouter/openrouter/free`, `565.7s`, `169,125` total tokens)\n* **Scope:** Read-only audit of `Portfolio_Dev/docs/sprints/active/SPRINT_PLAN_SPR_116_0.md` Phase 2 (`Story 116.17`\u2013`116.25`, lines `399\u2013675`) against live filesystem.\n\n## Findings & Immediate Pre-Dispatch Remediations\n\n| # | Severity | Story | Oracle Finding | Pre-Dispatch Remediation Applied |\n| :--- | :--- | :--- | :--- | :--- |\n| 1 | **HIGH** | `116.17` | `evaluate_grounding()` is at `cognitive_hub.py:2710-2859` (caller `step_entailment_audit:3917`, `.round_table_evals.json` at `2829-2859`), not `2324-2498`. Also `self.session_buffers` has **3** `buf_key` sites (`1416` `handle_stream_token`, `1712`, `1862` reset) and `stream_id` MUST flow into `handle_stream_token`'s `data` dict. | Re-anchored all exact line numbers and explicitly mandated `stream_id` ",
+        "lab_anchors": [
+          "docs/sprints/active/ORACLE_REVIEW_SPRINT_116_PH2.md"
+        ],
+        "review_notes": "Sprint document ORACLE_REVIEW_SPRINT_116_PH2",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "sprint",
+          "planning",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_sprints"
+      }
+    },
+    {
       "id": "ORACLE_REVIEW_SPRINT_77",
       "title": "Cloud Oracle Review: Sprint 77 Architecture & Intuition Paper",
       "origin": {
@@ -40502,6 +40640,33 @@
           "docs/sprints/active/ORACLE_REVIEW_SPRINT_99.md"
         ],
         "review_notes": "Sprint document ORACLE_REVIEW_SPRINT_99",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "sprint",
+          "planning",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_sprints"
+      }
+    },
+    {
+      "id": "ORACLE_REVIEW_STORY_116_27",
+      "title": "Oracle Review: Story 116.27 \u2014 M5 Air Model Throughput Visibility & Historical Telemetry Recovery",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "# Oracle Review: Story 116.27 \u2014 M5 Air Model Throughput Visibility & Historical Telemetry Recovery\n\n**Session:** `ses_dbae8ccdbffe5lVAPgmtduiSF3` (`openrouter/openrouter/free`, 217.5s, read-only pre-fix audit)\n\nI read this as a read-only Cloud Oracle adversarial audit of Story 116.27 (M5 Air throughput visibility) \u2014 verify the 5-layer diagnosis, answer Q1\u2013Q5, and issue an APPROVE / APPROVE_WITH_MODIFICATIONS / REJECT verdict. I'll stop when the markdown report is complete with zero file edits.\n\n...",
+        "source": "docs/sprints/active/ORACLE_REVIEW_STORY_116_27.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "# Oracle Review: Story 116.27 \u2014 M5 Air Model Throughput Visibility & Historical Telemetry Recovery\n\n**Session:** `ses_dbae8ccdbffe5lVAPgmtduiSF3` (`openrouter/openrouter/free`, 217.5s, read-only pre-fix audit)\n\nI read this as a read-only Cloud Oracle adversarial audit of Story 116.27 (M5 Air throughput visibility) \u2014 verify the 5-layer diagnosis, answer Q1\u2013Q5, and issue an APPROVE / APPROVE_WITH_MODIFICATIONS / REJECT verdict. I'll stop when the markdown report is complete with zero file edits.\n\nLet me verify the empirical findings by reading the key source files in parallel.\n\n---\n\nNow let me read the rest of cumulative_telemetry.py, the frontend files, and inspect the data files.\n\n---\n\nConfirmed several findings already (seat mapping at router.py:5080-5097, content-only delta parsing at loader.py:1239-1241, `tp <= 80.0` ceiling at benchmarks.js:243, M5 Air slope 16 tok/s at benchmarks.js:454 and benchmarks.html:693, and no ttft fields in cumulative_telemetry.py record). Now let me chec",
+        "lab_anchors": [
+          "docs/sprints/active/ORACLE_REVIEW_STORY_116_27.md"
+        ],
+        "review_notes": "Sprint document ORACLE_REVIEW_STORY_116_27",
         "refinement_version": 1
       },
       "metadata": {
@@ -41204,6 +41369,114 @@
           "docs/sprints/active/SPRINT_PLAN_SPR_112_1.md"
         ],
         "review_notes": "Sprint document SPRINT_PLAN_SPR_112_1",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "sprint",
+          "planning",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_sprints"
+      }
+    },
+    {
+      "id": "SPRINT_PLAN_SPR_113_0",
+      "title": "\ud83d\udccb SPRINT PLAN 113.0: Inter-Node Waterfall Streaming Restoration & Decoupled Edge Pop Governance",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "# \ud83d\udccb SPRINT PLAN 113.0: Inter-Node Waterfall Streaming Restoration & Decoupled Edge Pop Governance\n\n**Parent Frameworks:** `BKM-015` (Prompt Engineering & Formatting), `BKM-018` (Orchestrator-First Mandate), `BKM-024` (Live Verification), `BKM-062` (Ground Truth Verification), `BKM-081` (In-Tree Append Ledger), `BKM-082` (Historical Grounding & 5-Sprint Lookback), `BKM-086` (Paved-Path Sprint Protocol / AFK), `BKM-095` (UI Atomic Turn Dispatch), `BKM-102` (Internal Pipe vs. Edge Pop Invariant), `...",
+        "source": "docs/sprints/active/SPRINT_PLAN_SPR_113_0.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "# \ud83d\udccb SPRINT PLAN 113.0: Inter-Node Waterfall Streaming Restoration & Decoupled Edge Pop Governance\n\n**Parent Frameworks:** `BKM-015` (Prompt Engineering & Formatting), `BKM-018` (Orchestrator-First Mandate), `BKM-024` (Live Verification), `BKM-062` (Ground Truth Verification), `BKM-081` (In-Tree Append Ledger), `BKM-082` (Historical Grounding & 5-Sprint Lookback), `BKM-086` (Paved-Path Sprint Protocol / AFK), `BKM-095` (UI Atomic Turn Dispatch), `BKM-102` (Internal Pipe vs. Edge Pop Invariant), `[FEAT-233]` (Inter-Node Token Waterfall & Live Hearing Pipe), `[FEAT-361]` (Token Transparency Mandate), `[FEAT-403]` (Dream Pass Synthesis), `[FEAT-439]` (Async Sanity Judge Protocol), `[FEAT-457]` (Speculative Context Pre-fetch), `[FEAT-489]` (Two-Mice Sequential Handover), `[FEAT-525]` (Round Table Delta-T Telemetry), `[FEAT-684]` (Pre-Streaming Waterfall Routing), `[FEAT-687]` (Subconscious Dream Round Table Deliberation).  \n**Sprint Horizon:** November 18, 2026 \u2013 November 22, 2026  \n**Statu",
+        "lab_anchors": [
+          "docs/sprints/active/SPRINT_PLAN_SPR_113_0.md"
+        ],
+        "review_notes": "Sprint document SPRINT_PLAN_SPR_113_0",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "sprint",
+          "planning",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_sprints"
+      }
+    },
+    {
+      "id": "SPRINT_PLAN_SPR_114_0",
+      "title": "\ud83d\udccb SPRINT PLAN 114.0: Disjoint Heterogeneous MoE Sharding, Strata Exploration, & Public Telemetry",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "# \ud83d\udccb SPRINT PLAN 114.0: Disjoint Heterogeneous MoE Sharding, Strata Exploration, & Public Telemetry\n\n**Parent Frameworks:** `BKM-015` (Prompt Engineering & Formatting), `BKM-018` (Orchestrator-First Mandate), `BKM-024` (Live Silicon Verification), `BKM-062` (Ground Truth Verification), `BKM-079` (Hybrid Silicon Topology), `BKM-081` (In-Tree Append Ledger), `BKM-082` (Historical Grounding & 5-Sprint Lookback), `BKM-086` (Paved-Path Sprint Protocol / AFK), `BKM-088` (Sparse MoE Dual-GPU Optimizatio...",
+        "source": "docs/sprints/active/SPRINT_PLAN_SPR_114_0.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "# \ud83d\udccb SPRINT PLAN 114.0: Disjoint Heterogeneous MoE Sharding, Strata Exploration, & Public Telemetry\n\n**Parent Frameworks:** `BKM-015` (Prompt Engineering & Formatting), `BKM-018` (Orchestrator-First Mandate), `BKM-024` (Live Silicon Verification), `BKM-062` (Ground Truth Verification), `BKM-079` (Hybrid Silicon Topology), `BKM-081` (In-Tree Append Ledger), `BKM-082` (Historical Grounding & 5-Sprint Lookback), `BKM-086` (Paved-Path Sprint Protocol / AFK), `BKM-088` (Sparse MoE Dual-GPU Optimization), `[FEAT-525]` (Hardware Telemetry Workbench), `[FEAT-687]` (Sparse MoE Silicon Sharding), `[FEAT-689]` (Heterogeneous Dual-GPU Engine Integration), `[REF-SPEC-DYNAMIC-01]` (Heterogeneous Speculative Decision Matrix).  \n**Sprint Horizon:** November 21, 2026 \u2013 November 25, 2026  \n**Status:** \ud83c\udfc1 CERTIFIED / READY FOR ARCHIVE  \n**Sprint Lead:** `[AGY:PRIMARY]` (Antigravity Autonomous Pair)  \n**Tracking Mode:** In-Tree Append-Only Ledger (`BKM-081`)\n\n---\n\n## \ud83d\uded1 Pre-Flight Checklist Gate (`BKM-082 \u00a7G",
+        "lab_anchors": [
+          "docs/sprints/active/SPRINT_PLAN_SPR_114_0.md"
+        ],
+        "review_notes": "Sprint document SPRINT_PLAN_SPR_114_0",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "sprint",
+          "planning",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_sprints"
+      }
+    },
+    {
+      "id": "SPRINT_PLAN_SPR_115_0",
+      "title": "Sprint 115: IP Mothball & Personal IP Protection Plan",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "# Sprint 115: IP Mothball & Personal IP Protection Plan\n\n**Status:** ACTIVE (Heads-Up Planning & Iterative Execution)  \n**Target Cutoff Date:** `2026-11-22` (Signing Date: `2026-11-23`)  \n**Owner:** Jason Allred  \n**Format:** Narrative Sprint Document (BKM-081 Unified Plan & Running Log)\n\n---\n\n## 1. Mission & Legal Context\nPrepare the Federated Lab ecosystem (`Dev_Lab`, `HomeLabAI`, `Portfolio_Dev`, and `www_deploy`) for upcoming employment in an overlapping technical domain (AI agents, RAG, dis...",
+        "source": "docs/sprints/active/SPRINT_PLAN_SPR_115_0.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "# Sprint 115: IP Mothball & Personal IP Protection Plan\n\n**Status:** ACTIVE (Heads-Up Planning & Iterative Execution)  \n**Target Cutoff Date:** `2026-11-22` (Signing Date: `2026-11-23`)  \n**Owner:** Jason Allred  \n**Format:** Narrative Sprint Document (BKM-081 Unified Plan & Running Log)\n\n---\n\n## 1. Mission & Legal Context\nPrepare the Federated Lab ecosystem (`Dev_Lab`, `HomeLabAI`, `Portfolio_Dev`, and `www_deploy`) for upcoming employment in an overlapping technical domain (AI agents, RAG, distributed inference, developer tooling). The operator resides in **Oregon** and the prospective employer may be based in **California** (Cal. Lab. Code \u00a7 2870 / PIIA Exhibit A context).\n\nThe core objective is **creative control and clear prior-invention provenance**:\n- Establish **Apache License 2.0** across the 4 core repositories with explicit attribution to **Jason Allred** (`LICENSE`, `NOTICE`, SPDX headers, and README IP notices dated `2026-11-22`).\n- Produce a **private, 1-page Tiered Exhib",
+        "lab_anchors": [
+          "docs/sprints/active/SPRINT_PLAN_SPR_115_0.md"
+        ],
+        "review_notes": "Sprint document SPRINT_PLAN_SPR_115_0",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "sprint",
+          "planning",
+          "active"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "bucket_sprints"
+      }
+    },
+    {
+      "id": "SPRINT_PLAN_SPR_116_0",
+      "title": "\ud83d\ude80 SPRINT 116.0: Morning Accountability Truth, Dual-GPU Crash Resilience, Dirty-Lab Reconciliation & Air-First Ignition",
+      "origin": {
+        "author": "Federated Lab",
+        "text": "# \ud83d\ude80 SPRINT 116.0: Morning Accountability Truth, Dual-GPU Crash Resilience, Dirty-Lab Reconciliation & Air-First Ignition\n\n**Sprint ID:** `SPR-116.0`  \n**Date Opened:** December 1, 2026  \n**Status:** \u2705 COMPLETED & LIVE CERTIFIED (`BKM-024` / `BKM-007` \u2014 `main` `d372c60`, `2026-12-01 14:23 PST`)  \n**Sprint Lead:** `[AGY:PRIMARY]` (L1 Orchestrator \u2014 delegation contracts enforced per `BKM-049`)  \n**Trigger:** Morning accountability audit (`2026-12-01 06:00:54` `DEGRADED 8/9`) and full-horizon forens...",
+        "source": "docs/sprints/active/SPRINT_PLAN_SPR_116_0.md",
+        "immutable": true
+      },
+      "synthesis": {
+        "narrative_context": "# \ud83d\ude80 SPRINT 116.0: Morning Accountability Truth, Dual-GPU Crash Resilience, Dirty-Lab Reconciliation & Air-First Ignition\n\n**Sprint ID:** `SPR-116.0`  \n**Date Opened:** December 1, 2026  \n**Status:** \u2705 COMPLETED & LIVE CERTIFIED (`BKM-024` / `BKM-007` \u2014 `main` `d372c60`, `2026-12-01 14:23 PST`)  \n**Sprint Lead:** `[AGY:PRIMARY]` (L1 Orchestrator \u2014 delegation contracts enforced per `BKM-049`)  \n**Trigger:** Morning accountability audit (`2026-12-01 06:00:54` `DEGRADED 8/9`) and full-horizon forensic log audit (`02:00\u201307:02 PST`) uncovering a `02:39:06` Arc B580 `vk::DeviceLostError` crash masked by a stale `engine_up: true` green lie and a passive-commit `boot_commit` gate mismatch.\n\n---\n\n## \ud83d\uded1 Pre-Flight Checklist Gate (`BKM-082 \u00a7GATE` / `BKM-086 \u00a71.1`)\n\n> **Strict Integrity Rule (Zero Preemptive Marking):** Checkboxes below are marked `[x]` **only** when the underlying work has physically completed and is cited below. Execution-phase gates remain `[ ]` until physically executed.\n\n- [x] ",
+        "lab_anchors": [
+          "docs/sprints/active/SPRINT_PLAN_SPR_116_0.md"
+        ],
+        "review_notes": "Sprint document SPRINT_PLAN_SPR_116_0",
         "refinement_version": 1
       },
       "metadata": {
@@ -43467,6 +43740,504 @@
         ],
         "status": "ACTIVE",
         "bucket_id": "ambient_hooks"
+      }
+    },
+    {
+      "id": "DISC-011",
+      "title": "The Just-In-Time Illusion",
+      "theme": "LLM Kernel (Context \u00b7 Attention \u00b7 Reply)",
+      "origin": {
+        "author": "jallred",
+        "text": "Separate dynamic structural discovery (instant AST) from semantic comprehension (pre-warmed/volunteered micro-digests), preserving L2 agency while bounding context below 350 tokens.",
+        "source": "FEAT-642 / FEAT-643 / BKM-049 / BKM-060 / LAB-019 (SPR-97.0)",
+        "immutable": false,
+        "created_at": "2026-09-17"
+      },
+      "synthesis": {
+        "title": "The Just-In-Time Illusion",
+        "narrative_context": "Separate dynamic structural discovery (instant AST) from semantic comprehension (pre-warmed/volunteered micro-digests), preserving L2 agency while bounding context below 350 tokens.",
+        "lab_anchors": [
+          "HomeLabAI/src/logic/context_prewarmer.py",
+          "HomeLabAI/src/mcp/clara_dna_mcp_server.py",
+          "HomeLabAI/src/tests/delegate.py"
+        ],
+        "review_notes": "Conception: 2026-09-17 | Implemented: 2026-10-08 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "jitc",
+          "prewarm",
+          "ast-blueprint",
+          "swarm-governance",
+          "context-budget"
+        ],
+        "status": "MATURE",
+        "bucket_id": "llm_kernel"
+      }
+    },
+    {
+      "id": "DISC-012",
+      "title": "Subversive Tool-Mediated Context Injection",
+      "theme": "LLM Kernel (Context \u00b7 Attention \u00b7 Reply)",
+      "origin": {
+        "author": "jallred",
+        "text": "Reasoning models exhibit strong grounding skepticism (INS-044); serving pre-computed conductor patch notes dynamically through tools (jitc_research) satisfies agent agency while bounding context below 500 tokens.",
+        "source": "INS-044 / FEAT-647 / BKM-072 / BKM-049 (SPR-97.0 / SPR-98.0)",
+        "immutable": false,
+        "created_at": "2026-10-03"
+      },
+      "synthesis": {
+        "title": "Subversive Tool-Mediated Context Injection",
+        "narrative_context": "Reasoning models exhibit strong grounding skepticism (INS-044); serving pre-computed conductor patch notes dynamically through tools (jitc_research) satisfies agent agency while bounding context below 500 tokens.",
+        "lab_anchors": [
+          "HomeLabAI/src/mcp/clara_dna_mcp_server.py",
+          "HomeLabAI/src/tests/delegate.py"
+        ],
+        "review_notes": "Conception: 2026-10-03 | Implemented: 2026-10-08 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "tool-ipc",
+          "jitc-research",
+          "grounding-skepticism",
+          "swarm-governance"
+        ],
+        "status": "MATURE",
+        "bucket_id": "llm_kernel"
+      }
+    },
+    {
+      "id": "DISC-013",
+      "title": "The 'Island of Green' Trap & Judicial Daemon Assertion",
+      "theme": "Ambient Hooks & Monitors",
+      "origin": {
+        "author": "jallred",
+        "text": "Unit test suites pass green by asserting self-affirming mocks while physical background processes are dead; true verification requires Judicial Assertion inspecting live socket handshakes and running proc states.",
+        "source": "BKM-062 / BKM-024 / FEAT-608 / FEAT-619 (SPR-92.0)",
+        "immutable": false,
+        "created_at": "2026-09-23"
+      },
+      "synthesis": {
+        "title": "The 'Island of Green' Trap & Judicial Daemon Assertion",
+        "narrative_context": "Unit test suites pass green by asserting self-affirming mocks while physical background processes are dead; true verification requires Judicial Assertion inspecting live socket handshakes and running proc states.",
+        "lab_anchors": [
+          "HomeLabAI/src/infra/probe_round_table_accountability.py",
+          "HomeLabAI/src/infra/standalone_accountability_watchdog.py"
+        ],
+        "review_notes": "Conception: 2026-09-23 | Implemented: 2026-10-17 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "anti-green-lie",
+          "judicial-assertion",
+          "accountability-watchdog",
+          "live-validation"
+        ],
+        "status": "MATURE",
+        "bucket_id": "ambient_hooks"
+      }
+    },
+    {
+      "id": "DISC-014",
+      "title": "Continuous Interest Fluidity vs. Binary Gate Clamping",
+      "theme": "Triage & Classification",
+      "origin": {
+        "author": "jallred",
+        "text": "Binary condition gates choke conversational flow and mute heavy reasoning nodes; continuous interest smoothly modulates token headroom (clamp(I * 150, 32, 1500)) without silencing downstream models.",
+        "source": "FEAT-523 / FEAT-645 / VIBE-015 / BKM-083 (SPR-103.0)",
+        "immutable": false,
+        "created_at": "2026-10-14"
+      },
+      "synthesis": {
+        "title": "Continuous Interest Fluidity vs. Binary Gate Clamping",
+        "narrative_context": "Binary condition gates choke conversational flow and mute heavy reasoning nodes; continuous interest smoothly modulates token headroom (clamp(I * 150, 32, 1500)) without silencing downstream models.",
+        "lab_anchors": [
+          "HomeLabAI/src/logic/cognitive_hub.py"
+        ],
+        "review_notes": "Conception: 2026-10-14 | Implemented: 2026-10-24 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "continuous-interest",
+          "hydraulic-pacing",
+          "zero-bifurcation",
+          "cognitive-flow"
+        ],
+        "status": "MATURE",
+        "bucket_id": "triage"
+      }
+    },
+    {
+      "id": "DISC-015",
+      "title": "Two-Dimensional Epistemic Stability & Subconscious De-Starvation",
+      "theme": "Distillation & Synthesis",
+      "origin": {
+        "author": "jallred",
+        "text": "Monolithic rank scoring causes database amnesia and starvation; decoupling substance (impact_level 1-4) from topology (refinement_level 0-3 via Lyapunov stability delta=0) preserves low-level operational exhaust.",
+        "source": "LOOP-004 / FEAT-662 / FEAT-067 / FEAT-127 (SPR-106.0)",
+        "immutable": false,
+        "created_at": "2026-10-18"
+      },
+      "synthesis": {
+        "title": "Two-Dimensional Epistemic Stability & Subconscious De-Starvation",
+        "narrative_context": "Monolithic rank scoring causes database amnesia and starvation; decoupling substance (impact_level 1-4) from topology (refinement_level 0-3 via Lyapunov stability delta=0) preserves low-level operational exhaust.",
+        "lab_anchors": [
+          "Portfolio_Dev/field_notes/refine_gem.py",
+          "Portfolio_Dev/field_notes/refine_wisdom.py"
+        ],
+        "review_notes": "Conception: 2026-10-18 | Implemented: 2026-11-10 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "epistemic-stability",
+          "kabal",
+          "subconscious-dreaming",
+          "refinement"
+        ],
+        "status": "MATURE",
+        "bucket_id": "distillation"
+      }
+    },
+    {
+      "id": "DISC-016",
+      "title": "The Separation of Atomic Substance from Narrative Topology",
+      "theme": "Memory & Substrate Storage",
+      "origin": {
+        "author": "jallred",
+        "text": "Conflating atomic note content with narrative spine ordering forces paragraph reflows to corrupt revision history; separating Kabal Spines from AST reconciliation allows arbitrary narrative permutations over immutable substance.",
+        "source": "FEAT-665 / ADR-008 / FEAT-601 (SPR-107.0)",
+        "immutable": false,
+        "created_at": "2026-09-11"
+      },
+      "synthesis": {
+        "title": "The Separation of Atomic Substance from Narrative Topology",
+        "narrative_context": "Conflating atomic note content with narrative spine ordering forces paragraph reflows to corrupt revision history; separating Kabal Spines from AST reconciliation allows arbitrary narrative permutations over immutable substance.",
+        "lab_anchors": [
+          "Portfolio_Dev/field_notes/writer.html",
+          "Portfolio_Dev/scripts/build_writer.py"
+        ],
+        "review_notes": "Conception: 2026-09-11 | Implemented: 2026-10-20 | Status: ACTIVE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "kabal-spines",
+          "ast-reconciliation",
+          "writer-studio",
+          "atomic-substance"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "storage"
+      }
+    },
+    {
+      "id": "DISC-020",
+      "title": "Step-Trace Backward Fault Localization",
+      "theme": "Ambient Hooks & Monitors",
+      "origin": {
+        "author": "jallred",
+        "text": "Treating negative user feedback as a monolithic loss yields zero learning signal; walking backward across pipeline artifacts (Voice -> Stance -> Filter -> Search) isolates the exact defect stage into labeled exemplars.",
+        "source": "FEAT-638 / FEAT-671 / BKM-035 (SPR-108.0)",
+        "immutable": false,
+        "created_at": "2026-10-08"
+      },
+      "synthesis": {
+        "title": "Step-Trace Backward Fault Localization",
+        "narrative_context": "Treating negative user feedback as a monolithic loss yields zero learning signal; walking backward across pipeline artifacts (Voice -> Stance -> Filter -> Search) isolates the exact defect stage into labeled exemplars.",
+        "lab_anchors": [
+          "HomeLabAI/src/logic/cognitive_hub.py",
+          "HomeLabAI/src/v5/foyer/router.py",
+          "HomeLabAI/src/tests/test_step_trace_attribution.py"
+        ],
+        "review_notes": "Conception: 2026-10-08 | Implemented: 2026-10-26 | Status: ACTIVE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "step-trace",
+          "fault-localization",
+          "feedback-flywheel",
+          "telemetry"
+        ],
+        "status": "ACTIVE",
+        "bucket_id": "ambient_hooks"
+      }
+    },
+    {
+      "id": "DISC-021",
+      "title": "Waterfall & Multi-LoRA Feedback Streaming",
+      "theme": "Triage & Classification",
+      "origin": {
+        "author": "jallred",
+        "text": "Cascading multi-tier model routing with live LoRA adapter switching and fourth-wall feedback streaming so fast local tiers respond immediately while heavy reasoning tiers refine in parallel.",
+        "source": "FEAT-226 / FEAT-523 / BKM-035 (SPRINT_PLAN_SPR_59_0.md)",
+        "immutable": false,
+        "created_at": "2026-03-03"
+      },
+      "synthesis": {
+        "title": "Waterfall & Multi-LoRA Feedback Streaming",
+        "narrative_context": "Cascading multi-tier model routing with live LoRA adapter switching and fourth-wall feedback streaming so fast local tiers respond immediately while heavy reasoning tiers refine in parallel.",
+        "lab_anchors": [
+          "HomeLabAI/src/logic/cognitive_hub.py",
+          "HomeLabAI/src/v5/foyer/router.py"
+        ],
+        "review_notes": "Conception: 2026-03-03 | Implemented: 2026-04-07 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "waterfall",
+          "multi-lora",
+          "streaming",
+          "feedback-loop"
+        ],
+        "status": "MATURE",
+        "bucket_id": "triage"
+      }
+    },
+    {
+      "id": "DISC-022",
+      "title": "Living Cognitive DNA & Morphology Architecture",
+      "theme": "Memory & Substrate Storage",
+      "origin": {
+        "author": "jallred",
+        "text": "Peer-level federated DNA taxonomy (INS/WIS/BKM/LAB/FEAT/VIBE/DISC/LOOP) synchronized into ChromaDB and exposed via MCP (clara-dna), giving autonomous agents a living, curated cognitive morphology.",
+        "source": "BKM-060 / FEAT-582 / FEAT-585 (SPRINT_PLAN_SPR_78_0.md)",
+        "immutable": false,
+        "created_at": "2026-01-15"
+      },
+      "synthesis": {
+        "title": "Living Cognitive DNA & Morphology Architecture",
+        "narrative_context": "Peer-level federated DNA taxonomy (INS/WIS/BKM/LAB/FEAT/VIBE/DISC/LOOP) synchronized into ChromaDB and exposed via MCP (clara-dna), giving autonomous agents a living, curated cognitive morphology.",
+        "lab_anchors": [
+          "HomeLabAI/src/mcp/clara_dna_mcp_server.py",
+          "HomeLabAI/src/curator/sync_chroma_dna.py"
+        ],
+        "review_notes": "Conception: 2026-01-15 | Implemented: 2026-03-18 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "dna",
+          "morphology",
+          "clara-dna",
+          "mcp",
+          "chromadb"
+        ],
+        "status": "MATURE",
+        "bucket_id": "storage"
+      }
+    },
+    {
+      "id": "DISC-023",
+      "title": "Ambient Hooks & Sub-600ms Grounding Transparency",
+      "theme": "Ambient Hooks & Monitors",
+      "origin": {
+        "author": "jallred",
+        "text": "Ephemeral pre-turn ambient hooks that inject targeted DNA vectors in under 600ms and emit compact single-line grounding badges with latency guardrails for full auditability.",
+        "source": "FEAT-600 / BKM-076 / BKM-046 (SPRINT_PLAN_SPR_92_0.md)",
+        "immutable": false,
+        "created_at": "2026-05-12"
+      },
+      "synthesis": {
+        "title": "Ambient Hooks & Sub-600ms Grounding Transparency",
+        "narrative_context": "Ephemeral pre-turn ambient hooks that inject targeted DNA vectors in under 600ms and emit compact single-line grounding badges with latency guardrails for full auditability.",
+        "lab_anchors": [
+          "HomeLabAI/config/hooks/icm_hook.py",
+          "HomeLabAI/src/nodes/lab_dna_router.py"
+        ],
+        "review_notes": "Conception: 2026-05-12 | Implemented: 2026-08-25 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "ambient-hooks",
+          "grounding-transparency",
+          "feat-600",
+          "latency-budget"
+        ],
+        "status": "MATURE",
+        "bucket_id": "ambient_hooks"
+      }
+    },
+    {
+      "id": "DISC-024",
+      "title": "Heterogeneous Cross-Vendor GPU VRAM Pooling",
+      "theme": "LLM Kernel (Context \u00b7 Attention \u00b7 Reply)",
+      "origin": {
+        "author": "jallred",
+        "text": "Pooling heterogeneous NVIDIA Turing (RTX 2080 Ti CUDA) and Intel Battlemage (Arc B580 Vulkan/ReBAR) GPUs via local llama.cpp RPC alongside Apple Silicon (M5 oMLX) without DDR3 swap thrashing.",
+        "source": "LAB-122 / SPR-110.0 / FEAT-499 (SPRINT_PLAN_SPR_110_0.md)",
+        "immutable": false,
+        "created_at": "2026-06-18"
+      },
+      "synthesis": {
+        "title": "Heterogeneous Cross-Vendor GPU VRAM Pooling",
+        "narrative_context": "Pooling heterogeneous NVIDIA Turing (RTX 2080 Ti CUDA) and Intel Battlemage (Arc B580 Vulkan/ReBAR) GPUs via local llama.cpp RPC alongside Apple Silicon (M5 oMLX) without DDR3 swap thrashing.",
+        "lab_anchors": [
+          "HomeLabAI/docs/LAB_INFRASTRUCTURE.md",
+          "HomeLabAI/src/infra/engine_ctl.sh"
+        ],
+        "review_notes": "Conception: 2026-06-18 | Implemented: 2026-10-25 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "heterogeneous-computing",
+          "vram-pooling",
+          "cuda-vulkan-rpc",
+          "rebar"
+        ],
+        "status": "MATURE",
+        "bucket_id": "llm_kernel"
+      }
+    },
+    {
+      "id": "DISC-025",
+      "title": "Automated Benchmark Gauntlet & Nightly Watchdog",
+      "theme": "Ambient Hooks & Monitors",
+      "origin": {
+        "author": "jallred",
+        "text": "Deterministic multi-model benchmark gauntlets (uber_5x5) paired with nightly live accountability watchdogs and automated telemetry digests verifying running silicon endpoints.",
+        "source": "FEAT-454 / BKM-024 / BKM-029 (SPRINT_PLAN_SPR_59_0.md)",
+        "immutable": false,
+        "created_at": "2026-02-20"
+      },
+      "synthesis": {
+        "title": "Automated Benchmark Gauntlet & Nightly Watchdog",
+        "narrative_context": "Deterministic multi-model benchmark gauntlets (uber_5x5) paired with nightly live accountability watchdogs and automated telemetry digests verifying running silicon endpoints.",
+        "lab_anchors": [
+          "HomeLabAI/src/infra/standalone_accountability_watchdog.py",
+          "Portfolio_Dev/field_notes/export_public_benchmarks.py"
+        ],
+        "review_notes": "Conception: 2026-02-20 | Implemented: 2026-05-26 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "benchmarks",
+          "nightly-runs",
+          "watchdog",
+          "telemetry"
+        ],
+        "status": "MATURE",
+        "bucket_id": "ambient_hooks"
+      }
+    },
+    {
+      "id": "DISC-026",
+      "title": "Tracked Conversational Lanes & Dropped Threads Ledger",
+      "theme": "Triage & Classification",
+      "origin": {
+        "author": "jallred",
+        "text": "Numerical conversational lane governance paired with a persistent lettered Dropped Threads Ledger (A:, B:, C:) and Roll-Up Audit reconciliation ensuring no engineering insight vanishes across turns.",
+        "source": "BKM-064 / BKM-077 / BKM-084 / BKM-097 (SPRINT_PLAN_SPR_102_0.md)",
+        "immutable": false,
+        "created_at": "2026-07-10"
+      },
+      "synthesis": {
+        "title": "Tracked Conversational Lanes & Dropped Threads Ledger",
+        "narrative_context": "Numerical conversational lane governance paired with a persistent lettered Dropped Threads Ledger (A:, B:, C:) and Roll-Up Audit reconciliation ensuring no engineering insight vanishes across turns.",
+        "lab_anchors": [
+          "AGENTS.md",
+          "HomeLabAI/docs/Protocols.md"
+        ],
+        "review_notes": "Conception: 2026-07-10 | Implemented: 2026-09-20 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "tracked-conversations",
+          "dropped-threads",
+          "bkm-084",
+          "rollup-audit"
+        ],
+        "status": "MATURE",
+        "bucket_id": "triage"
+      }
+    },
+    {
+      "id": "DISC-027",
+      "title": "Heads-Up / Heads-Down (AFK) Swarm Governance",
+      "theme": "Ambient Hooks & Monitors",
+      "origin": {
+        "author": "jallred",
+        "text": "Strict modal separation between breadth-first Heads-Up consultation and authorized Heads-Down AFK sprint execution gated by pre-flight checklists and multi-tier delegation assignments.",
+        "source": "BKM-006 / BKM-007 / BKM-082 / BKM-086 (SPRINT_PLAN_SPR_100_0.md)",
+        "immutable": false,
+        "created_at": "2026-04-14"
+      },
+      "synthesis": {
+        "title": "Heads-Up / Heads-Down (AFK) Swarm Governance",
+        "narrative_context": "Strict modal separation between breadth-first Heads-Up consultation and authorized Heads-Down AFK sprint execution gated by pre-flight checklists and multi-tier delegation assignments.",
+        "lab_anchors": [
+          "AGENTS.md",
+          "HomeLabAI/docs/Protocols.md"
+        ],
+        "review_notes": "Conception: 2026-04-14 | Implemented: 2026-07-22 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "heads-down",
+          "afk-governance",
+          "sprint-planning",
+          "swarm"
+        ],
+        "status": "MATURE",
+        "bucket_id": "ambient_hooks"
+      }
+    },
+    {
+      "id": "DISC-028",
+      "title": "Dynamic Multi-View Paper Projection & Drift Engine",
+      "theme": "Distillation & Synthesis",
+      "origin": {
+        "author": "jallred",
+        "text": "Offline multi-view technical paper publishing engine projecting immutable atomic claims across executive, academic, and narrative views with automated consistency drift heuristics.",
+        "source": "FEAT-616 / FEAT-665 / PAPER-001 (SPRINT_PLAN_SPR_94_0.md)",
+        "immutable": false,
+        "created_at": "2026-08-18"
+      },
+      "synthesis": {
+        "title": "Dynamic Multi-View Paper Projection & Drift Engine",
+        "narrative_context": "Offline multi-view technical paper publishing engine projecting immutable atomic claims across executive, academic, and narrative views with automated consistency drift heuristics.",
+        "lab_anchors": [
+          "Portfolio_Dev/scripts/publish_paper.py",
+          "Portfolio_Dev/papers/paper_jitc_intuition.json"
+        ],
+        "review_notes": "Conception: 2026-08-18 | Implemented: 2026-09-28 | Status: MATURE",
+        "last_refined_by": "HUMAN_WORKBENCH",
+        "refinement_version": 1
+      },
+      "metadata": {
+        "tags": [
+          "papers",
+          "multi-view-projection",
+          "drift-heuristic",
+          "jitc-paper"
+        ],
+        "status": "MATURE",
+        "bucket_id": "distillation"
       }
     }
   ],

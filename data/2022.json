@@ -11,9 +11,27 @@
     ],
     "technical_gem": "[TOOL ERA REGISTRY]... (Possible specific tool name or error code found in the Evidence)",
     "rank": 4,
-    "temporal_confidence": 0.5,
+    "temporal_confidence": 0.9,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-00-00",
+      "year": 2022,
+      "quarter": "2022-Q0",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-00-00",
+    "event_year": 2022,
+    "event_quarter": "2022-Q0",
+    "document_date": "2022-00-00",
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2022-01-01",
@@ -34,7 +52,26 @@
     "target_domains": [],
     "rank": 2,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-01-01",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-01-01",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "document_date": "2022-01-01",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 0
   },
   {
     "date": "2022-01-01",
@@ -74,10 +111,11 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
-    "refinement_level": 2,
-    "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms"
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
+    "refinement_level": 3,
+    "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
+    "status": "SATURATED"
   },
   {
     "date": "2022-01-01",
@@ -89,7 +127,26 @@
     ],
     "rank": 2,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-01-01",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-01-01",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "document_date": "2022-01-01",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 0
   },
   {
     "date": "2022-01-01",
@@ -141,7 +198,7 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "Triggered during platform validation of Intel, HSD Appstore. (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)",
     "spatial_anchor": {
       "source_file": "2019_08.json",
@@ -154,8 +211,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "status": "SATURATED",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
   },
@@ -178,10 +235,10 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 3,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Merging Montana into DTAF-content usin...The `git filter-repo` command with the `--to-subdirectory-filter src/miv` flag is triggered when a platform validation engineer needs to extract a specific source subtree from a monorepo history, ensuring the merged `Montana` and `DTAF` content remains isolated for clean, non-branching validation telemetry.",
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "spatial_anchor": {
       "source_file": "2022.json",
       "line_start": 1,
@@ -251,7 +308,7 @@
     "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 3,
-    "trigger_context": "[FOYER] Request 1ded812d secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETEDInitiating Pinky (Triage) intuition...{ \"inferred_intent\": \"debug_redfish_mctp_topology\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.6, \"intrigue\": 0.8, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
+    "trigger_context": "[FOYER] Request 1ded812d secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETEDInitiating Pinky (Triage) intuition...{ \"inferred_intent\": \"debug_redfish_mctp_topology\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.6, \"intrigue\": 0.8, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"] }",
     "passes": 4,
     "consecutive_zero_deltas": 2,
     "spatial_anchor": {
@@ -357,8 +414,8 @@
     "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 3,
+    "consecutive_zero_deltas": 1,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Security vulnerability search and plat...FOCAL_DRAFT; Tier 2: Platform Security & RAS Telemetry Integration. Trigger context: A security audit inquiry regarding MKTME key isolation or a platform component vulnerability scan across PCH, DDR5, BMC, and OOBMSM interfaces activates this knowledge.",
     "spatial_anchor": {
@@ -391,8 +448,8 @@
     "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 3,
+    "consecutive_zero_deltas": 1,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Framework archaeology and code learnin...FOCAL_DRAFT (Tier 2: Platform Telemetry & Silicon Validation Foundation). This knowledge activates when diagnosing out-of-band management failures or validating firmware integrity, specifically requiring cross-referencing of Redfish BMC OOBMSM telemetry with chipsec driver-mode execution to isolate silicon-level RAS events from host-side OS artifacts.",
     "spatial_anchor": {
@@ -424,9 +481,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 4,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'MCTP collaboration and PECI fuzz testi...FOCAL_DRAFT; Tier 2: MCTP/PECI Fuzzing Integration. Trigger context: Activates when diagnosing unresponsive BMC sideband channels or validating robustness of PECI transaction boundaries against malformed payloads during silicon bring-up.",
     "spatial_anchor": {
@@ -440,7 +497,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2022-01-02",
@@ -461,10 +519,10 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 3,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Preserving history while merging Monta...The trigger is a merge conflict during the `montana` branch's `git-filter-repo` history filtering, where the `--allow-unrelated-histories` flag is required to reconcile divergent commit graphs and preserve the `montana` repository's history while merging into the `DTAF` content tree.",
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "spatial_anchor": {
       "source_file": "2022.json",
       "line_start": 1,
@@ -476,7 +534,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2022-01-02",
@@ -496,10 +555,10 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 4,
-    "refinement_level": 2,
-    "trigger_context": "[FOYER] Request 9b278cd3 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETEDInitiating Pinky (Triage) intuition...[STAGE 1/5]  — COMPLETED{\"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"]}",
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "trigger_context": "[FOYER] Request 9b278cd3 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETEDInitiating Pinky (Triage) intuition...[STAGE 1/5]  \u2014 COMPLETED{\"inferred_intent\": \"debug_condition\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"exp_tlm\"]}",
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "spatial_anchor": {
       "source_file": "2022.json",
       "line_start": 1,
@@ -532,7 +591,7 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "Triggered during platform validation of OOBMSM, 10nm architecture. (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)",
     "spatial_anchor": {
       "source_file": "2022.json",
@@ -545,8 +604,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "status": "SATURATED",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
   },
@@ -568,7 +627,7 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
+    "refinement_level": 3,
     "trigger_context": "Triggered during platform validation of PECI specification, Xeon. (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)",
     "spatial_anchor": {
       "source_file": "2022.json",
@@ -581,8 +640,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "status": "SATURATED",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
   },
@@ -603,9 +662,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 4,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'PECI stressor telemetry logs show endp...This telemetry snapshot from January 6, 2022, serves as the baseline for diagnosing intermittent PECI configuration space read failures on the Montana platform, specifically isolating the four unexpected `rdpciconfig` responses with Completion Code 0x90 (Unsupported Request) against a clean endpoint PCI pass rate.",
     "spatial_anchor": {
@@ -619,7 +678,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2022-01-19",
@@ -635,15 +695,26 @@
     "event_era": "2022-01-19",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-01-19",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-01-24",
@@ -662,9 +733,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'MCTP DDRT configuration and telemetry ...FOCAL_DRAFT; Tier 2: MCTP DDRT Configuration & Managability Framework Architecture. Trigger context: Investigating MCTP/DDRT telemetry gaps or managability framework integration issues on Intel platforms where Sobocinski, Nalborski, or Krithivas are the designated owners for platform architecture and debug configuration.",
     "spatial_anchor": {
@@ -678,7 +749,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2022-01-28",
@@ -697,9 +769,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 1,
-    "refinement_level": 2,
-    "passes": 2,
-    "consecutive_zero_deltas": 0,
+    "refinement_level": 3,
+    "passes": 4,
+    "consecutive_zero_deltas": 2,
     "sensitivity": "Public",
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'Sapphire Rapids-SP-XCC inventory reque...The operational trigger is an inventory reconciliation query for Sapphire Rapids-SP-XCC hardware at JF5-3 Lab 5324 South/Bay 3, specifically activating the protocol to source materials from Christopher C Weldon's staging listing rather than standard lab stock.",
     "spatial_anchor": {
@@ -713,7 +785,8 @@
       "quarter": "2022-Q1",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "status": "SATURATED"
   },
   {
     "date": "2022-02-01",
@@ -763,15 +836,26 @@
     "event_era": "2022-02-08",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-08",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-09",
@@ -784,18 +868,29 @@
       "DUT-connection"
     ],
     "document_date": "2022-02-09",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-02-09",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-09",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-09",
@@ -811,15 +906,26 @@
     "event_era": "2022-02-09",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-09",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-14",
@@ -833,15 +939,51 @@
     "event_era": "2022-02-14",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-14",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-02-14",
+    "summary": "Test plan for node manager and power scripts: pytest test_node_manager.py -k test_platform_power_limit[5000], redfish_set 5, environment variables, dotfile, configure/stats/PTU, loop set & read stats",
+    "evidence": "2/14/2022 | /exa_bmc_test>python -m pytest test_node_manager.py -k \"test_platform_power_limit[5000]\" -vvvs --tb=short | redfish_set 5 | (set environment variables) | dotfile | Configure? Stats? PTU? | loop set & read stats",
+    "domain": "operations",
+    "tags": [
+      "pytest",
+      "node_manager",
+      "power_limit",
+      "redfish_set",
+      "stats",
+      "ptu"
+    ],
+    "document_date": "2022-02-14",
+    "event_era": "2022-02-14",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.95,
+    "temporal_provenance": "explicit_incident_date",
+    "impact_level": 2,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-02-15",
@@ -854,18 +996,29 @@
       "Montana-Native"
     ],
     "document_date": "2022-02-15",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-02-15",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-15",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-15",
@@ -881,15 +1034,26 @@
     "event_era": "2022-02-15",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-15",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-15",
@@ -908,15 +1072,26 @@
     "event_era": "2022-02-15",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-15",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-15",
@@ -932,15 +1107,26 @@
     "event_era": "2022-02-15",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-15",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-15",
@@ -956,15 +1142,72 @@
     "event_era": "2022-02-15",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-15",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-02-15",
+    "summary": "PECI stressor run saved rdpciconfig_peci_cmd_matrix.xlsx; 5409 passing, 33 unexpected CC 0x90, 1412 skipped; unexpected PECI return codes for PCIEGen5 FlexBus LogPhy a-d",
+    "evidence": "2022-02-15 08:25:45.614,INFO,montana.nativemodules.pecistressor,Saving rdpciconfig_peci_cmd_matrix.xlsx | Passing: 5409 | Unexpected: 33 CC: ['0x90'] | Skipped: 1412 | Unexpected PECI return codes for a.PCIEGen5_RP.FlexBus LogPhy, b..., c..., d...",
+    "domain": "hardware_debug",
+    "tags": [
+      "peci",
+      "stressor",
+      "rdpciconfig",
+      "cc",
+      "logphy"
+    ],
+    "document_date": "2022-02-15",
+    "event_era": "2022-02-15",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.95,
+    "temporal_provenance": "explicit_incident_date",
+    "impact_level": 3,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-02-15",
+    "summary": "Root-level command execution failed during PECI test run",
+    "evidence": "2022-02-15 08:25:48.693,ERROR,root,*** Error during command execution (FAIL) ***",
+    "domain": "operations",
+    "tags": [
+      "command",
+      "fail",
+      "root"
+    ],
+    "document_date": "2022-02-15",
+    "event_era": "2022-02-15",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.95,
+    "temporal_provenance": "explicit_incident_date",
+    "impact_level": 1,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-02-22",
@@ -979,15 +1222,26 @@
     "event_era": "2022-02-22",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-22",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-22",
@@ -1002,15 +1256,26 @@
     "event_era": "2022-02-22",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-22",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-22",
@@ -1025,15 +1290,26 @@
     "event_era": "2022-02-22",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-22",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-22",
@@ -1048,15 +1324,26 @@
     "event_era": "2022-02-22",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-22",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-22",
@@ -1071,15 +1358,26 @@
     "event_era": "2022-02-22",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-22",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-22",
@@ -1094,15 +1392,26 @@
     "event_era": "2022-02-22",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-22",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-23",
@@ -1119,15 +1428,26 @@
     "event_era": "2022-02-23",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-23",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-25",
@@ -1144,15 +1464,26 @@
     "event_era": "2022-02-25",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-25",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-02-25",
@@ -1168,15 +1499,26 @@
     "event_era": "2022-02-25",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-02-25",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-01",
@@ -1226,15 +1568,255 @@
     "event_era": "2022-03-02",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-02",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-03-02",
+    "summary": "Uncore package power SKU register values and power calculations",
+    "evidence": "sv.socket0.uncore.punit.package_power_sku.pkg_min_pwr\nsv.socket0.uncore.punit.package_power_sku.pkg_max_pwr\n0xaf0 - 2800 / 8 = 350W\n0x17e0 = 6112 / 8 = 764W\npkg_min_pwr = 0xaf0, pkg_max_pwr = 0x17e0",
+    "domain": "hardware_debug",
+    "tags": [
+      "uncore",
+      "pkg_power",
+      "register",
+      "pkg_min_pwr",
+      "pkg_max_pwr"
+    ],
+    "document_date": "2022-03-02",
+    "event_era": "2022-03-02",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 2,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-02",
+    "summary": "Git commit reporting when statistics average is 0 instead of min",
+    "evidence": "commit 4887db3035428cfd234a956980886504b7bd75d5 (HEAD -> master, upstream/master, upstream/HEAD, origin/master)\nAuthor: jallred <jason.a.allred@intel.com>\nDate:   Wed Mar 2 09:44:42 2022 -0800\n\n    Report when statistics average is 0 instead of min",
+    "domain": "operations",
+    "tags": [
+      "git",
+      "commit",
+      "statistics"
+    ],
+    "document_date": "2022-03-02",
+    "event_era": "2022-03-02",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 1,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-03",
+    "summary": "Redfish boot device selection driver implementation in DTAF core",
+    "evidence": "def select_boot_device(self, boot_device): data = {\"Boot\": {\"BootSourceOverrideEnabled\": \"Once\", \"BootSourceOverrideTarget\": boot_device}} response = self._redfish_patch(r\"https://{}/redfish/v1/Systems/system\".format(self._driver_cfg_model.ip), data=data)",
+    "domain": "operations",
+    "tags": [
+      "redfish",
+      "bmc",
+      "driver",
+      "boot-device"
+    ],
+    "document_date": "2022-03-03",
+    "event_era": "2022-03-03",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-03",
+    "summary": "Hardware unit serial and configuration record",
+    "evidence": "? -0K90600-112 CW128F1DWE 9011196 48 Crow Pass CPS; VV2/ES2 - CWV A1 BIN3 - 128GB STD - FW2130 NMC2XAD128G2SE4 99AF68 M29952-100 K90600-112 CW128F1DWE 9011196",
+    "domain": "logistics",
+    "tags": [
+      "hardware",
+      "serial",
+      "firmware",
+      "nm"
+    ],
+    "document_date": "2022-03-03",
+    "event_era": "2022-03-03",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 1,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-03",
+    "summary": "OKR and engineering objectives for DTTC, Wave 1/2, Aroura Blade, PECI, DDRT, RASP, and Emerald Rapids initiatives",
+    "evidence": "1. DTTC Paper (Submit 3/17) 2. Wave 1 (4/30) 3. Aroura Blade manual content (7/2) 4. NM Redfish (7/2) 5. Wave 2 (6/18) 6. PECI write (6/25) 7. RASP (6/25) 8. DDRT (7/2) 9. Scrum/frameworks (6/25)",
+    "domain": "operations",
+    "tags": [
+      "okr",
+      "objectives",
+      "DTTC",
+      "Wave1",
+      "Wave2",
+      "PECI",
+      "RASP",
+      "DDRT",
+      "Aroura"
+    ],
+    "document_date": "2022-03-03",
+    "event_era": "2022-03-03",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 3,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-04",
+    "summary": "Bug tracker record for missing CPU Domain in NM Redfish Power Schema",
+    "evidence": "[OMC][BHS] Missing CPU Domain in NM Redfish Power Schema",
+    "domain": "operations",
+    "tags": [
+      "bug-tracker",
+      "tracker-omc-bhs",
+      "redfish",
+      "power-schema"
+    ],
+    "document_date": "2022-03-04",
+    "event_era": "2022-03-04",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 1,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-07",
+    "summary": "PECI framework import and BMC Redfish configuration with credentials redacted",
+    "evidence": "import peci.peci_framework.peciObj as po; pred = po.peciObj('redfish'); pred.peci_xtor.config_bmc(\"10.23.187.214:10443\",'admin','[REDACTED_PASSWORD]')",
+    "domain": "hardware_debug",
+    "tags": [
+      "pecI",
+      "redfish",
+      "bmc-config"
+    ],
+    "document_date": "2022-03-07",
+    "event_era": "2022-03-07",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-07",
+    "summary": "Discussion that Node Manager EGS A21 only supports DC Total Platform Power and PCIe domains over Redfish",
+    "evidence": "Dembinski, Wojciech at 2022-03-07 07:12:02.573 @Allred, Jason A There was no requirement for Node Manager EGS A21 to support CPU and Memory domains over Redfish. Only DC Total Platform Power (PSYS) and PCIe domains are available.",
+    "domain": "hardware_debug",
+    "tags": [
+      "redfish",
+      "node-manager",
+      "domain"
+    ],
+    "document_date": "2022-03-07",
+    "event_era": "2022-03-07",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.95,
+    "temporal_provenance": "explicit_incident_date",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-07",
+    "summary": "Follow-up contacts for OMC POR regarding missing CPU domain support",
+    "evidence": "Follow up with Ogi - Jovanovic, Radivoje - POR contact we asked was Nagappan, Ramkumar <ramkumar.nagappan@intel.com>",
+    "domain": "logistics",
+    "tags": [
+      "follow-up",
+      "por-contact"
+    ],
+    "document_date": "2022-03-07",
+    "event_era": "2022-03-07",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 1,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-09",
+    "summary": "Meeting acknowledgments referencing PECI concerns and attendees",
+    "evidence": "Acknowledgments / Discuss Demo in Devious minds / PECI concerns to Terry, Chris Weldon / Meeting Charlie and Boris, Lu Min / Liu, Min <min.liu@intel.com>",
+    "domain": "logistics",
+    "tags": [
+      "meeting-notes",
+      "attendees"
+    ],
+    "document_date": "2022-03-09",
+    "event_era": "2022-03-09",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 3,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-03-10",
@@ -1249,15 +1831,26 @@
     "event_era": "2022-03-10",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-10",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-10",
@@ -1272,15 +1865,26 @@
     "event_era": "2022-03-10",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-10",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-10",
@@ -1295,15 +1899,46 @@
     "event_era": "2022-03-10",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-10",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-03-10",
+    "summary": "Reference URL noted for phrasebank resource",
+    "evidence": "https://www.phrasebank.manchester.ac.uk/",
+    "domain": "operations",
+    "tags": [
+      "reference-url"
+    ],
+    "document_date": "2022-03-10",
+    "event_era": "2022-03-10",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 1,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-03-12",
@@ -1319,15 +1954,26 @@
     "event_era": "2022-03-12",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-12",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-16",
@@ -1344,15 +1990,26 @@
     "event_era": "2022-03-16",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-16",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-17",
@@ -1368,15 +2025,72 @@
     "event_era": "2022-03-17",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-17",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-03-17",
+    "summary": "MIV PECI v4.0 commands checkout test results for Montana automated and non-automated tests",
+    "evidence": "18014066329\tPECI v4.0 Commands Checkout\tMIV\tPECI\tAutomated\tMontana\tPassed\n18014067137\tmiv nm power limit accuracy d0\tMIV\tNode Manager\tAutomated\tMontana\tNot started\n18020858118\tRemote Access (Redfish) - To verify via OOB that the server can be turn Off/On via RedFish\tMIV\tRedfish\tNot Automated\t\tPassed\n18020858130\tRemote Access (Redfish) - To verify via OOB the ForceOn via Redfish\tMIV\tRedfish\tNot Automated\t\tPassed\n18020409127\tRemote Access (Redfish) - To verify via OOB the ForceRestart command\tMIV\tRedfish\tNot Automated\t\tPassed\n18020409134\tRemote Access (Redfish) - To verify via OOB the GracefulShutdown command\tMIV\tRedfish\tNot Automated\t\tPassed\n18014066039\tPI_Manageability_BMC_RemoteControl_Boot_BIOS_O\tMIV\tRedfish\tNot Automated\t\tPassed",
+    "domain": "operations",
+    "tags": [
+      "pecicheckout",
+      "redfish",
+      "miv",
+      "montana",
+      "tracker"
+    ],
+    "document_date": "2022-03-17",
+    "event_era": "2023",
+    "event_year": 2023,
+    "event_quarter": "2023-Q4",
+    "temporal_confidence": 0.7,
+    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-17",
+    "summary": "PECI framework Python script with device path configuration",
+    "evidence": "C:\\pythonsv\\sapphirerapids\\peci\\peci_framework\\peci_redfish.py\n    if inband:\n\tjson['PECIDevice'] = \"/dev/peci-mctp\"\n    else:\n\tjson['PECIDevice'] = \"/dev/peci-0\"",
+    "domain": "hardware_debug",
+    "tags": [
+      "peci_framework",
+      "redfish",
+      "device_path"
+    ],
+    "document_date": "2022-03-17",
+    "event_era": "2022-03-17",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-03-18",
@@ -1392,15 +2106,26 @@
     "event_era": "2022-03-18",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-18",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-18",
@@ -1412,18 +2137,29 @@
       "credential-redacted"
     ],
     "document_date": "2022-03-18",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-03-18",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-18",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-18",
@@ -1438,15 +2174,26 @@
     "event_era": "2022-03-18",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-18",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-18",
@@ -1459,18 +2206,29 @@
       "Node Manager"
     ],
     "document_date": "2022-03-18",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-03-18",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-18",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-18",
@@ -1486,15 +2244,48 @@
     "event_era": "2022-03-18",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-18",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-03-18",
+    "summary": "PECI v4.0 commands checkout requirements and Redfish library references",
+    "evidence": "-requriements.txt\n-https://github.com/DMTF/python-redfish-library\n-(setup config) https://packaging.python.org/en/latest/tutorials/packaging-projects/",
+    "domain": "operations",
+    "tags": [
+      "pecicheckout",
+      "redfish",
+      "requirements"
+    ],
+    "document_date": "2022-03-18",
+    "event_era": "2022-03-18",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-03-21",
@@ -1508,18 +2299,73 @@
       "montana"
     ],
     "document_date": "2022-03-21",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-03-21",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-21",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-03-21",
+    "summary": "Merge montana branch into dtaf content preserving history using unrelated histories pull",
+    "evidence": "git clone https://github.com/intel-innersource/frameworks.automation.dtaf.content.egs.dtaf-content-egs.git ; cd /c/frameworks.automation.dtaf.content.egs.dtaf-content-egs ; git branch montana_merge_v2 ; git checkout montana_merge_v2 ; git remote add old-miv-repo /c/frameworks.automation.dtaf.content.montana.miv-software-montana/ ; git pull old-miv-repo master --allow-unrelated-histories ; git remote rm old-miv-repo ; git push --set-upstream origin montana_merge_v2",
+    "domain": "operations",
+    "tags": [
+      "git-merge",
+      "unrelated-histories",
+      "montana_merge_v2"
+    ],
+    "document_date": "2022-03-21",
+    "event_era": "2023",
+    "event_year": 2023,
+    "event_quarter": "2023-Q4",
+    "temporal_confidence": 0.7,
+    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "impact_level": 3,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-21",
+    "summary": "Local montana history filter-repo path rename into src/miv/montana",
+    "evidence": "git clone https://github.com/jallred:REDACTED_PASSWORD@github.com/kEnder242/frameworks.automation.dtaf.content.egs.dtaf-content-egs.git ; /c/montna ; git filter-repo --path-rename montana:src/miv/montana ; /c/dtaf-content ; git remote add old-miv-repo /c/miv-software-montana/ ; git pull old-miv-repo master --allow-unrelated-histories ; git remote rm old-miv-repo",
+    "domain": "operations",
+    "tags": [
+      "git-filter-repo",
+      "path-rename",
+      "credential-redacted"
+    ],
+    "document_date": "2022-03-21",
+    "event_era": "2023",
+    "event_year": 2023,
+    "event_quarter": "2023-Q4",
+    "temporal_confidence": 0.7,
+    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "impact_level": 3,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-03-28",
@@ -1535,15 +2381,73 @@
     "event_era": "2022-03-28",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-28",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
+  },
+  {
+    "date": "2022-03-28",
+    "summary": "Redfish power control object factory and BMC power capacity register inspection",
+    "evidence": "bmc_cap.register('redfish', dummyredfish); bmc_cap.register('ipmi', ipmitool); redfish_object = bmc_cap.create('redfish', ipaddress=102410849); redfish_object.get() | PowerCapacityWatts: 32767.0, PowerConsumedWatts: 0.0, PowerLimit: null",
+    "domain": "hardware_debug",
+    "tags": [
+      "redfish",
+      "bmc",
+      "power",
+      "object-factory"
+    ],
+    "document_date": "2022-03-28",
+    "event_era": "2022-03-28",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 4,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
+  },
+  {
+    "date": "2022-03-28",
+    "summary": "Redfish PATCH of chassis power limit to LogEventOnly with 6000ms correction and 1000W limit",
+    "evidence": "curl -k -u \"[REDACTED_PASSWORD]\" -H \"Content-Type: application/json\" -X PATCH https://10.23.20.189/redfish/v1/Chassis/Baseboard/Power - '{\"PowerControl\":[{\"PowerLimit\":{\"LimitException\": \"LogEventOnly\",  \"CorrectionInMs\": 6000, \"LimitInWatts\": 1000}}]}'",
+    "domain": "hardware_debug",
+    "tags": [
+      "redfish",
+      "curl",
+      "power-limit",
+      "PATCH",
+      "LogEventOnly"
+    ],
+    "document_date": "2022-03-28",
+    "event_era": "2022-03-28",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.5,
+    "temporal_provenance": "document_date_fallback",
+    "impact_level": 3,
+    "refinement_level": 0,
+    "passes": 0,
+    "consecutive_zero_deltas": 0,
+    "sensitivity": "Public"
   },
   {
     "date": "2022-03-31",
@@ -1558,15 +2462,26 @@
     "event_era": "2022-03-31",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-31",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-31",
@@ -1578,18 +2493,29 @@
       "CR16"
     ],
     "document_date": "2022-03-31",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2022-03-31",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-31",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-31",
@@ -1601,18 +2527,29 @@
       "CR3"
     ],
     "document_date": "2022-03-31",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2022-03-31",
+    "event_year": 2022,
+    "event_quarter": "2022-Q1",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-31",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-03-31",
@@ -1626,15 +2563,26 @@
     "event_era": "2022-03-31",
     "event_year": 2022,
     "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-03-31",
+      "year": 2022,
+      "quarter": "2022-Q1",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-01",
@@ -1821,18 +2769,29 @@
       "patch"
     ],
     "document_date": "2022-04-01",
-    "event_era": "2019-01-01",
-    "event_year": 2019,
-    "event_quarter": "2019-Q1",
-    "temporal_confidence": 0.85,
-    "temporal_provenance": "explicit_incident_year",
+    "event_era": "2022-04-01",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Collaborated with RAS validation group on AEP persistent memory platform bring-up",
-    "trigger_context": "Triggered during validation (Collaborated with RAS validation group on AEP persistent memory platform bring-up)."
+    "trigger_context": "Triggered during validation (Collaborated with RAS validation group on AEP persistent memory platform bring-up).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-01",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-15",
@@ -1847,15 +2806,26 @@
     "event_era": "2022-04-15",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-15",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-21",
@@ -1872,15 +2842,26 @@
     "event_era": "2022-04-21",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-21",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-25",
@@ -1897,13 +2878,24 @@
     "event_era": "2022-04-25",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-25",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-25",
@@ -1921,13 +2913,24 @@
     "event_era": "2022-04-25",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-25",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-26",
@@ -1941,16 +2944,27 @@
       "power_limit"
     ],
     "document_date": "2022-04-26",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2022-04-26",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-26",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-26",
@@ -1967,13 +2981,24 @@
     "event_era": "2022-04-26",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-26",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-28",
@@ -1989,15 +3014,26 @@
     "event_era": "2022-04-28",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-28",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-30",
@@ -2014,7 +3050,26 @@
     "rank": 5,
     "id": "GEM-b31bb2",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-30",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-04-30",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "document_date": "2022-04-30",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2022-04-30",
@@ -2030,15 +3085,26 @@
     "event_era": "2022-04-30",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-30",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-04-30",
@@ -2054,15 +3120,26 @@
     "event_era": "2022-04-30",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-04-30",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-01",
@@ -2083,9 +3160,9 @@
     "temporal_confidence": 0.9,
     "temporal_provenance": "document_date",
     "impact_level": 4,
-    "refinement_level": 2,
-    "trigger_context": "[FOYER] Request ee5df4eb secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[ANALYSIS]\n- CHUNK-1: KEEP — Existing work on Core wake on PECI scenarios exists in Acme Lab records, including a 2018 paper on \"PECI Wakeup Mechanisms\" by Intel researchers.\n- CHUNK-2: DROP — No publicly available code snippets or error messages related to Core wake on PECI scenarios were found in the historical records.\n\n[BEDROCK SELECTION]\n- CHUNK-1: KEEP\n\n[USER_QUERY]: Debug condition or inquiry that activates this knowledge: 'peci-wakeup-mechanism'\n\n[historical_record]\n[CHUNK-1]:\nTriage Situation: \nTriage Hints:\n[CHUNK-2]:\nRAG_CONTEXT:\n2020-02-26 Debugging and testing\nEVIDENCE: Code snippets, error messages\n\n</historical_record>\n\n[Curator Note:] 💡 Existing research on PECI wake-up mechanisms provides a foundation for understanding Core wake on PECI scenarios. Further investigation may be necessary to validate specific implementation details.",
-    "passes": 1,
+    "refinement_level": 3,
+    "trigger_context": "[FOYER] Request ee5df4eb secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[ANALYSIS]\n- CHUNK-1: KEEP \u2014 Existing work on Core wake on PECI scenarios exists in Acme Lab records, including a 2018 paper on \"PECI Wakeup Mechanisms\" by Intel researchers.\n- CHUNK-2: DROP \u2014 No publicly available code snippets or error messages related to Core wake on PECI scenarios were found in the historical records.\n\n[BEDROCK SELECTION]\n- CHUNK-1: KEEP\n\n[USER_QUERY]: Debug condition or inquiry that activates this knowledge: 'peci-wakeup-mechanism'\n\n[historical_record]\n[CHUNK-1]:\nTriage Situation: \nTriage Hints:\n[CHUNK-2]:\nRAG_CONTEXT:\n2020-02-26 Debugging and testing\nEVIDENCE: Code snippets, error messages\n\n</historical_record>\n\n[Curator Note:] \ud83d\udca1 Existing research on PECI wake-up mechanisms provides a foundation for understanding Core wake on PECI scenarios. Further investigation may be necessary to validate specific implementation details.",
+    "passes": 2,
     "consecutive_zero_deltas": 0,
     "spatial_anchor": {
       "source_file": "2022.json",
@@ -2098,7 +3175,8 @@
       "quarter": "2022-Q2",
       "precision": "EXACT"
     },
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "last_dreamed_at": "2026-12-05T02:36:53.437032"
   },
   {
     "date": "2022-05-01",
@@ -2149,13 +3227,24 @@
     "event_era": "2022-05-02",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-02",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-02",
@@ -2172,13 +3261,24 @@
     "event_era": "2022-05-02",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-02",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-05",
@@ -2195,13 +3295,24 @@
     "event_era": "2022-05-05",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-05",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-06",
@@ -2217,15 +3328,26 @@
     "event_era": "2022-05-06",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-06",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-06",
@@ -2242,13 +3364,24 @@
     "event_era": "2022-05-06",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-06",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-07",
@@ -2265,13 +3398,24 @@
     "event_era": "2022-05-07",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-07",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-09",
@@ -2287,13 +3431,24 @@
     "event_era": "2022-05-09",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-09",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-10",
@@ -2308,15 +3463,26 @@
     "event_era": "2022-05-10",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-10",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-10",
@@ -2329,16 +3495,27 @@
       "montana"
     ],
     "document_date": "2022-05-10",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-05-10",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-10",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-11",
@@ -2354,13 +3531,24 @@
     "event_era": "2022-05-11",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-11",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-13",
@@ -2375,15 +3563,26 @@
     "event_era": "2022-05-13",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-13",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-16",
@@ -2398,15 +3597,26 @@
     "event_era": "2022-05-16",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-16",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-16",
@@ -2422,16 +3632,27 @@
       "stress_test"
     ],
     "document_date": "2022-05-16",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-05-16",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-16",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-17",
@@ -2446,7 +3667,26 @@
     ],
     "rank": 3,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-05-17",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "document_date": "2022-05-17",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 1
   },
   {
     "date": "2022-05-17",
@@ -2460,7 +3700,26 @@
     ],
     "rank": 3,
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-05-17",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "document_date": "2022-05-17",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 2,
+    "refinement_level": 1
   },
   {
     "date": "2022-05-17",
@@ -2473,7 +3732,26 @@
     ],
     "rank": 3,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-05-17",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "document_date": "2022-05-17",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 1
   },
   {
     "date": "2022-05-17",
@@ -2489,13 +3767,24 @@
     "event_era": "2022-05-17",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-17",
@@ -2512,13 +3801,24 @@
     "event_era": "2022-05-17",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-17",
@@ -2534,13 +3834,24 @@
     "event_era": "2022-05-17",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-17",
@@ -2552,16 +3863,27 @@
       "montana"
     ],
     "document_date": "2022-05-17",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-05-17",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-17",
@@ -2577,13 +3899,24 @@
     "event_era": "2022-05-17",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-17",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-19",
@@ -2600,13 +3933,24 @@
     "event_era": "2022-05-19",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-19",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-19",
@@ -2623,13 +3967,24 @@
     "event_era": "2022-05-19",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-19",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-20",
@@ -2640,15 +3995,26 @@
     "event_era": "2022-05-20",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-20",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2664,15 +4030,26 @@
     "event_era": "2022-05-23",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2685,18 +4062,29 @@
       "PowerLimit"
     ],
     "document_date": "2022-05-23",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-05-23",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2712,15 +4100,26 @@
     "event_era": "2022-05-23",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2736,15 +4135,26 @@
     "event_era": "2022-05-23",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2760,15 +4170,26 @@
     "event_era": "2022-05-23",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2781,18 +4202,29 @@
       "target_power_limit"
     ],
     "document_date": "2022-05-23",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-05-23",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2807,15 +4239,26 @@
     "event_era": "2022-05-23",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-23",
@@ -2827,18 +4270,29 @@
       "warnings"
     ],
     "document_date": "2022-05-23",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-05-23",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-23",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-27",
@@ -2853,15 +4307,26 @@
     "event_era": "2022-05-27",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-27",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-27",
@@ -2877,13 +4342,24 @@
     "event_era": "2022-05-27",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-27",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-05-27",
@@ -2899,13 +4375,24 @@
     "event_era": "2022-05-27",
     "event_year": 2022,
     "event_quarter": "2022-Q2",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-05-27",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-06-30",
@@ -2922,7 +4409,26 @@
     "rank": 5,
     "id": "GEM-9d30d5",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-06-30",
+      "year": 2022,
+      "quarter": "2022-Q2",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-06-30",
+    "event_year": 2022,
+    "event_quarter": "2022-Q2",
+    "document_date": "2022-06-30",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2022-06-30",
@@ -2975,13 +4481,24 @@
     "event_era": "2022-07-11",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-11",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-15",
@@ -2997,15 +4514,26 @@
     "event_era": "2022-07-15",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-15",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-18",
@@ -3021,15 +4549,26 @@
     "event_era": "2022-07-18",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-18",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-25",
@@ -3045,13 +4584,24 @@
     "event_era": "2022-07-25",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-25",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-25",
@@ -3066,13 +4616,24 @@
     "event_era": "2022-07-25",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-25",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-25",
@@ -3085,16 +4646,27 @@
       "Power"
     ],
     "document_date": "2022-07-25",
-    "event_era": "2022-07-17",
+    "event_era": "2022-07-25",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-25",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-26",
@@ -3111,13 +4683,24 @@
     "event_era": "2022-07-26",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-26",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-26",
@@ -3132,13 +4715,24 @@
     "event_era": "2022-07-26",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-26",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-28",
@@ -3150,18 +4744,29 @@
       "RAPL power instrumentation"
     ],
     "document_date": "2022-07-28",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2022-07-28",
+    "event_year": 2022,
+    "event_quarter": "2022-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-28",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-07-28",
@@ -3178,13 +4783,24 @@
     "event_era": "2022-07-28",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-07-28",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-08-10",
@@ -3197,18 +4813,29 @@
       "validation run"
     ],
     "document_date": "2022-08-10",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-08-10",
+    "event_year": 2022,
+    "event_quarter": "2022-Q3",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-08-10",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-08-10",
@@ -3226,15 +4853,26 @@
     "event_era": "2022-08-10",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-08-10",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-08-10",
@@ -3252,13 +4890,24 @@
     "event_era": "2022-08-10",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
-    "sensitivity": "Public"
+    "sensitivity": "Public",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-08-10",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-08-24",
@@ -3314,15 +4963,26 @@
     "event_era": "2022-09-08",
     "event_year": 2022,
     "event_quarter": "2022-Q3",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-09-08",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-09-30",
@@ -3339,7 +4999,26 @@
     "rank": 5,
     "id": "GEM-e03f7d",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-09-30",
+      "year": 2022,
+      "quarter": "2022-Q3",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-09-30",
+    "event_year": 2022,
+    "event_quarter": "2022-Q3",
+    "document_date": "2022-09-30",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2022-09-30",
@@ -3430,18 +5109,29 @@
       "MCTP"
     ],
     "document_date": "2022-10-01",
-    "event_era": "2019-01-01",
-    "event_year": 2019,
-    "event_quarter": "2019-Q1",
-    "temporal_confidence": 0.85,
-    "temporal_provenance": "explicit_incident_year",
+    "event_era": "2022-10-01",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Developed C++ & IPMI thermal/power transient automation; Optane AEP mailbox tools",
-    "trigger_context": "Triggered during validation (Developed C++ & IPMI thermal/power transient automation; Optane AEP mailbox tools)."
+    "trigger_context": "Triggered during validation (Developed C++ & IPMI thermal/power transient automation; Optane AEP mailbox tools).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-01",
@@ -3456,15 +5146,26 @@
     "event_era": "2022-10-01",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-01",
@@ -3479,15 +5180,26 @@
     "event_era": "2022-10-01",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-05",
@@ -3503,15 +5215,26 @@
     "event_era": "2022-10-05",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-05",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-06",
@@ -3537,15 +5260,26 @@
     "event_era": "2022-10-06",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-06",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-10",
@@ -3558,18 +5292,29 @@
       "MMIOBDF"
     ],
     "document_date": "2022-10-10",
-    "event_era": "2024",
-    "event_year": 2024,
-    "event_quarter": "2024-Q3",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Birch Stream\\b|\\bGranite Rapids\\b|\\bGNR",
+    "event_era": "2022-10-10",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-10",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-10",
@@ -3584,15 +5329,26 @@
     "event_era": "2022-10-10",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-10",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-12",
@@ -3608,15 +5364,26 @@
     "event_era": "2022-10-12",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-12",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-12",
@@ -3633,15 +5400,26 @@
     "event_era": "2022-10-12",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-12",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-12",
@@ -3657,15 +5435,26 @@
     "event_era": "2022-10-12",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-12",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-20",
@@ -3679,18 +5468,29 @@
       "unified_server_ptu"
     ],
     "document_date": "2022-10-20",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q1",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Eagle Stream\\b|\\bSapphire Rapids\\b|\\bSPR",
+    "event_era": "2022-10-20",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-20",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-20",
@@ -3704,18 +5504,29 @@
       "xlsx"
     ],
     "document_date": "2022-10-20",
-    "event_era": "2024",
-    "event_year": 2024,
-    "event_quarter": "2024-Q3",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Birch Stream\\b|\\bGranite Rapids\\b|\\bGNR",
+    "event_era": "2022-10-20",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-20",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-25",
@@ -3731,15 +5542,26 @@
     "event_era": "2022-10-25",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.95,
-    "temporal_provenance": "explicit_incident_date",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-25",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-10-31",
@@ -3755,7 +5577,26 @@
     "rank": 5,
     "id": "GEM-466f04",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-10-31",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-10-31",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-10-31",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   },
   {
     "date": "2022-11-01",
@@ -3770,15 +5611,26 @@
     "event_era": "2022-11-01",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-06",
@@ -3792,7 +5644,26 @@
     ],
     "rank": 3,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-06",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-11-06",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-11-06",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 1
   },
   {
     "date": "2022-11-06",
@@ -3815,7 +5686,26 @@
     "importance": 0.0,
     "target_domains": [],
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-06",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-11-06",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-11-06",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 3,
+    "refinement_level": 1
   },
   {
     "date": "2022-11-06",
@@ -3829,7 +5719,26 @@
     ],
     "rank": 3,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-06",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-11-06",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-11-06",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 1
   },
   {
     "date": "2022-11-06",
@@ -3851,7 +5760,26 @@
     "importance": 0.0,
     "target_domains": [],
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-06",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-11-06",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-11-06",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 1
   },
   {
     "date": "2022-11-09",
@@ -3868,8 +5796,8 @@
     "event_era": "2022-11-09",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
@@ -3878,7 +5806,18 @@
     "rank": 4,
     "id": "GEM-f14f",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-09",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-09",
@@ -3893,8 +5832,8 @@
     "event_era": "2022-11-09",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
@@ -3903,7 +5842,18 @@
     "rank": 2,
     "id": "GEM-efdb",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-09",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-09",
@@ -3918,8 +5868,8 @@
     "event_era": "2022-11-09",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
@@ -3928,7 +5878,18 @@
     "rank": 2,
     "id": "GEM-2085",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-09",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-09",
@@ -3943,15 +5904,26 @@
     "event_era": "2022-11-09",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 2,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage",
-    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage)."
+    "trigger_context": "Triggered during validation (Executed production validation in SIMICS (S3E/SSM); led telemetry and daily triage).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-09",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-15",
@@ -3966,15 +5938,26 @@
     "event_era": "2022-11-15",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-15",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-16",
@@ -3987,18 +5970,29 @@
       "MSR"
     ],
     "document_date": "2022-11-16",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-11-16",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-16",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-17",
@@ -4015,15 +6009,26 @@
     "event_era": "2022-11-17",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 2,
     "trigger_context": "[INTERNAL MAINTENANCE] Refinement pass initiated: Given event summary: 'MSR register access issues and unexpec...This trigger is activated when a PECI/BIOS debug sequence fails to read or write the expected MSR register, causing an unexpected return code that breaks the expected PECI handshake and halts the test.",
     "passes": 1,
     "consecutive_zero_deltas": 0,
     "id": "GEM-d90f",
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-17",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-11-30",
@@ -4039,15 +6044,26 @@
     "event_era": "2022-11-30",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-11-30",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-01",
@@ -4065,14 +6081,25 @@
     "event_era": "2022-12-01",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 2,
-    "trigger_context": "[FOYER] Request 0361f7a7 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.Initiating Deep Thought (Strategy) intuition...[STAGE 1/5]  — STARTED[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETED[STAGE 1/5]  — COMPLETEDJason, it sounds like we're dealing with a potential issue with Redfish API calls for power management. I'm going to check our telemetry records to see if there's any correlation between those API calls and power-related errors.",
+    "trigger_context": "[FOYER] Request 0361f7a7 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.Initiating Deep Thought (Strategy) intuition...[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETED[STAGE 1/5]  \u2014 COMPLETEDJason, it sounds like we're dealing with a potential issue with Redfish API calls for power management. I'm going to check our telemetry records to see if there's any correlation between those API calls and power-related errors.",
     "passes": 1,
     "consecutive_zero_deltas": 0,
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-01",
@@ -4090,12 +6117,23 @@
     "event_era": "2022-12-01",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-01",
@@ -4108,15 +6146,26 @@
     "id": "GEM-00f8",
     "rank": 4,
     "document_date": "2022-12-01",
-    "event_era": "2022-01-01",
+    "event_era": "2022-12-01",
     "event_year": 2022,
-    "event_quarter": "2022-Q1",
-    "temporal_confidence": 0.85,
-    "temporal_provenance": "explicit_incident_year",
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 1,
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-01",
@@ -4132,15 +6181,26 @@
     "event_era": "2022-12-01",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-01",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-06",
@@ -4155,15 +6215,26 @@
     "event_era": "2022-12-06",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 3,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-06",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-13",
@@ -4180,14 +6251,25 @@
     "event_era": "2022-12-13",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 2,
     "trigger_context": "[FOYER] Request a169154e secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.{\n  \"spoken_take\": \"Jason, it sounds like we're dealing with a potential issue with Redfish API calls for power management. I'm going to check our telemetry records to see if there's any correlation between those API calls and power-related errors.\",\n  \"search_terms\": \n    \"[Redfish API], [power management], [PLDM], [GetUUID], [GetEID], [communicate [1]]\",\n  \"upvote\": true\n}",
     "passes": 1,
     "consecutive_zero_deltas": 0,
-    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests"
+    "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-13",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-13",
@@ -4203,15 +6285,26 @@
     "event_era": "2022-12-13",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-13",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-13",
@@ -4226,15 +6319,26 @@
     "event_era": "2022-12-13",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-13",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-13",
@@ -4249,15 +6353,26 @@
     "event_era": "2022-12-13",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 4,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-13",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-13",
@@ -4273,15 +6388,26 @@
     "event_era": "2022-12-13",
     "event_year": 2022,
     "event_quarter": "2022-Q4",
-    "temporal_confidence": 0.5,
-    "temporal_provenance": "document_date_fallback",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Validated PCIe, memory controller, power management, and platform RAS mechanisms",
-    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms)."
+    "trigger_context": "Triggered during validation (Validated PCIe, memory controller, power management, and platform RAS mechanisms).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-13",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-21",
@@ -4294,7 +6420,7 @@
       "power_limit_accuracy"
     ],
     "rank": 4,
-    "trigger_context": "[FOYER] Request 3110a2c8 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  — STARTED[STAGE 1/5]  — COMPLETEDInitiating Pinky (Triage) intuition...{\"inferred_intent\": \"teach_me_system_architecture\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"feature_dna\"]}",
+    "trigger_context": "[FOYER] Request 3110a2c8 secured in queue. Igniting Brain...[DEEP THOUGHT]: Deep Thought: System operational. Awaiting command parameters.[STAGE 1/5]  \u2014 STARTED[STAGE 1/5]  \u2014 COMPLETEDInitiating Pinky (Triage) intuition...{\"inferred_intent\": \"teach_me_system_architecture\", \"addressed_to\": \"NONE\", \"vibe\": \"TECHNICAL\", \"domain\": \"exp_tlm\", \"casual\": 0.4, \"intrigue\": 0.6, \"importance\": 0.7, \"target_domains\": [\"feature_dna\"]}",
     "document_date": "2022-12-21",
     "event_era": "2022-12-21",
     "event_year": 2022,
@@ -4333,7 +6459,26 @@
       "pcs_incrementation"
     ],
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-21",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-12-21",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-12-21",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 1,
+    "refinement_level": 0
   },
   {
     "date": "2022-12-21",
@@ -4345,18 +6490,29 @@
       "validation-failure"
     ],
     "document_date": "2022-12-21",
-    "event_era": "2023",
-    "event_year": 2023,
-    "event_quarter": "2023-Q4",
-    "temporal_confidence": 0.7,
-    "temporal_provenance": "platform_heuristic_Kayak\\b|\\bMontana",
+    "event_era": "2022-12-21",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
     "impact_level": 1,
     "refinement_level": 0,
     "passes": 0,
     "consecutive_zero_deltas": 0,
     "sensitivity": "Public",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-21",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    }
   },
   {
     "date": "2022-12-31",
@@ -4373,6 +6529,25 @@
     "rank": 5,
     "id": "GEM-baab0b",
     "career_bedrock_anchor": "Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests",
-    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests)."
+    "trigger_context": "Triggered during validation (Manageability Test Content Lead: 100+ automated IPMI, Redfish, PECI, MCTP Python tests).",
+    "spatial_anchor": {
+      "source_file": "2022.json",
+      "line_start": 1,
+      "line_end": 1
+    },
+    "temporal_anchor": {
+      "era": "2022-12-31",
+      "year": 2022,
+      "quarter": "2022-Q4",
+      "precision": "EXACT"
+    },
+    "event_era": "2022-12-31",
+    "event_year": 2022,
+    "event_quarter": "2022-Q4",
+    "document_date": "2022-12-31",
+    "temporal_confidence": 0.9,
+    "temporal_provenance": "document_date",
+    "impact_level": 4,
+    "refinement_level": 3
   }
 ]

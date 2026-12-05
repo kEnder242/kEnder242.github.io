@@ -1500,5 +1500,731 @@
     "target": "rapl",
     "type": "anchored_to",
     "epoch": 179
+  },
+  {
+    "source": "2023-02-01: Proxy chain configuration and CLI token fetch.",
+    "target": "LSPCI",
+    "type": "anchored_to",
+    "epoch": 190
+  },
+  {
+    "source": "2023-02-01: Proxy chain configuration and CLI token fetch.",
+    "target": "Hardware Enumeration",
+    "type": "anchored_to",
+    "epoch": 190
+  },
+  {
+    "source": "2023-01-01: Q1 2023 validation of SPR power limiting feature failure via",
+    "target": "bus owners",
+    "type": "anchored_to",
+    "epoch": 190
+  },
+  {
+    "source": "2023-01-01: Q1 2023 validation of SPR power limiting feature failure via",
+    "target": "EIDs",
+    "type": "anchored_to",
+    "epoch": 190
+  },
+  {
+    "source": "2023-01-03: `busctl` commands used to send and receive MCTP payloads, as",
+    "target": "MCTP",
+    "type": "anchored_to",
+    "epoch": 190
+  },
+  {
+    "source": "2023-01-03: `busctl` commands used to send and receive MCTP payloads, as",
+    "target": "troubleshooting",
+    "type": "anchored_to",
+    "epoch": 190
+  },
+  {
+    "source": "2025-02-01: Engineered efficient multi-tenant LLM inference by integrati",
+    "target": "vLLM",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2025-02-01: Engineered efficient multi-tenant LLM inference by integrati",
+    "target": "Liger",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2025-02-01: Engineered efficient multi-tenant LLM inference by integrati",
+    "target": "CUDA kernels",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: Create IPMI user 'debuguser' at ID 2 via EFI shell to establ",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: Create IPMI user 'debuguser' at ID 2 via EFI shell to establ",
+    "target": "ipmi-user",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: Create IPMI user 'debuguser' at ID 2 via EFI shell to establ",
+    "target": "efi-shell",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: IPMI commands to enable or disable TPM via cmdtool in EFI Sh",
+    "target": "tpm",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: IPMI commands to enable or disable TPM via cmdtool in EFI Sh",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: IPMI commands to enable or disable TPM via cmdtool in EFI Sh",
+    "target": "cmdtool",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host framework initialization for power domain tel",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host framework initialization for power domain tel",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host framework initialization for power domain tel",
+    "target": "initialization",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host initialization failed due to Python 2/3 synta",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host initialization failed due to Python 2/3 synta",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host initialization failed due to Python 2/3 synta",
+    "target": "python_migration",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PECI IPMI host initialization failed due to Python 2/3 synta",
+    "target": "import_error",
+    "type": "anchored_to",
+    "epoch": 200
+  },
+  {
+    "source": "2024-01-01: PCIe configuration space read failures on bus 1, device 0x19",
+    "target": "pci_config_space",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: PCIe configuration space read failures on bus 1, device 0x19",
+    "target": "ipmi_error",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: PCIe configuration space read failures on bus 1, device 0x19",
+    "target": "bus_1_dev_0x19",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: MCTP IPMI Proxy enabled via mctp_defs.c modification; Net/Cm",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: MCTP IPMI Proxy enabled via mctp_defs.c modification; Net/Cm",
+    "target": "ipmi_proxy",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: MCTP IPMI Proxy enabled via mctp_defs.c modification; Net/Cm",
+    "target": "csme",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: BMC IPMI LAN configuration and user provisioning for debug a",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: BMC IPMI LAN configuration and user provisioning for debug a",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-01: BMC IPMI LAN configuration and user provisioning for debug a",
+    "target": "configuration",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-02: Running Python Scripts for MIV NM Power Limit and MCTP BMC R",
+    "target": "python",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-02: Running Python Scripts for MIV NM Power Limit and MCTP BMC R",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-09: MCTP SMBus PCIe Slot Tracing via Redfish API",
+    "target": "redfish",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-09: MCTP SMBus PCIe Slot Tracing via Redfish API",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 201
+  },
+  {
+    "source": "2024-01-15: PECI register read/write operations for 0x14 config register",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-01-15: PECI register read/write operations for 0x14 config register",
+    "target": "register_dump",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-01-15: PECI register read/write operations for 0x14 config register",
+    "target": "bios_mailbox",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-01-15: IPMI user configuration and network interface setup for BMC ",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-01-15: IPMI user configuration and network interface setup for BMC ",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-01-15: IPMI user configuration and network interface setup for BMC ",
+    "target": "network",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-01-15: IPMI user configuration and network interface setup for BMC ",
+    "target": "security",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-02-06: [DMR Manageability Pre-Si Sync] WW18 - PECI & MCTP on simics",
+    "target": "PECI",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-02-06: [DMR Manageability Pre-Si Sync] WW18 - PECI & MCTP on simics",
+    "target": "MCTP",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-02-06: [DMR Manageability Pre-Si Sync] PECI RdIAMSR/Ex via I3C in s",
+    "target": "PECI",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-02-06: [DMR Manageability Pre-Si Sync] PECI RdIAMSR/Ex via I3C in s",
+    "target": "I3C",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-02-12: PECI New PCI mapping - IO DIE uncore PECI access change",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-02-12: PECI New PCI mapping - IO DIE uncore PECI access change",
+    "target": "pci_mapping",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-03-08: Investigating DMR issues with PECI and MCTP.",
+    "target": "DMR",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-03-08: Investigating DMR issues with PECI and MCTP.",
+    "target": "PECI",
+    "type": "anchored_to",
+    "epoch": 202
+  },
+  {
+    "source": "2024-04-08: Welcome to BMC from Simics and busctl output showing MCTP se",
+    "target": "MCTP",
+    "type": "anchored_to",
+    "epoch": 203
+  },
+  {
+    "source": "2024-04-08: Welcome to BMC from Simics and busctl output showing MCTP se",
+    "target": "BMC",
+    "type": "anchored_to",
+    "epoch": 203
+  },
+  {
+    "source": "2024-04-26: [OKS][Peci] regression in simics model 2024ww26.5.00_45 PECI",
+    "target": "OKS",
+    "type": "anchored_to",
+    "epoch": 203
+  },
+  {
+    "source": "2024-04-26: [OKS][Peci] regression in simics model 2024ww26.5.00_45 PECI",
+    "target": "Peci",
+    "type": "anchored_to",
+    "epoch": 203
+  },
+  {
+    "source": "2024-05-15: MCTP raw command execution for package configuration read an",
+    "target": "MCTP",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP raw command execution for package configuration read an",
+    "target": "IPMI",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP raw command execution for package configuration read an",
+    "target": "SPS",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP raw command execution for package configuration read an",
+    "target": "Intel",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP ACL Update Start command specification: Request payload",
+    "target": "MCTP",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP ACL Update Start command specification: Request payload",
+    "target": "ACL",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP ACL Update Start command specification: Request payload",
+    "target": "Security",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: MCTP ACL Update Start command specification: Request payload",
+    "target": "IPMI",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: PECI Redfish framework initialization and local PCI endpoint",
+    "target": "PECI",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: PECI Redfish framework initialization and local PCI endpoint",
+    "target": "PCIe",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: PECI Redfish framework initialization and local PCI endpoint",
+    "target": "Redfish",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-15: PECI Redfish framework initialization and local PCI endpoint",
+    "target": "IOSF-SB",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-18: IPMI raw command execution to BMC at 169.254.9.108 (target 0",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-18: IPMI raw command execution to BMC at 169.254.9.108 (target 0",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-18: IPMI raw command execution to BMC at 169.254.9.108 (target 0",
+    "target": "raw_command",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-05-18: IPMI raw command execution to BMC at 169.254.9.108 (target 0",
+    "target": "error_0xAC",
+    "type": "anchored_to",
+    "epoch": 204
+  },
+  {
+    "source": "2024-06-14: Redfish API requests executed to retrieve MCTP and chassis i",
+    "target": "redfish",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-14: Redfish API requests executed to retrieve MCTP and chassis i",
+    "target": "api",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI command coverage audit for MIV (Microcode Validation) t",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI command coverage audit for MIV (Microcode Validation) t",
+    "target": "miv",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI command coverage audit for MIV (Microcode Validation) t",
+    "target": "power_limit_accuracy",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI command coverage audit for MIV (Microcode Validation) t",
+    "target": "rapl_stats",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI framework initialization for IPMI-based MSR read on Soc",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI framework initialization for IPMI-based MSR read on Soc",
+    "target": "msr_read",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: PECI framework initialization for IPMI-based MSR read on Soc",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: MIV power limit accuracy test (d2_2hr) failed to retrieve no",
+    "target": "ipmi",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: MIV power limit accuracy test (d2_2hr) failed to retrieve no",
+    "target": "getnmstatistics",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: MIV power limit accuracy test (d2_2hr) failed to retrieve no",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: MIV power limit accuracy test (d2_2hr) failed to retrieve no",
+    "target": "power_limit_accuracy",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: CPX6 execution backlog tracking for Whitley ICX platform val",
+    "target": "whitley_icx",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: CPX6 execution backlog tracking for Whitley ICX platform val",
+    "target": "cpx6",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: CPX6 execution backlog tracking for Whitley ICX platform val",
+    "target": "nm_power_limit",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: CPX6 execution backlog tracking for Whitley ICX platform val",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 205
+  },
+  {
+    "source": "2024-06-15: Sent raw PECI command to read local PCI configuration space ",
+    "target": "peci_raw_read",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-06-15: Sent raw PECI command to read local PCI configuration space ",
+    "target": "pci_config",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-06-27: Simics test execution with PECI debugging",
+    "target": "simics_test",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-06-27: Simics test execution with PECI debugging",
+    "target": "peci_debugging",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-08: Get MctpService status via Redfish API",
+    "target": "redfish",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-08: Get MctpService status via Redfish API",
+    "target": "api",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-15: Verify MCTP over PCIE not working on Oak Stream Platform 1 D",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-15: Verify MCTP over PCIE not working on Oak Stream Platform 1 D",
+    "target": "pcie",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-15: PCIe MCTP - Stress_FIO + VMD",
+    "target": "pcie",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-15: PCIe MCTP - Stress_FIO + VMD",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-25: Peci commands execution for I3C and PCIe interfaces",
+    "target": "pcie",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-25: Peci commands execution for I3C and PCIe interfaces",
+    "target": "i3c",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-29: MCTP PCI-E bus tree",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-29: MCTP PCI-E bus tree",
+    "target": "bus",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-29: PE-CI commands failed",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-29: PE-CI commands failed",
+    "target": "failure",
+    "type": "anchored_to",
+    "epoch": 206
+  },
+  {
+    "source": "2024-07-30: Node Manager API call via Redfish.",
+    "target": "redfish",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-07-30: Node Manager API call via Redfish.",
+    "target": "node_manager",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish PATCH commands executed to configure PowerLimit ",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish PATCH commands executed to configure PowerLimit ",
+    "target": "redfish",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish PATCH commands executed to configure PowerLimit ",
+    "target": "power_management",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish PATCH commands executed to configure PowerLimit ",
+    "target": "cli",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: Aurora Execution tracker notes unexpected PECI return codes ",
+    "target": "peci",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: Aurora Execution tracker notes unexpected PECI return codes ",
+    "target": "debug",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: Aurora Execution tracker notes unexpected PECI return codes ",
+    "target": "aurora",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: Aurora Execution tracker notes unexpected PECI return codes ",
+    "target": "tracker",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish GET command executed to verify PowerLimit and Me",
+    "target": "bmc",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish GET command executed to verify PowerLimit and Me",
+    "target": "redfish",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish GET command executed to verify PowerLimit and Me",
+    "target": "power_management",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-01: BMC Redfish GET command executed to verify PowerLimit and Me",
+    "target": "cli",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-14: Intel ME Firmware Health Event: MCTP interface failure detec",
+    "target": "intel_me",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-14: Intel ME Firmware Health Event: MCTP interface failure detec",
+    "target": "mctp",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-14: Intel ME Firmware Health Event: MCTP interface failure detec",
+    "target": "heci",
+    "type": "anchored_to",
+    "epoch": 207
+  },
+  {
+    "source": "2024-10-14: Intel ME Firmware Health Event: MCTP interface failure detec",
+    "target": "ras",
+    "type": "anchored_to",
+    "epoch": 207
   }
 ]

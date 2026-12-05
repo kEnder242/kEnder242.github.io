@@ -1,18 +1,1458 @@
 {
   "summary": {
-    "total_runs": 355,
-    "successful_runs": 230,
-    "total_tokens_blended": 19710742,
-    "total_conductor_tokens": 19418523,
-    "total_l3_tokens": 292219,
-    "total_cached_tokens": 9780232,
-    "total_wall_time_minutes": 2667.45,
-    "estimated_cloud_cost_usd": 68.789727,
-    "estimated_local_power_cost_usd": 1.333725,
-    "net_savings_usd": 67.456002,
-    "local_offload_ratio_pct": 1.9
+    "total_runs": 427,
+    "successful_runs": 278,
+    "total_tokens_blended": 23502850,
+    "total_conductor_tokens": 23183065,
+    "total_l3_tokens": 319785,
+    "total_cached_tokens": 12140936,
+    "total_wall_time_minutes": 3321.98,
+    "estimated_cloud_cost_usd": 73.477218,
+    "estimated_local_power_cost_usd": 1.66099,
+    "net_savings_usd": 71.816228,
+    "local_offload_ratio_pct": 2.21
   },
   "runs": [
+    {
+      "sprint": "116",
+      "story": "116.99",
+      "title": "Post-Sprint Cloud Oracle Audit (BKM-061): Sprint 116.0 Phase 2 Full Diff & Live Certification Review",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 527.56,
+      "duration_m": 8.79,
+      "tokens": {
+        "conductor": 126871,
+        "l3": 0,
+        "total": 126871,
+        "cache_read": 109600
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:54:59"
+    },
+    {
+      "sprint": "116",
+      "story": "116.25",
+      "title": "Story 116.25: BL-116.3 earlyoom fix, FEAT-691 ACTIVE, ChromaDB DNA sync, live Foyer reload (1de3f28) & 10/10 BKM-024 Certification",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 15.0,
+      "duration_m": 0.25,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:46:04"
+    },
+    {
+      "sprint": "116",
+      "story": "116.27",
+      "title": "Story 116.27B (Escalated [SWARM:CLOUD]): loader.py Streaming Usage/TTFT, delegate.py Single-Turn Fallback & Benchmarks UI",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 748.19,
+      "duration_m": 12.47,
+      "tokens": {
+        "conductor": 158018,
+        "l3": 0,
+        "total": 158018,
+        "cache_read": 151760
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:32:30"
+    },
+    {
+      "sprint": "102",
+      "story": "116.27B",
+      "title": "Story 116.27B complete: loader.py streaming usage/TTFT with stream_options + str",
+      "mode": "",
+      "tier": "",
+      "model": "",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "duration_m": 0.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "Story 116.27B complete: loader.py streaming usage/TTFT with stream_options + stream_meta tracking, delegate.py single-turn raw_tp fallback, benchmarks.js/html M5 Air slope raised to 40 tok/s with tp ceiling raised to 120.0, new test_loader_streaming_usage.py with 2 passing tests. All py_compile + pytest + JS syntax checks clean.",
+      "timestamp": "2026-12-05T01:31:41"
+    },
+    {
+      "sprint": "116",
+      "story": "116.27",
+      "title": "Story 116.27B: loader.py stream_options include_usage + reasoning_content TTFT capture & unit test",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 84.43,
+      "duration_m": 1.41,
+      "tokens": {
+        "conductor": 18115,
+        "l3": 0,
+        "total": 18115,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:19:38"
+    },
+    {
+      "sprint": "116",
+      "story": "116.27",
+      "title": "Story 116.27 Retry 2/2: router.py Seat+Decode & cumulative_telemetry.py TTFT Fields",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "SUCCESS",
+      "duration_s": 721.24,
+      "duration_m": 12.02,
+      "tokens": {
+        "conductor": 41323,
+        "l3": 0,
+        "total": 41323,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:17:43"
+    },
+    {
+      "sprint": "116",
+      "story": "_116_27",
+      "title": "Story 116.27 Retry 2/2: router.py seat-by-engine_type + TTFT/decode fields; cumu",
+      "mode": "",
+      "tier": "",
+      "model": "",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "duration_m": 0.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "Story 116.27 Retry 2/2: router.py seat-by-engine_type + TTFT/decode fields; cumulative_telemetry.py signature extension + record keys. 2/2 tests pass, syntax OK.",
+      "timestamp": "2026-12-05T01:17:31"
+    },
+    {
+      "sprint": "116",
+      "story": "116.27",
+      "title": "Story 116.27 Part A (Retry 1/2): M5 Air Seat Mapping, oMLX Streaming Usage/TTFT, Post-Prefill Decode Math & Unit Tests",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 85.85,
+      "duration_m": 1.43,
+      "tokens": {
+        "conductor": 19861,
+        "l3": 0,
+        "total": 19861,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:05:09"
+    },
+    {
+      "sprint": "116",
+      "story": "116.27",
+      "title": "Story 116.27: Fix M5 Air Seat Mapping, oMLX Streaming Usage/TTFT, Post-Prefill Decode Math & Benchmarks UI",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 245.03,
+      "duration_m": 4.08,
+      "tokens": {
+        "conductor": 36085,
+        "l3": 0,
+        "total": 36085,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-05T01:03:03"
+    },
+    {
+      "sprint": "116",
+      "story": "116.26",
+      "title": "Story 116.26A: Cloud Ambient Recall Fence, Non-Wakeup invocationNum & Preserve Staged Notes on Resume",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "SUCCESS",
+      "duration_s": 573.0,
+      "duration_m": 9.55,
+      "tokens": {
+        "conductor": 49985,
+        "l3": 0,
+        "total": 49985,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-05T00:57:23"
+    },
+    {
+      "sprint": "116",
+      "story": "116.26A",
+      "title": "Story 116.26A complete: (1) _fetch_cloud_ambient_grounding helper added with inv",
+      "mode": "",
+      "tier": "",
+      "model": "",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "duration_m": 0.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "Story 116.26A complete: (1) _fetch_cloud_ambient_grounding helper added with invocationNum=2 (non-wakeup) + HISTORICAL CONTEXT ONLY fence, (2) inline ambient recall block in delegate() replaced with helper call, (3) _write_conductor_notes resume guard preserves staged blueprint on resume. Test file created with 3 passing tests. py_compile clean.",
+      "timestamp": "2026-12-05T00:57:06"
+    },
+    {
+      "sprint": "116",
+      "story": "116.26A",
+      "title": "Applied 3 surgical edits to delegate.py (S1 helper, S2 inline block replacement,",
+      "mode": "",
+      "tier": "",
+      "model": "",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "duration_m": 0.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "Applied 3 surgical edits to delegate.py (S1 helper, S2 inline block replacement, S3 resume guard) and created test_delegate_ambient_fence.py with 3 passing tests.",
+      "timestamp": "2026-12-05T00:55:45"
+    },
+    {
+      "sprint": "116",
+      "story": "116.24",
+      "title": "Bucket A Polish: BL-116.4 Test Drift, BL-116.5 Config Split, Rclone Timeouts & vulkaninfo b580_dev",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "SUCCESS",
+      "duration_s": 627.84,
+      "duration_m": 10.46,
+      "tokens": {
+        "conductor": 61995,
+        "l3": 0,
+        "total": 61995,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-05T00:46:36"
+    },
+    {
+      "sprint": "_116",
+      "story": "_116.24",
+      "title": "Story 116.24 verified end-to-end: pytest 25/25 passed (test_dream_accountability",
+      "mode": "",
+      "tier": "",
+      "model": "",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "duration_m": 0.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "Story 116.24 verified end-to-end: pytest 25/25 passed (test_dream_accountability_unit.py + test_lab_dirty_state.py), bash -n clean on both shell scripts, all 5 rclone sync lines carry --contimeout 30s --timeout 5m --retries 2, b580_dev vulkaninfo hardening in place, thresholds SOFT_RELOAD split confirmed.",
+      "timestamp": "2026-12-05T00:46:25"
+    },
+    {
+      "sprint": "116",
+      "story": "116.18",
+      "title": "dream_cycle.py Per-Batch Deduplication, Atomic Archive Write-Back & WYWO Label Polish (Retry 1/2)",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.07,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-05T00:30:44"
+    },
+    {
+      "sprint": "116",
+      "story": "_116.18",
+      "title": "Story 116.18 retry 2/2: fixed test NameError (undefined 'i' f-string). batch_ded",
+      "mode": "",
+      "tier": "",
+      "model": "",
+      "status": "SUCCESS",
+      "duration_s": 0.0,
+      "duration_m": 0.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "Story 116.18 retry 2/2: fixed test NameError (undefined 'i' f-string). batch_dedup + failed_inference tests green. zero_work_fails pre-existing failure left as-is.",
+      "timestamp": "2026-12-05T00:29:54"
+    },
+    {
+      "sprint": "116",
+      "story": "116.18",
+      "title": "dream_cycle.py Per-Batch Deduplication, Atomic Archive Write-Back & WYWO Label Polish",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T23:59:45"
+    },
+    {
+      "sprint": "116",
+      "story": "116.27",
+      "title": "Adversarial Pre-Fix Audit: Story 116.27 M5 Air Model Throughput Visibility, Post-Prefill Decode Math & Historical Telemetry Recovery",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 217.49,
+      "duration_m": 3.62,
+      "tokens": {
+        "conductor": 65525,
+        "l3": 0,
+        "total": 65525,
+        "cache_read": 56320
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T23:28:20"
+    },
+    {
+      "sprint": "116",
+      "story": "116.23",
+      "title": "Compress status.html Live Lab Vitals (6->3 Cards), Add Closed-Loop Health L1-L6 & Hide Recruiter Brief (Retry 2/2)",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 461.3,
+      "duration_m": 7.69,
+      "tokens": {
+        "conductor": 76269,
+        "l3": 0,
+        "total": 76269,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T23:23:15"
+    },
+    {
+      "sprint": "116",
+      "story": "116.23",
+      "title": "Compress status.html Live Lab Vitals (6->3 Cards), Add Closed-Loop Health L1-L6 & Hide Recruiter Brief (Retry 1/2)",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T22:39:15"
+    },
+    {
+      "sprint": "116",
+      "story": "116.23",
+      "title": "Compress status.html Live Lab Vitals (6->3 Cards), Add Closed-Loop Health L1-L6 & Hide Recruiter Brief",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "BLOCKER_HALT",
+      "duration_s": 182.51,
+      "duration_m": 3.04,
+      "tokens": {
+        "conductor": 43933,
+        "l3": 0,
+        "total": 43933,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T22:07:56"
+    },
+    {
+      "sprint": "116",
+      "story": "116.23",
+      "title": "Compress status.html Live Lab Vitals (6->3 Cards), Add Closed-Loop Health L1-L6 & Hide Recruiter Brief",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T14:20:14"
+    },
+    {
+      "sprint": "116",
+      "story": "116.20-dna",
+      "title": "Story 116.20 DNA Tail: LOOP_LEDGER.md & BKM-069 Graduation Invariant",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 60.0,
+      "duration_m": 1.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-04T13:50:24"
+    },
+    {
+      "sprint": "116",
+      "story": "116.20",
+      "title": "Unblock LOOP-004 refine_gem.py L0 Graduation Deadlock (MAX_ROTATION_PASSES=6)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 689.95,
+      "duration_m": 11.5,
+      "tokens": {
+        "conductor": 132016,
+        "l3": 0,
+        "total": 132016,
+        "cache_read": 111104
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-04T13:48:50"
+    },
+    {
+      "sprint": "116",
+      "story": "116.18",
+      "title": "dream_cycle.py Per-Batch Dedup, Real Archive Write-Back & WYWO Label Polish",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 475.64,
+      "duration_m": 7.93,
+      "tokens": {
+        "conductor": 111827,
+        "l3": 0,
+        "total": 111827,
+        "cache_read": 108400
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-04T13:45:17"
+    },
+    {
+      "sprint": "116",
+      "story": "116.20",
+      "title": "Unblock LOOP-004 refine_gem.py L0 Graduation Deadlock (MAX_ROTATION_PASSES=6)",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T13:26:08"
+    },
+    {
+      "sprint": "116",
+      "story": "116.19",
+      "title": "Escalated [SWARM:CLOUD]: Retire watchdog_status.json & Reconcile Watchdog Check 1 GPU Limit (250W)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 193.11,
+      "duration_m": 3.22,
+      "tokens": {
+        "conductor": 85323,
+        "l3": 710,
+        "total": 86033,
+        "cache_read": 82688
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-04T12:46:53"
+    },
+    {
+      "sprint": "116",
+      "story": "116.19",
+      "title": "Retire watchdog_status.json & Set Watchdog Check 1 GPU Limit to 250W (Calibrated Junior)",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T12:38:38"
+    },
+    {
+      "sprint": "116",
+      "story": "116.21",
+      "title": "Restore Sparse Daytime Intake Timer, Retire mass_scan Daemon & Fix Stale DNA",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 120.0,
+      "duration_m": 2.0,
+      "tokens": {
+        "conductor": 12000,
+        "l3": 0,
+        "total": 12000,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-04T12:24:08"
+    },
+    {
+      "sprint": "116",
+      "story": "116.22",
+      "title": "Option C Hybrid RSI Section on www_deploy/research.html & Direct Airlock Cutover",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 647.05,
+      "duration_m": 10.78,
+      "tokens": {
+        "conductor": 101176,
+        "l3": 0,
+        "total": 101176,
+        "cache_read": 96448
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T12:19:35"
+    },
+    {
+      "sprint": "116",
+      "story": "116.17B",
+      "title": "Fix FEAT-691 Wire-Truth Comparison Targets in cognitive_hub.py & probe_round_table_accountability.py",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 766.72,
+      "duration_m": 12.78,
+      "tokens": {
+        "conductor": 212029,
+        "l3": 0,
+        "total": 212029,
+        "cache_read": 130816
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-04T11:54:24"
+    },
+    {
+      "sprint": "116",
+      "story": "116.19",
+      "title": "Retire Orphan watchdog_status.json & Reconcile Watchdog Check 1 GPU Power Limit (250W)",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.09,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T11:47:23"
+    },
+    {
+      "sprint": "116",
+      "story": "116.17",
+      "title": "All-Stage stream_id Buffer Isolation, evaluate_grounding Excision & FEAT-691 Format-Bleed Canary",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 1374.7,
+      "duration_m": 22.91,
+      "tokens": {
+        "conductor": 141742,
+        "l3": 7705,
+        "total": 149447,
+        "cache_read": 138752
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T11:40:13"
+    },
+    {
+      "sprint": "116",
+      "story": "116.PH2_PREFLIGHT",
+      "title": "Sprint 116.0 Phase 2 Pre-Flight Adversarial Oracle Audit (BKM-061)",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 565.73,
+      "duration_m": 9.43,
+      "tokens": {
+        "conductor": 169125,
+        "l3": 0,
+        "total": 169125,
+        "cache_read": 160432
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-04T11:15:53"
+    },
+    {
+      "sprint": "116",
+      "story": "116.6",
+      "title": "Live Silicon Re-Ignition, Daemon Sync & BKM-024 Certification",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 90.0,
+      "duration_m": 1.5,
+      "tokens": {
+        "conductor": 1400,
+        "l3": 0,
+        "total": 1400,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T14:23:40"
+    },
+    {
+      "sprint": "116",
+      "story": "116.99",
+      "title": "Post-Sprint BKM-061 Adversarial Oracle Audit of SPR-116.0 Changes (cd1f80c..d372c60)",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 72.31,
+      "duration_m": 1.21,
+      "tokens": {
+        "conductor": 110130,
+        "l3": 0,
+        "total": 110130,
+        "cache_read": 105216
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T14:20:56"
+    },
+    {
+      "sprint": "116",
+      "story": "116.8",
+      "title": "Fix ManagedOOMPreference=kill to ManagedOOMMemoryPressure=kill",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 30.0,
+      "duration_m": 0.5,
+      "tokens": {
+        "conductor": 600,
+        "l3": 0,
+        "total": 600,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T14:19:37"
+    },
+    {
+      "sprint": "116",
+      "story": "116.2",
+      "title": "Arc B580 xe GT0 Timeout Root Cause & RPC Resilience",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 60.0,
+      "duration_m": 1.0,
+      "tokens": {
+        "conductor": 1200,
+        "l3": 0,
+        "total": 1200,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T14:19:31"
+    },
+    {
+      "sprint": "116",
+      "story": "116.9",
+      "title": "Minimal Ignition Priming Polish (Option A) & Fix Blank Judge Timeout Logs",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 621.57,
+      "duration_m": 10.36,
+      "tokens": {
+        "conductor": 107907,
+        "l3": 0,
+        "total": 107907,
+        "cache_read": 104064
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T13:57:17"
+    },
+    {
+      "sprint": "116",
+      "story": "116.5",
+      "title": "Serialize DREAM_PASS Concurrency & Fix False 5/5 Critic Telemetry (Cloud Retry after OpenRouter Dead-Air)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 807.35,
+      "duration_m": 13.46,
+      "tokens": {
+        "conductor": 170734,
+        "l3": 0,
+        "total": 170734,
+        "cache_read": 153440
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T13:45:43"
+    },
+    {
+      "sprint": "116",
+      "story": "116.5",
+      "title": "Serialize DREAM_PASS Concurrency & Fix False 5/5 Critic Telemetry (Cloud Escalation - M5-Q2 XML Defect)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "API_ERROR",
+      "duration_s": 342.17,
+      "duration_m": 5.7,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T13:31:30"
+    },
+    {
+      "sprint": "116",
+      "story": "116.1",
+      "title": "Eliminate Green-Lie Engine Blind Spot (Two-Way Liveness Probe & Watchdog Truth Gate)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 1045.54,
+      "duration_m": 17.43,
+      "tokens": {
+        "conductor": 138006,
+        "l3": 0,
+        "total": 138006,
+        "cache_read": 135168
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T13:15:26"
+    },
+    {
+      "sprint": "116",
+      "story": "116.7",
+      "title": "Create media_master_sync.sh Wrapper with Kender Pre-Check (Cloud Escalation after 3 Local M5-Q2 Failures)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 113.46,
+      "duration_m": 1.89,
+      "tokens": {
+        "conductor": 42890,
+        "l3": 0,
+        "total": 42890,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T13:06:46"
+    },
+    {
+      "sprint": "116",
+      "story": "116.4",
+      "title": "Reconcile Dirty-Lab Criteria Drift + Unit Tests (Cloud Escalation after 3 Local M5-Q2 Failures)",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 417.22,
+      "duration_m": 6.95,
+      "tokens": {
+        "conductor": 97439,
+        "l3": 0,
+        "total": 97439,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-12-01T12:56:34"
+    },
+    {
+      "sprint": "116",
+      "story": "116.4",
+      "title": "Reconcile Dirty-Lab Criteria Drift (Passive Docs vs Active Code/Config) + Unit Tests",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 125.36,
+      "duration_m": 2.09,
+      "tokens": {
+        "conductor": 56864,
+        "l3": 1735,
+        "total": 58599,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T12:30:59"
+    },
+    {
+      "sprint": "116",
+      "story": "116.7",
+      "title": "Create media_master_sync.sh Wrapper with Fast Kender Reachability Pre-Check",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.09,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T12:26:16"
+    },
+    {
+      "sprint": "116",
+      "story": "116.3",
+      "title": "Consolidate Duplicate Dirty-Lab Sources into Single Canonical Helper",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T12:26:05"
+    },
+    {
+      "sprint": "116",
+      "story": "116.0",
+      "title": "Pre-Flight Adversarial Audit of SPRINT_PLAN_SPR_116_0.md",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 504.35,
+      "duration_m": 8.41,
+      "tokens": {
+        "conductor": 145295,
+        "l3": 0,
+        "total": 145295,
+        "cache_read": 107520
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-01T08:51:01"
+    },
+    {
+      "sprint": "114",
+      "story": "114.9",
+      "title": "Lab State Restoration, Quiescence Exit, & Accountability Quorum",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 24.0,
+      "duration_m": 0.4,
+      "tokens": {
+        "conductor": 910,
+        "l3": 0,
+        "total": 910,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-21T12:53:56"
+    },
+    {
+      "sprint": "114",
+      "story": "114.8",
+      "title": "Public Benchmarks Telemetry & Cache Integration",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 535.21,
+      "duration_m": 8.92,
+      "tokens": {
+        "conductor": 100980,
+        "l3": 3401,
+        "total": 104381,
+        "cache_read": 95392
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-21T12:46:51"
+    },
+    {
+      "sprint": "114",
+      "story": "114.7",
+      "title": "RPC Empirical Benchmarking & Comparative Head-to-Head",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 25.0,
+      "duration_m": 0.42,
+      "tokens": {
+        "conductor": 950,
+        "l3": 0,
+        "total": 950,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-21T12:37:23"
+    },
+    {
+      "sprint": "114",
+      "story": "114.7",
+      "title": "RPC Empirical Benchmarking & Comparative Head-to-Head",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 966.98,
+      "duration_m": 16.12,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-21T12:33:07"
+    },
+    {
+      "sprint": "114",
+      "story": "114.6",
+      "title": "Native CUDA FlashAttention + RPC Bridge Setup",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 20.0,
+      "duration_m": 0.33,
+      "tokens": {
+        "conductor": 890,
+        "l3": 0,
+        "total": 890,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-21T12:16:27"
+    },
+    {
+      "sprint": "114",
+      "story": "114.5",
+      "title": "Vulkan Empirical Benchmarking, Profiling & Analysis",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 1025.87,
+      "duration_m": 17.1,
+      "tokens": {
+        "conductor": 127059,
+        "l3": 112,
+        "total": 127171,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-21T12:03:57"
+    },
+    {
+      "sprint": "114",
+      "story": "114.4",
+      "title": "Strata Heterogeneous Multi-GPU Configuration Authoring",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 22.0,
+      "duration_m": 0.37,
+      "tokens": {
+        "conductor": 920,
+        "l3": 0,
+        "total": 920,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-21T11:46:24"
+    },
+    {
+      "sprint": "114",
+      "story": "114.3",
+      "title": "GGUF Model Ingestion & Verification",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 178.24,
+      "duration_m": 2.97,
+      "tokens": {
+        "conductor": 75609,
+        "l3": 117,
+        "total": 75726,
+        "cache_read": 56368
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-21T11:45:31"
+    },
+    {
+      "sprint": "114",
+      "story": "114.2",
+      "title": "Strata Engine Toolchain & Vulkan Provisioning",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 305.86,
+      "duration_m": 5.1,
+      "tokens": {
+        "conductor": 62744,
+        "l3": 241,
+        "total": 62985,
+        "cache_read": 56992
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-21T11:38:51"
+    },
+    {
+      "sprint": "114",
+      "story": "114.1",
+      "title": "Lab Quiescence & Dual-GPU VRAM Reclamation Protocol",
+      "mode": "agy",
+      "tier": "[AGY:PRIMARY]",
+      "model": "gemini-pro / antigravity",
+      "status": "SUCCESS",
+      "duration_s": 18.0,
+      "duration_m": 0.3,
+      "tokens": {
+        "conductor": 850,
+        "l3": 0,
+        "total": 850,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-21T11:33:17"
+    },
+    {
+      "sprint": "114",
+      "story": "114.0",
+      "title": "Pre-Flight Oracle Review: Heterogeneous MoE Strata Disjoint Sharding",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 106.29,
+      "duration_m": 1.77,
+      "tokens": {
+        "conductor": 55018,
+        "l3": 0,
+        "total": 55018,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-21T11:32:08"
+    },
+    {
+      "sprint": "113",
+      "story": "113.40",
+      "title": "Shared Root Prefix Standardization for Local Slot-0 KV Cache Reuse",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 254.13,
+      "duration_m": 4.24,
+      "tokens": {
+        "conductor": 54835,
+        "l3": 0,
+        "total": 54835,
+        "cache_read": 256
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-18T16:24:48"
+    },
+    {
+      "sprint": "113",
+      "story": "113.40",
+      "title": "Shared Root Prefix Standardization for Local Slot-0 KV Cache Reuse",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "API_ERROR",
+      "duration_s": 357.09,
+      "duration_m": 5.95,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-18T16:20:16"
+    },
+    {
+      "sprint": "113",
+      "story": "113.40",
+      "title": "Shared Root Prefix Standardization for Local Slot-0 KV Cache Reuse",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.1,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-18T16:13:56"
+    },
+    {
+      "sprint": "113",
+      "story": "113.30",
+      "title": "Concurrent Pre-Hydration of the Sovereign Critic",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 98.05,
+      "duration_m": 1.63,
+      "tokens": {
+        "conductor": 46908,
+        "l3": 1911,
+        "total": 48819,
+        "cache_read": 0
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-18T15:43:02"
+    },
+    {
+      "sprint": "113",
+      "story": "113.20",
+      "title": "Pipelined Relay from Deep Thought to Pinky",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "SUCCESS",
+      "duration_s": 640.34,
+      "duration_m": 10.67,
+      "tokens": {
+        "conductor": 133045,
+        "l3": 11634,
+        "total": 144679,
+        "cache_read": 118368
+      },
+      "verification_passed": true,
+      "reflection": "",
+      "timestamp": "2026-11-18T15:40:30"
+    },
+    {
+      "sprint": "113",
+      "story": "113.10",
+      "title": "Surgical Unit Test Realignment & Egress Filtering",
+      "mode": "cloud",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "VERIFICATION_FAILED",
+      "duration_s": 140.98,
+      "duration_m": 2.35,
+      "tokens": {
+        "conductor": 63928,
+        "l3": 0,
+        "total": 63928,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-18T15:26:34"
+    },
+    {
+      "sprint": "113",
+      "story": "113.10",
+      "title": "Surgical Unit Test Realignment & Egress Filtering",
+      "mode": "local",
+      "tier": "[SWARM:LOCAL]",
+      "model": "my-windows-4090/hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q3_K_XL",
+      "status": "DISPATCH_FAILED",
+      "duration_s": 1800.09,
+      "duration_m": 30.0,
+      "tokens": {
+        "conductor": 0,
+        "l3": 0,
+        "total": 0,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-18T15:23:46"
+    },
+    {
+      "sprint": "113",
+      "story": "113.0",
+      "title": "Sprint 113.0 Pre-Flight Architectural Gate Audit",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 156.86,
+      "duration_m": 2.61,
+      "tokens": {
+        "conductor": 92130,
+        "l3": 0,
+        "total": 92130,
+        "cache_read": 78048
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-18T14:52:21"
+    },
+    {
+      "sprint": "113",
+      "story": "113.0",
+      "title": "Sprint 113 Oracle Review",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 102.69,
+      "duration_m": 1.71,
+      "tokens": {
+        "conductor": 44281,
+        "l3": 0,
+        "total": 44281,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-18T14:38:56"
+    },
+    {
+      "sprint": "113",
+      "story": "K4",
+      "title": "Deep Thought TARGET_DOMAINS JSON Prefix Leak Audit",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 278.89,
+      "duration_m": 4.65,
+      "tokens": {
+        "conductor": 71098,
+        "l3": 0,
+        "total": 71098,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-15T09:43:55"
+    },
+    {
+      "sprint": "113",
+      "story": "K3",
+      "title": "behavioral_dna Chroma Meta-Tensor Error Audit",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 267.01,
+      "duration_m": 4.45,
+      "tokens": {
+        "conductor": 77582,
+        "l3": 0,
+        "total": 77582,
+        "cache_read": 73472
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-15T09:43:44"
+    },
+    {
+      "sprint": "113",
+      "story": "K1",
+      "title": "Judge Fidelity, Brain Chunks REFERENCES, Vibe Criteria & Schema Audit",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 229.84,
+      "duration_m": 3.83,
+      "tokens": {
+        "conductor": 150348,
+        "l3": 0,
+        "total": 150348,
+        "cache_read": 130080
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-15T09:43:01"
+    },
+    {
+      "sprint": "113",
+      "story": "K2",
+      "title": "Forge Train Handler adapter_name NameError Audit",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 106.58,
+      "duration_m": 1.78,
+      "tokens": {
+        "conductor": 68774,
+        "l3": 0,
+        "total": 68774,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-11-15T09:41:08"
+    },
     {
       "sprint": "112",
       "story": "112.70",
