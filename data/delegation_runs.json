@@ -1,18 +1,38 @@
 {
   "summary": {
-    "total_runs": 428,
-    "successful_runs": 279,
-    "total_tokens_blended": 23536996,
-    "total_conductor_tokens": 23217211,
+    "total_runs": 429,
+    "successful_runs": 280,
+    "total_tokens_blended": 23602501,
+    "total_conductor_tokens": 23282716,
     "total_l3_tokens": 319785,
     "total_cached_tokens": 12140936,
-    "total_wall_time_minutes": 3322.94,
-    "estimated_cloud_cost_usd": 73.602315,
-    "estimated_local_power_cost_usd": 1.66147,
-    "net_savings_usd": 71.940845,
-    "local_offload_ratio_pct": 2.21
+    "total_wall_time_minutes": 3323.65,
+    "estimated_cloud_cost_usd": 73.820319,
+    "estimated_local_power_cost_usd": 1.661825,
+    "net_savings_usd": 72.158494,
+    "local_offload_ratio_pct": 2.2
   },
   "runs": [
+    {
+      "sprint": "116",
+      "story": "116.29-ORACLE",
+      "title": "Oracle Design Audit: Bringing Grafana Panels 5, 9, 10 to Canvas Fidelity (Pure Prometheus)",
+      "mode": "oracle",
+      "tier": "[SWARM:CLOUD]",
+      "model": "openrouter/openrouter/free",
+      "status": "COMPLETED_UNVERIFIED",
+      "duration_s": 42.41,
+      "duration_m": 0.71,
+      "tokens": {
+        "conductor": 65505,
+        "l3": 0,
+        "total": 65505,
+        "cache_read": 0
+      },
+      "verification_passed": false,
+      "reflection": "",
+      "timestamp": "2026-12-05T16:04:18"
+    },
     {
       "sprint": "116",
       "story": "116.28-ORACLE",
