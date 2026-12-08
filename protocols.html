@@ -3022,6 +3022,13 @@ for task in done:
            return await racer_task, "vllm"</code></li>
 <li><strong>Telemetry Accountability</strong>: Telemetry ledgers (<code>telemetry_ledger.jsonl</code> and <code>live_usage_stream.jsonl</code>) must distinguish between primary authoritative execution and emergency standby fallback activations.</li>
 </ol>
+<h3>4. Stage-Scoped Evolution: Stage 2 Additive Tri-Triage vs. Stage 5 Sovereign Synthesis (<code>[FEAT-692]</code> / Sprint 117.0 Phase 3)</h3>
+<p>Under operator-approved evolution (<code>2026-12-06</code>, <code>SPR-117.0 Phase 3</code>), silicon authority is explicitly separated by pipeline stage:
+1. <strong>Stage 5 Sovereign Deep Thought Synthesis (Strict Seat Precedence Preserved):</strong> <code>BicameralNode("Thought")</code> locks its inference seat strictly in declarative order (<code>M5_AIR</code> → <code>KENDER</code> → <code>localhost</code>) via <code>config/infrastructure.json</code> (<code>nodes.thought</code>). Local silicon never preempts an active M5 Air synthesis turn.
+2. <strong>Stage 2 Multi-Node Additive Tri-Triage (<code>[FEAT-692]</code>):</strong> When <code>triage_additive_union.enabled: true</code> in <code>config/infrastructure.json</code>, Stage 2 triage intentionally dispatches all reachable seats (<code>LOCAL :8088</code>, <code>KENDER :11435</code>, <code>M5_AIR :8002</code>) <strong>concurrently at <code>t = 0</code></strong> (zero pre-launch skew delay) and waits for a single configurable <code>grace_window_ms</code> after the first valid vote before cancelling any cold/lagging straggler.
+   - <strong>Tie-Break Authority:</strong> <code>merge_triage_candidates()</code> preserves strict authority ordering (<code>deep_thought</code> / <code>m5_air</code> <code>3</code> &gt; <code>kender</code> <code>2</code> &gt; <code>vllm</code> <code>1</code>) for primary <code>vibe</code>/<code>domain</code>/<code>winner</code> selection.
+   - <strong>Additive Multi-Axis Composition:</strong> All arriving voters contribute additively to <code>vibes: list[str]</code>, <code>domains: list[str]</code>, <code>target_domains: list[str]</code>, and conservative scalars (<code>importance=max</code>, <code>intrigue=max</code>, <code>casual=min</code>) so matching votes collapse cleanly to length-1 while boundary/edge primers compose emergent hybrid grounding without cold-node stalls.
+   - <strong>Chicken-Bit Escape Hatch:</strong> Setting <code>triage_additive_union.enabled: false</code> restores the legacy single-winner speculative relay instantly with zero code changes.</p>
                             </div>
                         </td>
                     </tr>

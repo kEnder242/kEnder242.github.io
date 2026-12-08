@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- Copyright 2025-2026 Jason Allred | SPDX-License-Identifier: Apache-2.0 -->
-<!-- [SOURCE_OF_TRUTH] Compiled from: HomeLabAI/docs/plans/RESEARCH_SYNTHESIS.md. Do NOT edit research.html directly! -->
+<!-- [SOURCE_OF_TRUTH] Compiled from: HomeLabAI/docs/plans/RESEARCH_SYNTHESIS.md + Portfolio_Dev/field_notes/data/LOOP_LEDGER.md. Do NOT edit research.html directly! -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,13 +8,34 @@
     <title>Research Pipeline | Jason Allred</title>
     <link rel="stylesheet" href="style.css?v=eee4fd93">
     <style>
+        main {
+            scroll-behavior: smooth;
+        }
+
+        /* Section Flow (Continuous vertical scroll modeled on stories.html) */
+        .research-section {
+            scroll-margin-top: 24px;
+            margin-bottom: 48px;
+        }
+        .research-section + .research-section {
+            padding-top: 32px;
+            border-top: 1px solid var(--border-color);
+        }
+        .section-title {
+            color: var(--heading-color);
+            font-size: 1.35rem;
+            margin: 0 0 8px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
         /* High-Density Table Styling */
         .ledger-table {
             width: 100%;
             border-collapse: collapse;
             font-family: var(--font-stack);
             font-size: 0.85rem;
-            margin-top: 20px;
+            margin-top: 16px;
             background: transparent;
         }
         .ledger-table th {
@@ -29,9 +50,17 @@
             padding: 12px 15px;
             border-bottom: 1px solid var(--border-color);
             vertical-align: top;
-            line-height: 1.4;
+            line-height: 1.45;
         }
-        .ledger-table tr:hover { background: rgba(255, 255, 255, 0.02); }
+        .ledger-table tbody tr {
+            scroll-margin-top: 24px;
+            transition: background-color 0.2s ease;
+        }
+        .ledger-table tr:hover { background: rgba(255, 255, 255, 0.025); }
+        .ledger-table tbody tr:target {
+            background: rgba(77, 170, 252, 0.10);
+            outline: 1px solid rgba(77, 170, 252, 0.45);
+        }
 
         .anchor-link { color: #fff; text-decoration: none; font-weight: bold; border-bottom: 1px dashed #444; }
         .anchor-link:hover { color: var(--accent-color); border-bottom-color: var(--accent-color); }
@@ -43,72 +72,25 @@
             font-size: 0.7rem;
             font-weight: bold;
             text-transform: uppercase;
+            white-space: nowrap;
         }
         .impact-live { background: #238636; color: #fff; }
         .impact-design { background: #1f6feb; color: #fff; }
+        .impact-stalled { background: #9e6a03; color: #fff; }
         .impact-stable { background: #6e7681; color: #fff; }
 
-        .roadmap-item {
-            border-left: 2px solid #444;
-            padding-left: 15px;
-            margin-bottom: 15px;
-        }
-        .roadmap-title { color: var(--accent-color); font-weight: bold; font-size: 0.9rem; }
-        .roadmap-desc { color: #888; font-size: 0.85rem; }
-
-        /* Tab Navigation */
-        .tab-nav {
-            display: flex;
-            gap: 4px;
-            margin-bottom: 24px;
-            border-bottom: 1px solid var(--border-color);
-            padding-bottom: 8px;
-        }
-        .tab-btn {
-            background: transparent;
-            border: 1px solid transparent;
-            border-bottom: none;
-            color: #8b949e;
-            padding: 8px 16px;
-            border-radius: 6px 6px 0 0;
-            cursor: pointer;
-            font-size: 0.85rem;
-            font-weight: 500;
-            transition: all 0.15s ease;
-        }
-        .tab-btn:hover { color: var(--accent-color); background: rgba(255,255,255,0.03); }
-        .tab-btn.active {
-            color: var(--accent-color);
-            border-color: var(--border-color);
-            background: var(--sidebar-bg, #11161d);
-        }
-
-        /* Tab Panels */
-        .tab-panel {
-            display: none;
-        }
-        .tab-panel.active {
-            display: block;
-            animation: fadeIn 0.15s ease;
-        }
-        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
-
-        /* No-JS Fallback: All panels visible when JS disabled */
-        .no-js .tab-panel { display: block; }
-        .no-js .tab-nav { display: none; }
-
-        /* Sidebar Navigation Anchors */
+        /* Sidebar Navigation Anchors (Preserved clean styling) */
         #sidebar .loop-anchors {
-            margin-top: 24px;
-            padding-top: 16px;
+            margin-top: 20px;
+            padding-top: 14px;
             border-top: 1px solid var(--border-color);
         }
-        #sidebar .loop-anchors h3 {
+        #sidebar .loop-anchors h2 {
             font-size: 0.7rem;
             text-transform: uppercase;
             letter-spacing: 1px;
-            color: var(--muted-color);
-            margin: 0 0 12px 0;
+            color: var(--sub-color);
+            margin: 0 0 10px 0;
         }
         #sidebar .loop-anchors ul {
             list-style: none;
@@ -129,32 +111,23 @@
         }
         #sidebar .loop-anchors a:hover {
             color: var(--accent-color);
-            background: rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.05);
         }
 
         .lead {
             color: #8b949e;
             font-size: 0.9rem;
-            margin-bottom: 20px;
-        }
-
-        .telemetry-placeholder {
-            margin-top: 16px;
+            margin: 6px 0 18px 0;
         }
 
         .rsi-loop-table td:first-child {
-            font-family: var(--mono-stack);
+            font-family: var(--font-stack);
             font-size: 0.8rem;
-        }
-
-        /* Mobile responsive */
-        @media (max-width: 768px) {
-            .tab-nav { flex-wrap: wrap; }
-            .tab-btn { flex: 1; text-align: center; min-width: 100px; }
+            white-space: nowrap;
         }
     </style>
 </head>
-<body class="no-js">
+<body>
     <button id="menu-toggle">☰ MENU</button>
 
     <nav id="sidebar">
@@ -165,126 +138,129 @@
         <div id="searchable-content">
             <h2>Research Sections</h2>
             <ul>
-                <li><a href="#rsi">RSI Loops &amp; Architecture</a></li>
+                <li><a href="#rsi">RSI Feedback Loops</a></li>
                 <li><a href="#ledger">The Researcher's Ledger</a></li>
-                <li><a href="#telemetry">Live Loop Telemetry</a></li>
             </ul>
 
             <div class="loop-anchors">
-                <h3>Feedback Loops</h3>
+                <h2>Feedback Loops</h2>
                 <ul>
-                    <li><a href="#rsi" data-loop="LOOP-001">LOOP-001: Handover Reflection</a></li>
-                    <li><a href="#rsi" data-loop="LOOP-002">LOOP-002: Cognitive Safety</a></li>
-                    <li><a href="#rsi" data-loop="LOOP-003">LOOP-003: Pinky HyDE Flywheel</a></li>
-                    <li><a href="#rsi" data-loop="LOOP-004">LOOP-004: Multi-Pass Refinement</a></li>
-                    <li><a href="#rsi" data-loop="LOOP-005">LOOP-005: Post-Turn Scorecard</a></li>
-                    <li><a href="#rsi" data-loop="LOOP-006">LOOP-006: Nibbler Tripwire</a></li>
+                    <li><a href="#loop-001" title="Subagent Handover Reflection &amp; Tri-Loop Diagnostic Loop">LOOP-001: Subagent Handover Reflection</a></li>
+                    <li><a href="#loop-002" title="Cognitive Safety &amp; Greenfield In-Memory Contract Loop">LOOP-002: Cognitive Safety</a></li>
+                    <li><a href="#loop-003" title="Pinky HyDE Flywheel &amp; Self-Learning RDNA Exemplar Cache Loop">LOOP-003: Pinky HyDE Flywheel</a></li>
+                    <li><a href="#loop-004" title="Multi-Pass Epistemic Refinement &amp; Rotational Connection Loop">LOOP-004: Multi-Pass Epistemic Refinement</a></li>
+                    <li><a href="#loop-005" title="Post-Turn Scorecard &amp; Step-Trace Telemetry Loop">LOOP-005: Post-Turn Scorecard</a></li>
+                    <li><a href="#loop-006" title="Nibbler Prompt Sanitization Tripwire &amp; Self-Hardening Feedback Loop">LOOP-006: Nibbler Prompt Sanitization Tripwire</a></li>
                 </ul>
             </div>
 
             <h2>Research Anchors</h2>
             <ul>
-                <li><a href="#ledger">FS-Researcher (2602.01566)</a></li>
-                <li><a href="#ledger">Agentic-R (2601.11888)</a></li>
-                <li><a href="#ledger">TTCS (2601.22628)</a></li>
-                <li><a href="#ledger">Apple CLaRa (2511.18659)</a></li>
-                <li><a href="#ledger">Liger Kernel (2410.10989)</a></li>
-                <li><a href="#ledger">RLM (2512.24601)</a></li>
-                <li><a href="#ledger">Swarm Delegation (2402.05120)</a></li>
-                <li><a href="#ledger">Tri-Node Routing (2405.07437)</a></li>
-                <li><a href="#ledger">Dreaming (2603.04257)</a></li>
-                <li><a href="#ledger">Internal Debate (2603.00142)</a></li>
-                <li><a href="#ledger">Agentic FS (2602.20478)</a></li>
-                <li><a href="#ledger">13-Param Reason (2602.04118)</a></li>
-                <li><a href="#ledger">VibeThinker-3B (2606.16140)</a></li>
-                <li><a href="#ledger">CodeTracer (2604.11641)</a></li>
-                <li><a href="#ledger">PersonaVLM (2604.13074)</a></li>
-                <li><a href="#ledger">...and more</a></li>
+                <li><a href="#anchor-fs-researcher">FS-Researcher (2602.01566)</a></li>
+                <li><a href="#anchor-agentic-r">Agentic-R (2601.11888)</a></li>
+                <li><a href="#anchor-ttcs">TTCS (2601.22628)</a></li>
+                <li><a href="#anchor-apple-clara">Apple CLaRa (2511.18659)</a></li>
+                <li><a href="#anchor-liger-kernel">Liger Kernel (2410.10989)</a></li>
+                <li><a href="#anchor-rlm">RLM (2512.24601)</a></li>
+                <li><a href="#anchor-swarm-delegation">Swarm Delegation (2402.05120)</a></li>
+                <li><a href="#anchor-tri-node-routing">Tri-Node Routing (2405.07437)</a></li>
+                <li><a href="#anchor-ttt-discover">TTT-Discover (2601.16175)</a></li>
+                <li><a href="#anchor-dreaming">Dreaming (2603.04257)</a></li>
+                <li><a href="#anchor-internal-debate">Internal Debate (2603.00142)</a></li>
+                <li><a href="#anchor-at2qa">AT2QA (2603.01853)</a></li>
+                <li><a href="#anchor-agentic-fs">Agentic FS (2602.20478)</a></li>
+                <li><a href="#anchor-13-param-reason">13-Param Reason (2602.04118)</a></li>
+                <li><a href="#anchor-redsearcher">REDSearcher (2602.14234)</a></li>
+                <li><a href="#anchor-vibethinker-3b">VibeThinker-3B (2606.16140)</a></li>
+                <li><a href="#anchor-mcompassrag">MCompassRAG (2606.18508)</a></li>
+                <li><a href="#anchor-hyde">HyDE (2212.10496)</a></li>
+                <li><a href="#anchor-query2doc">Query2Doc (2303.07678)</a></li>
+                <li><a href="#anchor-genread">GenRead (2209.10063)</a></li>
+                <li><a href="#anchor-self-rag">Self-RAG (2310.11511)</a></li>
+                <li><a href="#anchor-thinking-to-recall">Thinking to Recall (2603.09906)</a></li>
+                <li><a href="#anchor-autoharness">AutoHarness (2603.03329)</a></li>
+                <li><a href="#anchor-stochastic-kv-routing">Stochastic KV Routing (2604.22782)</a></li>
+                <li><a href="#anchor-aris">ARIS (2605.03042)</a></li>
+                <li><a href="#anchor-codetracer">CodeTracer (2604.11641)</a></li>
+                <li><a href="#anchor-personavlm">PersonaVLM (2604.13074)</a></li>
+                <li><a href="#anchor-triattention">TriAttention (2604.04921)</a></li>
+                <li><a href="#anchor-ask-don-t-judge">Ask, Don&#x27;t Judge (2606.27226)</a></li>
+                <li><a href="#anchor-context-compiler">Context Compiler (TDS-2026)</a></li>
+                <li><a href="#anchor-fourth-wall-feedback">Fourth Wall Feedback (BKM-035)</a></li>
+                <li><a href="#anchor-speculative-interest-pre-fetch">Speculative Interest Pre-fetch (2608.13667)</a></li>
+                <li><a href="#anchor-conversational-wywo">Conversational WYWO (Anti-Embellish)</a></li>
+                <li><a href="#anchor-automem">AutoMem (2607.01224)</a></li>
+                <li><a href="#anchor-netflix-rubric-lifecycle">Netflix Rubric Lifecycle (Prod-Judge)</a></li>
+                <li><a href="#anchor-rlsvr">RLSVR (2607.23802)</a></li>
+                <li><a href="#anchor-lightmem-ego">LightMem-Ego (2607.11487)</a></li>
+                <li><a href="#anchor-hola">HOLA (Comp-Delta)</a></li>
+                <li><a href="#anchor-harnesstax">HarnessTax (2612.05657)</a></li>
             </ul>
-        </nav>
+        </div>
+    </nav>
 
     <main>
         <div class="console-header">
             <h1 class="console-title">Research Pipeline</h1>
-            <p class="console-subtitle">Canonical theoretical-to-implementation mapping with RSI loop telemetry</p>
+            <p class="console-subtitle">Closed-loop RSI architecture and canonical theoretical-to-implementation ledger</p>
         </div>
 
-        <nav class="tab-nav" role="tablist" aria-label="Research sections">
-            <button id="tab-rsi" class="tab-btn active" role="tab" aria-selected="true" aria-controls="rsi" data-target="rsi">RSI Loops &amp; Architecture</button>
-            <button id="tab-ledger" class="tab-btn" role="tab" aria-selected="false" aria-controls="ledger" data-target="ledger">The Researcher's Ledger</button>
-            <button id="tab-telemetry" class="tab-btn" role="tab" aria-selected="false" aria-controls="telemetry" data-target="telemetry">Live Loop Telemetry</button>
-        </nav>
-
-        <section id="rsi" class="tab-panel" aria-labelledby="tab-rsi">
-            <h2>RSI Loops &amp; Architecture</h2>
-            <p class="lead">Recursive Self-Improvement feedback loops governing the Federated Lab's cognitive metabolism.</p>
+        <section id="rsi" class="research-section">
+            <h2 class="section-title">RSI Feedback Loops</h2>
+            <p class="lead">Recursive Self-Improvement closed loops tracked in the Lab Loop Ledger (<code>BKM-069</code> / <code>VIBE-009</code>).</p>
 
             <table class="ledger-table rsi-loop-table">
                 <thead>
                     <tr>
-                        <th style="width: 20%;">Loop ID</th>
-                        <th style="width: 80%;">Lifecycle Status</th>
+                        <th style="width: 12%;">Loop ID</th>
+                        <th style="width: 24%;">Name</th>
+                        <th style="width: 52%;">Overview</th>
+                        <th style="width: 12%;">Status</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
+                    <tr id="loop-001">
                         <td><code>LOOP-001</code></td>
+                        <td><strong>Subagent Handover Reflection &amp; Tri-Loop Diagnostic Loop</strong></td>
+                        <td>Extracts cognitive feedback from subagents regarding prompt ambiguity, missing context, or harness mismatches, persisting into ICM and informing orchestrator remediation before subsequent retry dispatches.</td>
                         <td><span class="impact-badge impact-live">ACTIVE</span></td>
                     </tr>
-                    <tr>
+                    <tr id="loop-002">
                         <td><code>LOOP-002</code></td>
+                        <td><strong>Cognitive Safety &amp; Greenfield In-Memory Contract Loop</strong></td>
+                        <td>Cures model exploratory anxiety on greenfield tasks by synthesizing complete typed skeletons in-memory within dispatch payloads, guaranteeing psychological safety, and closing the outer loop via reflection ingestion when AST/schema drift occurs.</td>
                         <td><span class="impact-badge impact-live">ACTIVE</span></td>
                     </tr>
-                    <tr>
+                    <tr id="loop-003">
                         <td><code>LOOP-003</code></td>
-                        <td><span class="impact-badge impact-stable">STALLED</span></td>
+                        <td><strong>Pinky HyDE Flywheel &amp; Self-Learning RDNA Exemplar Cache Loop</strong></td>
+                        <td>Transforms novel vocal generation turns into permanently indexed RDNA exemplars, converting future ~1.5s dynamic generation turns into &lt;10ms Tier-1 vector lookups.</td>
+                        <td><span class="impact-badge impact-stalled">STALLED</span></td>
                     </tr>
-                    <tr>
+                    <tr id="loop-004">
                         <td><code>LOOP-004</code></td>
-                        <td><span class="impact-badge impact-live">ACTIVE/UNBLOCKED</span></td>
+                        <td><strong>Multi-Pass Epistemic Refinement &amp; Rotational Connection Loop</strong></td>
+                        <td>Eliminates the monolithic single-pass refinement trap by decomposing consolidation into iterative, focused connection passes. Unrefined gems remain on rotation across nightly cycles; each pass increments refinement level, evaluates cross-references, updates topological edge density, and gates promotion into Level 3 (quiescent saturation) based on loop consensus.</td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
                     </tr>
-                    <tr>
+                    <tr id="loop-005">
                         <td><code>LOOP-005</code></td>
+                        <td><strong>Post-Turn Scorecard &amp; Step-Trace Telemetry Loop</strong></td>
+                        <td>Closes the quality loop after Pinky's voice delivery without blocking streaming TTS. Deep Thought evaluates the turn using Chain-of-Evaluation (reasoning prose before scalar scoring), isolates stage failure origins via Step-Trace attribution, and auto-populates negative exemplars to permanently prevent recurrent hallucinations across turns.</td>
                         <td><span class="impact-badge impact-design">STAGED</span></td>
                     </tr>
-                    <tr>
+                    <tr id="loop-006">
                         <td><code>LOOP-006</code></td>
+                        <td><strong>Nibbler Prompt Sanitization Tripwire &amp; Self-Hardening Feedback Loop</strong></td>
+                        <td>Converts silent regex sanitization into an active tripwire that logs forensic leak traces, flags unearned pass verdicts in watchdog, and auto-generates contrastive few-shot negative demonstrations for prompt self-hardening.</td>
                         <td><span class="impact-badge impact-live">ACTIVE</span></td>
                     </tr>
                 </tbody>
             </table>
-
-            <div class="roadmap">
-                <h3>Architecture Overview</h3>
-                <div class="roadmap-item">
-                    <div class="roadmap-title">LOOP-001: Subagent Handover Reflection &amp; Tri-Loop Diagnostic</div>
-                    <div class="roadmap-desc">Extracts cognitive feedback from subagents regarding prompt ambiguity, missing context, or harness mismatches. Persists into ICM and informs orchestrator remediation before retry dispatches.</div>
-                </div>
-                <div class="roadmap-item">
-                    <div class="roadmap-title">LOOP-002: Cognitive Safety &amp; Greenfield In-Memory Contract</div>
-                    <div class="roadmap-desc">Cures model exploratory anxiety on greenfield tasks by synthesizing complete typed skeletons in-memory within dispatch payloads, guaranteeing psychological safety.</div>
-                </div>
-                <div class="roadmap-item">
-                    <div class="roadmap-title">LOOP-003: Pinky HyDE Flywheel &amp; Self-Learning RDNA Exemplar Cache</div>
-                    <div class="roadmap-desc">Transforms novel vocal generation turns into permanently indexed RDNA exemplars, converting ~1.5s dynamic generation into &lt;10ms Tier-1 vector lookups.</div>
-                </div>
-                <div class="roadmap-item">
-                    <div class="roadmap-title">LOOP-004: Multi-Pass Epistemic Refinement &amp; Rotational Connection</div>
-                    <div class="roadmap-desc">Decomposes consolidation into iterative, focused connection passes. Unrefined gems remain on rotation across nightly cycles; gates promotion into Level 3 quiescent saturation.</div>
-                </div>
-                <div class="roadmap-item">
-                    <div class="roadmap-title">LOOP-005: Post-Turn Scorecard &amp; Step-Trace Telemetry</div>
-                    <div class="roadmap-desc">Deep Thought evaluates turn quality via Chain-of-Evaluation, isolates stage failure origins, and auto-populates negative exemplars to prevent recurrent hallucinations.</div>
-                </div>
-                <div class="roadmap-item">
-                    <div class="roadmap-title">LOOP-006: Nibbler Prompt Sanitization Tripwire &amp; Self-Hardening</div>
-                    <div class="roadmap-desc">Converts silent regex sanitization into active tripwire that logs forensic leak traces, flags unearned passes, and auto-generates contrastive few-shot negative demonstrations.</div>
-                </div>
-            </div>
         </section>
 
-        <section id="ledger" class="tab-panel" aria-labelledby="tab-ledger">
-            <h2>The Researcher's Ledger</h2>
+        <section id="ledger" class="research-section">
+            <h2 class="section-title">The Researcher's Ledger</h2>
             <p class="lead">Canonical mapping of theoretical anchors to lab implementations with fidelity tracking.</p>
 
             <table class="ledger-table">
@@ -298,276 +274,276 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>FS-Researcher <a href="https://arxiv.org/abs/2602.01566" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.01566)</a></td>
+                    <tr id="anchor-fs-researcher">
+                        <td><strong>FS-Researcher</strong> <a href="https://arxiv.org/abs/2602.01566" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.01566)</a></td>
                         <td>Dual-Agent: Context Builder + Report Writer</td>
-                        <td>Foundation: `nibble.py` is the Context Builder .</td>
+                        <td>Foundation: <code>nibble.py</code> is the Context Builder .</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble.py" style="color:var(--accent-color); text-decoration:none;">field_notes/nibble.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>Agentic-R <a href="https://arxiv.org/abs/2601.11888" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2601.11888)</a></td>
-                        <td>Learning to Retrieve: Utility-based ranking & Grep Pivot.</td>
-                        <td>Memory Bridge: `ArchiveMemory` MMR ranking & fast Ripgrep pivot .</td>
+                    <tr id="anchor-agentic-r">
+                        <td><strong>Agentic-R</strong> <a href="https://arxiv.org/abs/2601.11888" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2601.11888)</a></td>
+                        <td>Learning to Retrieve: Utility-based ranking &amp; Grep Pivot.</td>
+                        <td>Memory Bridge: <code>ArchiveMemory</code> MMR ranking &amp; fast Ripgrep pivot .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/archive_node.py" style="color:var(--accent-color); text-decoration:none;">nodes/archive_node.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>TTCS <a href="https://arxiv.org/abs/2601.22628" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2601.22628)</a></td>
+                    <tr id="anchor-ttcs">
+                        <td><strong>TTCS</strong> <a href="https://arxiv.org/abs/2601.22628" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2601.22628)</a></td>
                         <td>Test-Time Curriculum: Synthesizer + Solver.</td>
                         <td>Quality: Mitigates repetition loops via Synthesize-then-Solve patterns .</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/ai_engine_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/ai_engine_v2.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>Apple CLaRa <a href="https://arxiv.org/abs/2511.18659" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2511.18659)</a></td>
+                    <tr id="anchor-apple-clara">
+                        <td><strong>Apple CLaRa</strong> <a href="https://arxiv.org/abs/2511.18659" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2511.18659)</a></td>
                         <td>Semantic Compression: 16x-128x density.</td>
-                        <td>Optimization: `SemanticCondenser` compresses raw logs .</td>
+                        <td>Optimization: <code>SemanticCondenser</code> compresses raw logs .</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/ai_engine_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/ai_engine_v2.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>Liger Kernel <a href="https://arxiv.org/abs/2410.10989" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2410.10989)</a></td>
+                    <tr id="anchor-liger-kernel">
+                        <td><strong>Liger Kernel</strong> <a href="https://arxiv.org/abs/2410.10989" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2410.10989)</a></td>
                         <td>Efficient Triton Kernels for LLM Training.</td>
                         <td>Efficiency: Maximizing 8B residency on 11GB VRAM .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/loader.py" style="color:var(--accent-color); text-decoration:none;">nodes/loader.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>RLM <a href="https://arxiv.org/abs/2512.24601" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2512.24601)</a></td>
+                    <tr id="anchor-rlm">
+                        <td><strong>RLM</strong> <a href="https://arxiv.org/abs/2512.24601" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2512.24601)</a></td>
                         <td>Context as a Code-Readable String.</td>
-                        <td>Discovery: `peek_related_notes()` logic .</td>
+                        <td>Discovery: <code>peek_related_notes()</code> logic .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/archive_node.py" style="color:var(--accent-color); text-decoration:none;">nodes/archive_node.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>Swarm Delegation <a href="https://arxiv.org/abs/2402.05120" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2402.05120)</a></td>
-                        <td>Agentic Swarm Blueprint & Socket Activation Proxy.</td>
+                    <tr id="anchor-swarm-delegation">
+                        <td><strong>Swarm Delegation</strong> <a href="https://arxiv.org/abs/2402.05120" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2402.05120)</a></td>
+                        <td>Agentic Swarm Blueprint &amp; Socket Activation Proxy.</td>
                         <td>Orchestration: OpenAgent REST session dispatcher [BKM-034].</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/tests/delegate.py" style="color:var(--accent-color); text-decoration:none;">src/tests/delegate.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>Tri-Node Routing <a href="https://arxiv.org/abs/2405.07437" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2405.07437)</a></td>
-                        <td>Multi-Node Heterogeneous Telemetry & Reasoning.</td>
-                        <td>Federation: Tri-Node evaluation & fallback ledger [SPR-47.1].</td>
+                    <tr id="anchor-tri-node-routing">
+                        <td><strong>Tri-Node Routing</strong> <a href="https://arxiv.org/abs/2405.07437" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2405.07437)</a></td>
+                        <td>Multi-Node Heterogeneous Telemetry &amp; Reasoning.</td>
+                        <td>Federation: Tri-Node evaluation &amp; fallback ledger [SPR-47.1].</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/tests/test_integration_tri_node.py" style="color:var(--accent-color); text-decoration:none;">src/tests/test_integration_tri_node.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>TTT-Discover <a href="https://arxiv.org/abs/2601.16175" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2601.16175)</a></td>
+                    <tr id="anchor-ttt-discover">
+                        <td><strong>TTT-Discover</strong> <a href="https://arxiv.org/abs/2601.16175" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2601.16175)</a></td>
                         <td>Test-Time Discovery: RL-based optimization.</td>
                         <td>Automation: Planned: RL loops for bug reproduction.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">0%</span></td>
                     </tr>
-                    <tr>
-                        <td>Dreaming <a href="https://arxiv.org/abs/2603.04257" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.04257)</a></td>
+                    <tr id="anchor-dreaming">
+                        <td><strong>Dreaming</strong> <a href="https://arxiv.org/abs/2603.04257" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.04257)</a></td>
                         <td>Subconscious Compression (Memex).</td>
-                        <td>Consolidation: `dream_cycle.py` moving logs to Wisdom .</td>
+                        <td>Consolidation: <code>dream_cycle.py</code> moving logs to Wisdom .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/dream_cycle.py" style="color:var(--accent-color); text-decoration:none;">dream_cycle.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>Internal Debate <a href="https://arxiv.org/abs/2603.00142" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.00142)</a></td>
+                    <tr id="anchor-internal-debate">
+                        <td><strong>Internal Debate</strong> <a href="https://arxiv.org/abs/2603.00142" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.00142)</a></td>
                         <td>Moderated Consensus (Byzantine ToM).</td>
-                        <td>Consensus: `delegate_internal_debate` facilitates reasoning .</td>
+                        <td>Consensus: <code>delegate_internal_debate</code> facilitates reasoning .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py" style="color:var(--accent-color); text-decoration:none;">logic/cognitive_hub.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>AT2QA <a href="https://arxiv.org/abs/2603.01853" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.01853)</a></td>
+                    <tr id="anchor-at2qa">
+                        <td><strong>AT2QA</strong> <a href="https://arxiv.org/abs/2603.01853" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.01853)</a></td>
                         <td>Autonomous Exploration Pivot.</td>
                         <td>Autonomy:  Pivot-query logic pass for thin results.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py" style="color:var(--accent-color); text-decoration:none;">logic/cognitive_hub.py</a></td>
                         <td><span class="impact-badge impact-design">Design</span></td>
                     </tr>
-                    <tr>
-                        <td>Agentic FS <a href="https://arxiv.org/abs/2602.20478" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.20478)</a></td>
+                    <tr id="anchor-agentic-fs">
+                        <td><strong>Agentic FS</strong> <a href="https://arxiv.org/abs/2602.20478" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.20478)</a></td>
                         <td>Context as a File System.</td>
                         <td>Grounding: Validates our "Static Synthesis" architecture.</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/nibble_v2.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>13-Param Reason <a href="https://arxiv.org/abs/2602.04118" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.04118)</a></td>
+                    <tr id="anchor-13-param-reason">
+                        <td><strong>13-Param Reason</strong> <a href="https://arxiv.org/abs/2602.04118" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.04118)</a></td>
                         <td>Extreme parameter efficiency.</td>
                         <td>Sentinel: Optimization logic for 1B "Sentinel" mice nodes.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/lab_node.py" style="color:var(--accent-color); text-decoration:none;">nodes/lab_node.py</a></td>
                         <td><span class="impact-badge impact-live">Active</span></td>
                     </tr>
-                    <tr>
-                        <td>REDSearcher <a href="https://arxiv.org/abs/2602.14234" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.14234)</a></td>
+                    <tr id="anchor-redsearcher">
+                        <td><strong>REDSearcher</strong> <a href="https://arxiv.org/abs/2602.14234" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2602.14234)</a></td>
                         <td>Long-Horizon Search Scaling.</td>
                         <td>Discovery: framework for deep technical history discovery.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/archive_node.py" style="color:var(--accent-color); text-decoration:none;">nodes/archive_node.py</a></td>
                         <td><span class="impact-badge impact-design">Design</span></td>
                     </tr>
-                    <tr>
-                        <td>VibeThinker-3B <a href="https://arxiv.org/abs/2606.16140" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2606.16140)</a></td>
+                    <tr id="anchor-vibethinker-3b">
+                        <td><strong>VibeThinker-3B</strong> <a href="https://arxiv.org/abs/2606.16140" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2606.16140)</a></td>
                         <td>Verifiable Reasoning / Spectrum-to-Signal.</td>
                         <td>Sanity: Unified local base model for Phase 10 .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/loader.py" style="color:var(--accent-color); text-decoration:none;">nodes/loader.py</a></td>
                         <td><span class="impact-badge impact-live">Active</span></td>
                     </tr>
-                    <tr>
-                        <td>MCompassRAG <a href="https://arxiv.org/abs/2606.18508" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2606.18508)</a></td>
+                    <tr id="anchor-mcompassrag">
+                        <td><strong>MCompassRAG</strong> <a href="https://arxiv.org/abs/2606.18508" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2606.18508)</a></td>
                         <td>Metadata as semantic compass.</td>
                         <td>Discovery: Planned: Metadata-guided paragraph RAG.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/archive_node.py" style="color:var(--accent-color); text-decoration:none;">nodes/archive_node.py</a></td>
                         <td><span class="impact-badge impact-design">Design</span></td>
                     </tr>
-                    <tr>
-                        <td>HyDE <a href="https://arxiv.org/abs/2212.10496" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2212.10496)</a></td>
+                    <tr id="anchor-hyde">
+                        <td><strong>HyDE</strong> <a href="https://arxiv.org/abs/2212.10496" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2212.10496)</a></td>
                         <td>Hypothetical Document Embeddings.</td>
                         <td>Open HyDE Preprocessor: Pinky's streaming preamble generates hypotheses .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/archive_node.py" style="color:var(--accent-color); text-decoration:none;">nodes/archive_node.py</a></td>
                         <td><span class="impact-badge impact-stable">75%</span></td>
                     </tr>
-                    <tr>
-                        <td>Query2Doc <a href="https://arxiv.org/abs/2303.07678" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2303.07678)</a></td>
+                    <tr id="anchor-query2doc">
+                        <td><strong>Query2Doc</strong> <a href="https://arxiv.org/abs/2303.07678" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2303.07678)</a></td>
                         <td>Fine-Tuning LLMs for Pseudo-Document Expansion.</td>
-                        <td>LoRA HyDE: `cli_voice_v1` LoRA trained to emit dense acronyms & BKMs [SPR-58.0].</td>
+                        <td>LoRA HyDE: <code>cli_voice_v1</code> LoRA trained to emit dense acronyms &amp; BKMs [SPR-58.0].</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/forge/train_expert.py" style="color:var(--accent-color); text-decoration:none;">src/forge/train_expert.py</a></td>
                         <td><span class="impact-badge impact-stable">75%</span></td>
                     </tr>
-                    <tr>
-                        <td>GenRead <a href="https://arxiv.org/abs/2209.10063" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2209.10063)</a></td>
+                    <tr id="anchor-genread">
+                        <td><strong>GenRead</strong> <a href="https://arxiv.org/abs/2209.10063" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2209.10063)</a></td>
                         <td>Parametric Context Generation for Dense Retrieval.</td>
-                        <td>Jeopardy Distillation: `distill_journal_ledger()` trains LoRA on bidirectional gem triggers [SPR-58.0].</td>
+                        <td>Jeopardy Distillation: <code>distill_journal_ledger()</code> trains LoRA on bidirectional gem triggers [SPR-58.0].</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/nibble_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/nibble_v2.py</a></td>
                         <td><span class="impact-badge impact-stable">80%</span></td>
                     </tr>
-                    <tr>
-                        <td>Self-RAG <a href="https://arxiv.org/abs/2310.11511" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2310.11511)</a></td>
+                    <tr id="anchor-self-rag">
+                        <td><strong>Self-RAG</strong> <a href="https://arxiv.org/abs/2310.11511" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2310.11511)</a></td>
                         <td>Learning to Retrieve, Generate, and Critique via Reflection.</td>
-                        <td>Refinement Loop: Tri-Field Gem Schemas & Hybrid RiR Gating [SPR-58.0].</td>
+                        <td>Refinement Loop: Tri-Field Gem Schemas &amp; Hybrid RiR Gating [SPR-58.0].</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/refine_gem.py" style="color:var(--accent-color); text-decoration:none;">field_notes/refine_gem.py</a></td>
                         <td><span class="impact-badge impact-stable">60%</span></td>
                     </tr>
-                    <tr>
-                        <td>Thinking to Recall <a href="https://arxiv.org/abs/2603.09906" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.09906)</a></td>
+                    <tr id="anchor-thinking-to-recall">
+                        <td><strong>Thinking to Recall</strong> <a href="https://arxiv.org/abs/2603.09906" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.09906)</a></td>
                         <td>Uses CoT as a computational buffer for factual priming.</td>
                         <td>Implemented via  TTCS logic.</td>
                         <td><a href="https://github.com/kEnder242/Portfolio_Dev/blob/main/field_notes/ai_engine_v2.py" style="color:var(--accent-color); text-decoration:none;">field_notes/ai_engine_v2.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>AutoHarness <a href="https://arxiv.org/abs/2603.03329" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.03329)</a></td>
+                    <tr id="anchor-autoharness">
+                        <td><strong>AutoHarness</strong> <a href="https://arxiv.org/abs/2603.03329" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2603.03329)</a></td>
                         <td>Synthesizing Python guardrails for agent self-verification.</td>
                         <td>Grounds future  Verifier Synthesis.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-design">Planned</span></td>
                     </tr>
-                    <tr>
-                        <td>Stochastic KV Routing <a href="https://arxiv.org/abs/2604.22782" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.22782)</a></td>
+                    <tr id="anchor-stochastic-kv-routing">
+                        <td><strong>Stochastic KV Routing</strong> <a href="https://arxiv.org/abs/2604.22782" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.22782)</a></td>
                         <td>Adaptive depth-wise cache sharing (Apple MLR).</td>
                         <td>Optimization pattern for  Liger.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/loader.py" style="color:var(--accent-color); text-decoration:none;">nodes/loader.py</a></td>
                         <td><span class="impact-badge impact-live">Active</span></td>
                     </tr>
-                    <tr>
-                        <td>ARIS <a href="https://arxiv.org/abs/2605.03042" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2605.03042)</a></td>
+                    <tr id="anchor-aris">
+                        <td><strong>ARIS</strong> <a href="https://arxiv.org/abs/2605.03042" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2605.03042)</a></td>
                         <td>Adversarial multi-agent collaboration for research.</td>
                         <td>Theoretical base for  Internal Debate.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py" style="color:var(--accent-color); text-decoration:none;">logic/cognitive_hub.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>CodeTracer <a href="https://arxiv.org/abs/2604.11641" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.11641)</a></td>
-                        <td>Traceable agent states & failure onset localization.</td>
+                    <tr id="anchor-codetracer">
+                        <td><strong>CodeTracer</strong> <a href="https://arxiv.org/abs/2604.11641" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.11641)</a></td>
+                        <td>Traceable agent states &amp; failure onset localization.</td>
                         <td>Enhanced  Forensic Ledger visibility.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/debug/test_forensic_logging.py" style="color:var(--accent-color); text-decoration:none;">debug/test_forensic_logging.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>PersonaVLM <a href="https://arxiv.org/abs/2604.13074" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.13074)</a></td>
-                        <td>Proactive memory extraction & response alignment.</td>
+                    <tr id="anchor-personavlm">
+                        <td><strong>PersonaVLM</strong> <a href="https://arxiv.org/abs/2604.13074" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.13074)</a></td>
+                        <td>Proactive memory extraction &amp; response alignment.</td>
                         <td>Core logic for  Subconscious Dreaming.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/dream_cycle.py" style="color:var(--accent-color); text-decoration:none;">dream_cycle.py</a></td>
                         <td><span class="impact-badge impact-live">100%</span></td>
                     </tr>
-                    <tr>
-                        <td>TriAttention <a href="https://arxiv.org/abs/2604.04921" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.04921)</a></td>
+                    <tr id="anchor-triattention">
+                        <td><strong>TriAttention</strong> <a href="https://arxiv.org/abs/2604.04921" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2604.04921)</a></td>
                         <td>Trigonometric KV compression (10x reduction).</td>
                         <td>Future optimization for  VRAM efficiency.</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/nodes/loader.py" style="color:var(--accent-color); text-decoration:none;">nodes/loader.py</a></td>
                         <td><span class="impact-badge impact-live">Active</span></td>
                     </tr>
-                    <tr>
-                        <td>Ask, Don't Judge <a href="https://arxiv.org/abs/2606.27226" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2606.27226)</a></td>
+                    <tr id="anchor-ask-don-t-judge">
+                        <td><strong>Ask, Don&#x27;t Judge</strong> <a href="https://arxiv.org/abs/2606.27226" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2606.27226)</a></td>
                         <td>Deterministic binary boolean question batteries.</td>
-                        <td>Evaluator: Cynical Curator & Validation Ledger .</td>
+                        <td>Evaluator: Cynical Curator &amp; Validation Ledger .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/curator/scan_curator.py" style="color:var(--accent-color); text-decoration:none;">src/curator/scan_curator.py</a></td>
                         <td><span class="impact-badge impact-live">Active (SPR-59)</span></td>
                     </tr>
-                    <tr>
-                        <td>Context Compiler <a href="https://arxiv.org/abs/TDS-2026" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(TDS-2026)</a></td>
-                        <td>AST symbol graphs & call-graphs over raw context dumping.</td>
-                        <td>Agent Compaction: >60% token reduction for delegation .</td>
+                    <tr id="anchor-context-compiler">
+                        <td><strong>Context Compiler</strong> <span style="font-size: 0.75rem; color: var(--sub-color);">(TDS-2026)</span></td>
+                        <td>AST symbol graphs &amp; call-graphs over raw context dumping.</td>
+                        <td>Agent Compaction: &gt;60% token reduction for delegation .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/compiler/context_compiler.py" style="color:var(--accent-color); text-decoration:none;">src/compiler/context_compiler.py</a></td>
                         <td><span class="impact-badge impact-live">Active (SPR-59)</span></td>
                     </tr>
-                    <tr>
-                        <td>Fourth Wall Feedback <a href="https://arxiv.org/abs/BKM-035" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(BKM-035)</a></td>
+                    <tr id="anchor-fourth-wall-feedback">
+                        <td><strong>Fourth Wall Feedback</strong> <span style="font-size: 0.75rem; color: var(--sub-color);">(BKM-035)</span></td>
                         <td>Semantic language-first co-pilot critique interception.</td>
-                        <td>Verification: Auto-populates `validation_ledger.jsonl` .</td>
+                        <td>Verification: Auto-populates <code>validation_ledger.jsonl</code> .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py" style="color:var(--accent-color); text-decoration:none;">src/logic/cognitive_hub.py</a></td>
                         <td><span class="impact-badge impact-live">Active (SPR-59)</span></td>
                     </tr>
-                    <tr>
-                        <td>Speculative Interest Pre-fetch <a href="https://arxiv.org/abs/2608.13667" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2608.13667)</a></td>
+                    <tr id="anchor-speculative-interest-pre-fetch">
+                        <td><strong>Speculative Interest Pre-fetch</strong> <a href="https://arxiv.org/abs/2608.13667" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2608.13667)</a></td>
                         <td>Speculative RAG context pre-fetching during Turn 1 streaming.</td>
                         <td>Hub Cascade: Zero-latency interjection with interest preemption .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py" style="color:var(--accent-color); text-decoration:none;">src/logic/cognitive_hub.py</a></td>
                         <td><span class="impact-badge impact-live">100% (Certified)</span></td>
                     </tr>
-                    <tr>
-                        <td>Conversational WYWO <a href="https://arxiv.org/abs/Anti-Embellish" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(Anti-Embellish)</a></td>
-                        <td>Dynamic floating validation scars & gem pool for greeting turns.</td>
+                    <tr id="anchor-conversational-wywo">
+                        <td><strong>Conversational WYWO</strong> <span style="font-size: 0.75rem; color: var(--sub-color);">(Anti-Embellish)</span></td>
+                        <td>Dynamic floating validation scars &amp; gem pool for greeting turns.</td>
                         <td>Persona: Real-world oracle prompt over generic assistant filler .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/logic/cognitive_hub.py" style="color:var(--accent-color); text-decoration:none;">src/logic/cognitive_hub.py</a></td>
                         <td><span class="impact-badge impact-live">Active (SPR-59)</span></td>
                     </tr>
-                    <tr>
-                        <td>AutoMem <a href="https://arxiv.org/abs/2607.01224" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2607.01224)</a></td>
+                    <tr id="anchor-automem">
+                        <td><strong>AutoMem</strong> <a href="https://arxiv.org/abs/2607.01224" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2607.01224)</a></td>
                         <td>Automated cognitive skill memory write/eviction policies.</td>
-                        <td>Reference Anchor: Policy-driven memory update & forget gates.</td>
+                        <td>Reference Anchor: Policy-driven memory update &amp; forget gates.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">Reference Anchor</span></td>
                     </tr>
-                    <tr>
-                        <td>Netflix Rubric Lifecycle <a href="https://arxiv.org/abs/Prod-Judge" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(Prod-Judge)</a></td>
-                        <td>4-phase judge lifecycle (Birth -> Rubric Tuning -> Dual Role -> Drift).</td>
+                    <tr id="anchor-netflix-rubric-lifecycle">
+                        <td><strong>Netflix Rubric Lifecycle</strong> <span style="font-size: 0.75rem; color: var(--sub-color);">(Prod-Judge)</span></td>
+                        <td>4-phase judge lifecycle (Birth -&gt; Rubric Tuning -&gt; Dual Role -&gt; Drift).</td>
                         <td>Reference Anchor: Continuous semantic drift monitoring for evaluators.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">Reference Anchor</span></td>
                     </tr>
-                    <tr>
-                        <td>RLSVR <a href="https://arxiv.org/abs/2607.23802" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2607.23802)</a></td>
+                    <tr id="anchor-rlsvr">
+                        <td><strong>RLSVR</strong> <a href="https://arxiv.org/abs/2607.23802" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2607.23802)</a></td>
                         <td>Self-verifiable rewards via task transformation into unit tests.</td>
                         <td>Reference Anchor: Task-level assertion compilation for delegation.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">Reference Anchor</span></td>
                     </tr>
-                    <tr>
-                        <td>LightMem-Ego <a href="https://arxiv.org/abs/2607.11487" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2607.11487)</a></td>
+                    <tr id="anchor-lightmem-ego">
+                        <td><strong>LightMem-Ego</strong> <a href="https://arxiv.org/abs/2607.11487" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2607.11487)</a></td>
                         <td>Lightweight episodic personal memory condensation.</td>
                         <td>Reference Anchor: Edge-optimized lifelong assistance timeline compression.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">Reference Anchor</span></td>
                     </tr>
-                    <tr>
-                        <td>HOLA <a href="https://arxiv.org/abs/Comp-Delta" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(Comp-Delta)</a></td>
+                    <tr id="anchor-hola">
+                        <td><strong>HOLA</strong> <span style="font-size: 0.75rem; color: var(--sub-color);">(Comp-Delta)</span></td>
                         <td>Hippocampal Linear Attention (semi-parametric recurrent state).</td>
                         <td>Tabled Anchor: Requires custom non-transformer Triton kernel training.</td>
                         <td>N/A</td>
                         <td><span class="impact-badge impact-stable">Tabled</span></td>
                     </tr>
-                    <tr>
-                        <td>HarnessTax <a href="https://arxiv.org/abs/2612.05657" target="_blank" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2612.05657)</a></td>
+                    <tr id="anchor-harnesstax">
+                        <td><strong>HarnessTax</strong> <a href="https://arxiv.org/abs/2612.05657" target="_blank" rel="noopener noreferrer" class="anchor-link" style="font-size: 0.75rem; border-bottom: none; font-weight: normal;">(2612.05657)</a></td>
                         <td>Systematic coding-agent harness audit (Pan et al., UC Berkeley): unused tool definitions, bloated prefixes, aggressive compaction, and unbounded subagent sprawl add a 1.33x–5.1x median/max cost tax (up to 24x for subagents) with no statistically detectable accuracy gain; minimalist 4-tool harnesses (Pi) sit on the cost–success Pareto frontier.</td>
-                        <td>Tool Diet & Single-Shot Dispatch: Enforces `BKM-051` strict tool pruning, `BKM-049` pure single-shot blueprints, and `LAB-117` lossless Headroom bypass (`_should_skip_headroom_compress`) .</td>
+                        <td>Tool Diet &amp; Single-Shot Dispatch: Enforces <code>BKM-051</code> strict tool pruning, <code>BKM-049</code> pure single-shot blueprints, and <code>LAB-117</code> lossless Headroom bypass (<code>_should_skip_headroom_compress</code>) .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/tests/delegate.py" style="color:var(--accent-color); text-decoration:none;">src/tests/delegate.py</a></td>
                         <td><span class="impact-badge impact-live">100% (Certified)</span></td>
                     </tr>
@@ -575,85 +551,11 @@
             </table>
         </section>
 
-        <section id="telemetry" class="tab-panel" aria-labelledby="tab-telemetry">
-            <h2>Live Loop Telemetry</h2>
-            <p class="lead">Real-time convergence metrics and epoch progression for active feedback loops.</p>
-            <div class="telemetry-placeholder">
-                <p style="color: var(--muted-color); font-style: italic;">Live telemetry integration pending (SPR-117+). See <a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/infra/sprint_telemetry.py" style="color:var(--accent-color);">sprint_telemetry.py</a> for data source.</p>
-                <table class="ledger-table">
-                    <thead>
-                        <tr>
-                            <th>Metric</th>
-                            <th>Current Value</th>
-                            <th>Trend</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Active Loops</td><td>4/6</td><td>→</td></tr>
-                        <tr><td>Epoch Convergence</td><td>CONVERGING</td><td>↑</td></tr>
-                        <tr><td>Gem Rotation Depth</td><td>24</td><td>↓</td></tr>
-                        <tr><td>Orphan Purge Rate</td><td>0/epoch</td><td>→</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-
         <footer class="apache-copyright-footer" style="text-align:center; padding:20px 16px; margin-top:28px; border-top:1px solid rgba(255,255,255,0.12); color:#8b949e; font-size:0.78rem; font-family:monospace;">
             Copyright 2025&ndash;2026 Jason Allred
         </footer>
     </main>
 
-    <script>
-        // Tab switching with URL hash sync
-        (function() {
-            // Remove no-js class to enable JS-driven tab hiding
-            document.body.classList.remove('no-js');
-
-            const tabs = document.querySelectorAll('.tab-btn');
-            const panels = document.querySelectorAll('.tab-panel');
-
-            function activateTab(targetId) {
-                tabs.forEach(tab => {
-                    const isActive = tab.dataset.target === targetId;
-                    tab.classList.toggle('active', isActive);
-                    tab.setAttribute('aria-selected', isActive);
-                });
-                panels.forEach(panel => {
-                    panel.classList.toggle('active', panel.id === targetId);
-                });
-                // Update URL hash without scroll
-                history.replaceState(null, '', '#' + targetId);
-            }
-
-            tabs.forEach(tab => {
-                tab.addEventListener('click', () => activateTab(tab.dataset.target));
-            });
-
-            // Sidebar anchor clicks -> activate owning tab
-            document.querySelectorAll('#sidebar a[data-loop]').forEach(link => {
-                link.addEventListener('click', (e) => {
-                    e.preventDefault();
-                    const targetTab = link.getAttribute('href').replace('#', '');
-                    activateTab(targetTab);
-                    // Scroll to the loop row if needed
-                    const loopId = link.dataset.loop;
-                    const row = document.querySelector('#rsi td code');
-                    if (row && row.textContent === loopId) {
-                        row.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                    }
-                });
-            });
-
-            // Initial activation from URL hash
-            const hash = window.location.hash.slice(1);
-            const validTabs = ['rsi', 'ledger', 'telemetry'];
-            if (hash && validTabs.includes(hash)) {
-                activateTab(hash);
-            } else {
-                activateTab('rsi'); // Default to RSI tab
-            }
-        })();
-    </script>
     <script src="mission-control.js?v=e5b66a86"></script>
     <script src="script.js?v=8652d164"></script>
 </body>
