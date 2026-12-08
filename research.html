@@ -138,8 +138,8 @@
         <div id="searchable-content">
             <h2>Research Sections</h2>
             <ul>
-                <li><a href="#rsi">RSI Feedback Loops</a></li>
                 <li><a href="#ledger">The Researcher's Ledger</a></li>
+                <li><a href="#rsi">RSI Feedback Loops</a></li>
             </ul>
 
             <div class="loop-anchors">
@@ -202,62 +202,8 @@
     <main>
         <div class="console-header">
             <h1 class="console-title">Research Pipeline</h1>
-            <p class="console-subtitle">Closed-loop RSI architecture and canonical theoretical-to-implementation ledger</p>
+            <p class="console-subtitle">Canonical theoretical-to-implementation ledger and closed-loop RSI architecture</p>
         </div>
-
-        <section id="rsi" class="research-section">
-            <h2 class="section-title">RSI Feedback Loops</h2>
-            <p class="lead">Recursive Self-Improvement closed loops tracked in the Lab Loop Ledger (<code>BKM-069</code> / <code>VIBE-009</code>).</p>
-
-            <table class="ledger-table rsi-loop-table">
-                <thead>
-                    <tr>
-                        <th style="width: 12%;">Loop ID</th>
-                        <th style="width: 24%;">Name</th>
-                        <th style="width: 52%;">Overview</th>
-                        <th style="width: 12%;">Status</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr id="loop-001">
-                        <td><code>LOOP-001</code></td>
-                        <td><strong>Subagent Handover Reflection &amp; Tri-Loop Diagnostic Loop</strong></td>
-                        <td>Extracts cognitive feedback from subagents regarding prompt ambiguity, missing context, or harness mismatches, persisting into ICM and informing orchestrator remediation before subsequent retry dispatches.</td>
-                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
-                    </tr>
-                    <tr id="loop-002">
-                        <td><code>LOOP-002</code></td>
-                        <td><strong>Cognitive Safety &amp; Greenfield In-Memory Contract Loop</strong></td>
-                        <td>Cures model exploratory anxiety on greenfield tasks by synthesizing complete typed skeletons in-memory within dispatch payloads, guaranteeing psychological safety, and closing the outer loop via reflection ingestion when AST/schema drift occurs.</td>
-                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
-                    </tr>
-                    <tr id="loop-003">
-                        <td><code>LOOP-003</code></td>
-                        <td><strong>Pinky HyDE Flywheel &amp; Self-Learning RDNA Exemplar Cache Loop</strong></td>
-                        <td>Transforms novel vocal generation turns into permanently indexed RDNA exemplars, converting future ~1.5s dynamic generation turns into &lt;10ms Tier-1 vector lookups.</td>
-                        <td><span class="impact-badge impact-stalled">STALLED</span></td>
-                    </tr>
-                    <tr id="loop-004">
-                        <td><code>LOOP-004</code></td>
-                        <td><strong>Multi-Pass Epistemic Refinement &amp; Rotational Connection Loop</strong></td>
-                        <td>Eliminates the monolithic single-pass refinement trap by decomposing consolidation into iterative, focused connection passes. Unrefined gems remain on rotation across nightly cycles; each pass increments refinement level, evaluates cross-references, updates topological edge density, and gates promotion into Level 3 (quiescent saturation) based on loop consensus.</td>
-                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
-                    </tr>
-                    <tr id="loop-005">
-                        <td><code>LOOP-005</code></td>
-                        <td><strong>Post-Turn Scorecard &amp; Step-Trace Telemetry Loop</strong></td>
-                        <td>Closes the quality loop after Pinky's voice delivery without blocking streaming TTS. Deep Thought evaluates the turn using Chain-of-Evaluation (reasoning prose before scalar scoring), isolates stage failure origins via Step-Trace attribution, and auto-populates negative exemplars to permanently prevent recurrent hallucinations across turns.</td>
-                        <td><span class="impact-badge impact-design">STAGED</span></td>
-                    </tr>
-                    <tr id="loop-006">
-                        <td><code>LOOP-006</code></td>
-                        <td><strong>Nibbler Prompt Sanitization Tripwire &amp; Self-Hardening Feedback Loop</strong></td>
-                        <td>Converts silent regex sanitization into an active tripwire that logs forensic leak traces, flags unearned pass verdicts in watchdog, and auto-generates contrastive few-shot negative demonstrations for prompt self-hardening.</td>
-                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
 
         <section id="ledger" class="research-section">
             <h2 class="section-title">The Researcher's Ledger</h2>
@@ -546,6 +492,60 @@
                         <td>Tool Diet &amp; Single-Shot Dispatch: Enforces <code>BKM-051</code> strict tool pruning, <code>BKM-049</code> pure single-shot blueprints, and <code>LAB-117</code> lossless Headroom bypass (<code>_should_skip_headroom_compress</code>) .</td>
                         <td><a href="https://github.com/kEnder242/HomeLabAI/blob/main/src/tests/delegate.py" style="color:var(--accent-color); text-decoration:none;">src/tests/delegate.py</a></td>
                         <td><span class="impact-badge impact-live">100% (Certified)</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="rsi" class="research-section">
+            <h2 class="section-title">RSI Feedback Loops</h2>
+            <p class="lead">Recursive Self-Improvement closed loops tracked in the Lab Loop Ledger (<code>BKM-069</code> / <code>VIBE-009</code>).</p>
+
+            <table class="ledger-table rsi-loop-table">
+                <thead>
+                    <tr>
+                        <th style="width: 12%;">Loop ID</th>
+                        <th style="width: 24%;">Name</th>
+                        <th style="width: 52%;">Overview</th>
+                        <th style="width: 12%;">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr id="loop-001">
+                        <td><code>LOOP-001</code></td>
+                        <td><strong>Subagent Handover Reflection &amp; Tri-Loop Diagnostic Loop</strong></td>
+                        <td>Extracts cognitive feedback from subagents regarding prompt ambiguity, missing context, or harness mismatches, persisting into ICM and informing orchestrator remediation before subsequent retry dispatches.</td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
+                    </tr>
+                    <tr id="loop-002">
+                        <td><code>LOOP-002</code></td>
+                        <td><strong>Cognitive Safety &amp; Greenfield In-Memory Contract Loop</strong></td>
+                        <td>Cures model exploratory anxiety on greenfield tasks by synthesizing complete typed skeletons in-memory within dispatch payloads, guaranteeing psychological safety, and closing the outer loop via reflection ingestion when AST/schema drift occurs.</td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
+                    </tr>
+                    <tr id="loop-003">
+                        <td><code>LOOP-003</code></td>
+                        <td><strong>Pinky HyDE Flywheel &amp; Self-Learning RDNA Exemplar Cache Loop</strong></td>
+                        <td>Transforms novel vocal generation turns into permanently indexed RDNA exemplars, converting future ~1.5s dynamic generation turns into &lt;10ms Tier-1 vector lookups.</td>
+                        <td><span class="impact-badge impact-stalled">STALLED</span></td>
+                    </tr>
+                    <tr id="loop-004">
+                        <td><code>LOOP-004</code></td>
+                        <td><strong>Multi-Pass Epistemic Refinement &amp; Rotational Connection Loop</strong></td>
+                        <td>Eliminates the monolithic single-pass refinement trap by decomposing consolidation into iterative, focused connection passes. Unrefined gems remain on rotation across nightly cycles; each pass increments refinement level, evaluates cross-references, updates topological edge density, and gates promotion into Level 3 (quiescent saturation) based on loop consensus.</td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
+                    </tr>
+                    <tr id="loop-005">
+                        <td><code>LOOP-005</code></td>
+                        <td><strong>Post-Turn Scorecard &amp; Step-Trace Telemetry Loop</strong></td>
+                        <td>Closes the quality loop after Pinky's voice delivery without blocking streaming TTS. Deep Thought evaluates the turn using Chain-of-Evaluation (reasoning prose before scalar scoring), isolates stage failure origins via Step-Trace attribution, and auto-populates negative exemplars to permanently prevent recurrent hallucinations across turns.</td>
+                        <td><span class="impact-badge impact-design">STAGED</span></td>
+                    </tr>
+                    <tr id="loop-006">
+                        <td><code>LOOP-006</code></td>
+                        <td><strong>Nibbler Prompt Sanitization Tripwire &amp; Self-Hardening Feedback Loop</strong></td>
+                        <td>Converts silent regex sanitization into an active tripwire that logs forensic leak traces, flags unearned pass verdicts in watchdog, and auto-generates contrastive few-shot negative demonstrations for prompt self-hardening.</td>
+                        <td><span class="impact-badge impact-live">ACTIVE</span></td>
                     </tr>
                 </tbody>
             </table>
