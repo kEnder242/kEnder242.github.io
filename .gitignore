@@ -1,16 +1,9 @@
-# Dynamic Server State & Log Feeds
-data/foyer_queue.jsonl
-data/pager_activity.json
-data/pinky_v2.log
-data/recruiter_report.json
-data/status.json
-data/career_compass.json
-
-# Internal Privacy / Security Audit Reports (LAB-125 — Never Publish)
-data/focal_draft_mapping.json
-data/p5_escape_report.json
+# [FEAT-637 / LAB-125 / Story 117.21] Layered Airlock Guard:
+# Runtime data, ledgers, year JSONs, logs, and internal audit files stay single-home
+# in Portfolio_Dev/field_notes/data/ and must never be committed to public www_deploy.
+data/
 
 *.bak*
 *.log
+*.tmp
 benchmarks_cache.json
-data/benchmarks_cache.json
