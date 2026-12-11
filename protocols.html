@@ -2117,11 +2117,12 @@ The <code>BKM-080</code> protocol equips conductors with an authoritative psycho
 <li>Arguments: <code>question</code> (precise missing architectural clarification), <code>current_hypothesis</code> (conductor's proposed solution), and <code>code_inspected</code> (concrete files/lines analyzed).</li>
 <li>Writes the escalation payload to <code>.jit_cache/oracle_request.json</code>.</li>
 <li><strong>Clean-Kill Harness Intercept</strong>:</li>
-<li><code>delegate.py</code> polls for <code>oracle_request.json</code> during execution.</li>
-<li>When detected, the harness halts the OpenCode process cleanly, renders a high-visibility terminal escalation banner, caches session state to <code>.jit_cache/paused_session.json</code>, and exits immediately with <strong>exit code 3 (<code>ORACLE_CONSULTATION_REQUESTED</code>)</strong>.</li>
-<li><strong>Zero-Friction Resumption (<code>--feedback</code>)</strong>:</li>
-<li>The operator or Strategic Guardian (AGY) can provide instant guidance via <code>delegate.py --feedback "&lt;guidance&gt;"</code>.</li>
-<li>The harness automatically injects the directive into the paused session, re-enters the active monitoring loop, and validates verification assertions to task certification.</li>
+<li><code>delegate.py</code> polls session messages (session-scoped) and uses an <strong>epoch- and agent-gated</strong> <code>.jit_cache/oracle_request.json</code> fallback (<code>agent == "atlas"</code> AND <code>mtime &gt;= dispatch_start_time</code>) so stale request files remain inspectable on disk without false-killing new dispatches and parallel <code>--mode oracle</code> / <code>--mode cloud</code> runs can never be cross-killed.</li>
+<li>When detected, the harness halts the OpenCode process cleanly, renders a high-visibility terminal escalation banner, persists session metadata both session-keyed (<code>.jit_cache/paused_session_&lt;session_id&gt;.json</code>) and as the latest pointer (<code>.jit_cache/paused_session.json</code>), and exits immediately with <strong>exit code 3 (<code>ORACLE_CONSULTATION_REQUESTED</code>)</strong>.</li>
+<li>Dead-air watchdog aborts (<code>_WATCHDOG_ABORT_TRIGGERED</code>) strictly supersede any partial HTTP 200 abort payload from OpenCode and never misclassify as <code>ask_oracle</code> or run post-verification.</li>
+<li><strong>Zero-Friction Resumption (<code>--feedback</code> / <code>--resume</code>)</strong>:</li>
+<li>The operator or Strategic Guardian (AGY) can provide instant guidance via <code>delegate.py --feedback "&lt;guidance&gt;"</code> (latest paused session) or <code>delegate.py --resume &lt;session_id&gt; --feedback "&lt;guidance&gt;"</code>.</li>
+<li>When <code>--resume &lt;session_id&gt;</code> is passed, <code>delegate.py</code> loads only session-matched metadata (<code>paused_session_&lt;session_id&gt;.json</code> or <code>paused_session.json</code> if <code>session_id</code> matches) and always lets explicit CLI overrides (<code>--story</code>, <code>--title</code>, <code>--verification</code>, <code>--mode</code>) take precedence over cached values.</li>
 </ol>
                             </div>
                         </td>
